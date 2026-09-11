@@ -1,0 +1,107 @@
+[
+  {
+    "type": "log",
+    "division": "site",
+    "date": "2026-09-06",
+    "text": "경영본부 웹 대시보드 배포 완료 (hq.noluga.com, 보안 PIN 6323 적용)",
+    "important": true,
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "site_note",
+    "domain": "hq.noluga.com",
+    "note": "경영본부 상시 웹 대시보드 Cloudflare Worker 배포 완료 (PIN 6323 보안 인증 적용)",
+    "lastUpdated": "2026-09-06",
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "log",
+    "division": "rev",
+    "date": "2026-09-06",
+    "text": "제휴 스킬 구축 완료: isa-suri-site (오늘의집+숨고+쿠팡API) 신설 및 travelsite (OTA+쿠팡API) 업데이트",
+    "important": false,
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "log",
+    "division": "site",
+    "date": "2026-09-06",
+    "text": "Connect AI 10대 에이전트 매트릭스 조직 동기화 완료 (안그래 사장 & 5대 본부장 체계 + 기존 코다리/영숙/현빈 역량 100% 통합)",
+    "important": true,
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "log",
+    "division": "site",
+    "date": "2026-09-06",
+    "text": "[site 배포영] 도쿄 지하철 패스 24시간권 인터랙티브 랜딩 컴포넌트(TokyoPassLanding.tsx) 제작 완료 (tsc 검증 통과)",
+    "important": false,
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "log",
+    "division": "site",
+    "date": "2026-09-06",
+    "text": "[디자인/품질] japantravelsite 모바일 반응형(375px) 실측 최적화 완료: 본문 칼럼 복원(92px→347px), OTA 버튼 겹침 해결, 전 라우트 가로 오버플로 0px 달성 (커밋 98ff69c)",
+    "important": true,
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)",
+    "processedNote": "기존 로그와 중복(커밋 해시만 추가) — 새 로그 생성 대신 japantravelsite 개발현황 메모에 반영"
+  },
+  {
+    "type": "log",
+    "division": "site",
+    "date": "2026-09-06",
+    "text": "[site 배포영] 신규 자동화 파이프라인 구축: keyword(키워드 발굴기) & newsiteplan(사이트 스캐폴딩 엔진) 베이스 가동",
+    "important": true,
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)",
+    "processedNote": "기존 로그와 중복(문구 미세 차이) — 새 로그 생성 안 함"
+  },
+  {
+    "type": "dev_project_note",
+    "folder": "keyword",
+    "note": "키워드 발굴 엔진 구축 완료 — 일본여행 100선 및 롱테일 키워드 추출 파이프라인 가동",
+    "lastUpdated": "2026-09-06",
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "log",
+    "division": "site",
+    "date": "2026-09-06",
+    "text": "[site 배포영] 공식 메인 사이트 adbles.com 프로덕션 배포 완료 (Next.js 16 Edge, SSL 정상, 30개 라우트 정적/동적 최적화)",
+    "important": true,
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "site_note",
+    "domain": "adbles.com",
+    "note": "애드블스 공식 메인 도메인 프로덕션 배포 완료 (Vercel Edge, www 리다이렉트 308 및 제휴 55개 링크 동기화 적용)",
+    "lastUpdated": "2026-09-06",
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "dev_project_note",
+    "folder": "adbles",
+    "note": "TypeScript 타입 에러(slug_prefix_map) 수정 및 Vercel 프로덕션 배포 완료 (adbles.com 200 OK)",
+    "lastUpdated": "2026-09-06",
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "dev_project_note",
+    "folder": "adbles",
+    "note": "adbles.com 커스텀 도메인 Vercel 검증 및 Alias 연결 완료: 브랜드명 퇴직생활연구소 전환 실서비스 반영 확인",
+    "lastUpdated": "2026-09-07",
+    "processedAt": "2026-09-07T10:55:00+09:00",
+    "processedBy": "Claude Code (hq 세션)"
+  }
+]

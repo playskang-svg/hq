@@ -1,0 +1,2451 @@
+<style>
+  #hq-root {
+    --bg: #14171c;
+    --panel: #1b1f26;
+    --panel-2: #20252d;
+    --line: #2a2f38;
+    --text: #e9eaec;
+    --text-dim: #8b93a1;
+    --amber: #e8a33d;
+    --green: #4fae7c;
+    --rust: #d1573f;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    border-radius: 10px;
+    padding: 0;
+    max-width: 720px;
+    margin: 0 auto;
+    line-height: 1.45;
+  }
+  #hq-root * { box-sizing: border-box; }
+  #hq-root .hq-header {
+    padding: 20px 16px 14px;
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; gap: 12px;
+  }
+  #hq-root .hq-mark {
+    font-family: var(--mono);
+    font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+    color: var(--amber);
+    border: 1px solid var(--amber);
+    border-radius: 4px;
+    padding: 3px 6px;
+    flex-shrink: 0;
+  }
+  #hq-root h1 { font-size: 17px; margin: 0 0 2px; font-weight: 700; }
+  #hq-root .hq-sub { font-size: 12.5px; color: var(--text-dim); margin: 0; }
+
+  #hq-root .kpi-row {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid var(--line);
+  }
+  #hq-root .kpi {
+    padding: 12px 8px; text-align: center; border-right: 1px solid var(--line);
+  }
+  #hq-root .kpi:last-child { border-right: none; }
+  #hq-root .kpi[data-action] { cursor: pointer; }
+  #hq-root .kpi[data-action]:hover { background: rgba(255,255,255,0.05); }
+  #hq-root .kpi-val { font-family: var(--mono); font-size: 16px; font-weight: 700; }
+  #hq-root .kpi-val.amber { color: var(--amber); }
+  #hq-root .kpi-val.green { color: var(--green); }
+  #hq-root .kpi-label { font-size: 10.5px; color: var(--text-dim); margin-top: 3px; }
+
+  #hq-root .tabs {
+    display: flex; border-bottom: 1px solid var(--line);
+    overflow-x: auto;
+  }
+  #hq-root .tab {
+    background: none; border: none; color: var(--text-dim);
+    font-family: var(--sans); font-size: 13px; font-weight: 600;
+    padding: 11px 14px; cursor: pointer; white-space: nowrap;
+    border-bottom: 2px solid transparent;
+  }
+  #hq-root .tab.active { color: var(--text); border-bottom: 2px solid var(--amber); }
+
+  #hq-root main { padding: 14px 16px 24px; }
+
+  #hq-root .div-card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 12px 14px; margin-bottom: 10px;
+  }
+  #hq-root .div-card-head {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
+  }
+  #hq-root .div-code {
+    font-family: var(--mono); font-size: 11px; color: var(--amber);
+    letter-spacing: 0.03em;
+  }
+  #hq-root .div-name { font-size: 14.5px; font-weight: 700; margin: 2px 0 8px; }
+  #hq-root .div-stats { display: flex; gap: 16px; font-family: var(--mono); font-size: 12.5px; margin-bottom: 8px; }
+  #hq-root .div-stats .lbl { color: var(--text-dim); font-family: var(--sans); font-size: 11px; }
+  #hq-root .proj-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 7px 0; border-top: 1px solid var(--line); font-size: 13px;
+    gap: 8px;
+  }
+  #hq-root .proj-name { flex: 1; }
+  #hq-root .proj-status {
+    font-family: var(--mono); font-size: 10.5px; padding: 2px 7px; border-radius: 10px;
+    border: 1px solid var(--line); color: var(--text-dim); cursor: pointer; flex-shrink: 0;
+  }
+  #hq-root .proj-status[data-s="진행"] { color: var(--green); border-color: var(--green); }
+  #hq-root .proj-status[data-s="보류"] { color: var(--amber); border-color: var(--amber); }
+  #hq-root .proj-status[data-s="중단"] { color: var(--rust); border-color: var(--rust); }
+  #hq-root .del-btn {
+    background: none; border: none; color: var(--text-dim); cursor: pointer; font-size: 15px;
+    padding: 0 2px; flex-shrink: 0;
+  }
+  #hq-root .del-btn:hover { color: var(--rust); }
+
+  #hq-root .add-form {
+    background: var(--panel-2); border: 1px dashed var(--line); border-radius: 8px;
+    padding: 10px; margin-bottom: 14px;
+  }
+  #hq-root .add-form input, #hq-root .add-form select, #hq-root .add-form textarea {
+    width: 100%; background: var(--bg); border: 1px solid var(--line); color: var(--text);
+    border-radius: 6px; padding: 8px 9px; font-size: 13px; font-family: var(--sans);
+    margin-bottom: 6px;
+  }
+  #hq-root .add-form textarea { resize: vertical; min-height: 50px; }
+  #hq-root .add-form .row2 { display: flex; gap: 6px; }
+  #hq-root .add-form .row2 > * { flex: 1; }
+  #hq-root .btn {
+    font-family: var(--sans); font-size: 12.5px; font-weight: 600;
+    border-radius: 6px; padding: 8px 12px; cursor: pointer; border: none;
+  }
+  #hq-root .btn-amber { background: var(--amber); color: #1a1400; }
+  #hq-root .btn-ghost { background: none; color: var(--text-dim); border: 1px solid var(--line); }
+
+  #hq-root .directive-item {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 11px 13px; margin-bottom: 8px;
+  }
+  #hq-root .directive-top { display: flex; justify-content: space-between; gap: 8px; }
+  #hq-root .directive-title { font-size: 13.5px; font-weight: 600; flex: 1; }
+  #hq-root .directive-meta {
+    font-family: var(--mono); font-size: 10.5px; color: var(--text-dim); margin-top: 5px;
+    display: flex; gap: 10px; flex-wrap: wrap;
+  }
+  #hq-root .directive-status {
+    font-family: var(--mono); font-size: 10.5px; padding: 3px 8px; border-radius: 10px;
+    cursor: pointer; border: 1px solid var(--line); flex-shrink: 0; height: fit-content;
+  }
+  #hq-root .directive-status[data-s="지시"] { color: var(--amber); border-color: var(--amber); }
+  #hq-root .directive-status[data-s="진행"] { color: #6fa8dc; border-color: #6fa8dc; }
+  #hq-root .directive-status[data-s="완료"] { color: var(--green); border-color: var(--green); }
+
+  #hq-root .meeting-item {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 12px 14px; margin-bottom: 10px;
+  }
+  #hq-root .meeting-date { font-family: var(--mono); font-size: 11px; color: var(--amber); }
+  #hq-root .meeting-title { font-size: 14px; font-weight: 700; margin: 3px 0 7px; }
+  #hq-root .meeting-block { font-size: 12.5px; margin-bottom: 6px; }
+  #hq-root .meeting-block .h { color: var(--text-dim); font-size: 10.5px; margin-bottom: 3px; }
+  #hq-root .meeting-block ul { margin: 0; padding-left: 16px; }
+
+  #hq-root .empty { color: var(--text-dim); font-size: 12.5px; text-align: center; padding: 20px 0; }
+  #hq-root .section-head {
+    display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;
+  }
+  #hq-root .section-head h2 { font-size: 14px; margin: 0; }
+
+  #hq-root .log-day { margin-bottom: 14px; }
+  #hq-root .log-date {
+    font-family: var(--mono); font-size: 11.5px; color: var(--amber);
+    padding-bottom: 4px; margin-bottom: 6px; border-bottom: 1px solid var(--line);
+  }
+  #hq-root .log-item {
+    display: flex; gap: 8px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 13px;
+  }
+  #hq-root .log-item:first-of-type { border-top: none; }
+  #hq-root .log-div-tag {
+    font-family: var(--mono); font-size: 10px; color: var(--text-dim);
+    border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; height: fit-content;
+    flex-shrink: 0; white-space: nowrap;
+  }
+  #hq-root .log-text { flex: 1; }
+  #hq-root .toast {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+    background: var(--panel-2); border: 1px solid var(--amber); color: var(--text);
+    font-size: 12.5px; padding: 8px 14px; border-radius: 6px; opacity: 0;
+    transition: opacity 0.2s; pointer-events: none; z-index: 99;
+  }
+  #hq-root .toast.show { opacity: 1; }
+  #hq-root .report-box {
+    background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px;
+    padding: 10px; font-family: var(--mono); font-size: 11.5px; white-space: pre-wrap;
+    margin-top: 10px; color: var(--text-dim);
+  }
+
+  #hq-root .sync-note {
+    font-family: var(--mono); font-size: 10px; color: var(--text-dim);
+    padding: 6px 16px; border-bottom: 1px solid var(--line);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  #hq-root .sync-dot {
+    display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--green); margin-right: 5px;
+  }
+
+  #hq-root .org-ceo {
+    background: var(--panel-2); border: 1px solid var(--amber); border-radius: 8px;
+    padding: 12px 14px; text-align: center; margin-bottom: 4px;
+  }
+  #hq-root .org-ceo .role { font-family: var(--mono); font-size: 10.5px; color: var(--amber); }
+  #hq-root .org-ceo .name { font-size: 14px; font-weight: 700; margin-top: 2px; }
+  #hq-root .org-line {
+    width: 1px; height: 16px; background: var(--line); margin: 0 auto;
+  }
+  #hq-root .org-node {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 11px 14px; margin-bottom: 8px; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  #hq-root .org-node:active { border-color: var(--amber); }
+  #hq-root .org-node .org-code { font-family: var(--mono); font-size: 10.5px; color: var(--amber); }
+  #hq-root .org-node .org-name { font-size: 14px; font-weight: 700; margin-top: 2px; }
+  #hq-root .org-node .org-count { font-family: var(--mono); font-size: 11.5px; color: var(--text-dim); text-align: right; }
+  #hq-root .org-arrow { color: var(--text-dim); font-size: 16px; flex-shrink: 0; }
+
+  #hq-root .modal-overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+    display: flex; align-items: flex-end; justify-content: center; z-index: 200;
+  }
+  #hq-root .modal-panel {
+    background: var(--bg); border: 1px solid var(--line); border-radius: 12px 12px 0 0;
+    max-width: 720px; width: 100%; max-height: 82vh; overflow-y: auto;
+    padding: 16px 16px 22px;
+  }
+  #hq-root .modal-head {
+    display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;
+  }
+  #hq-root .modal-close {
+    background: none; border: 1px solid var(--line); color: var(--text-dim);
+    border-radius: 6px; padding: 4px 10px; cursor: pointer; font-size: 12px;
+  }
+
+  #hq-root .site-card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 11px 14px; margin-bottom: 8px;
+  }
+  #hq-root .site-card.sub { margin-left: 18px; border-left: 2px solid var(--line); }
+  #hq-root .site-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  #hq-root .site-domain { font-size: 14px; font-weight: 700; }
+  #hq-root .site-domain a { color: var(--text); text-decoration: none; }
+  #hq-root .site-domain a:hover { text-decoration: underline; color: var(--amber); }
+  #hq-root .site-platform { font-size: 11.5px; color: var(--text-dim); margin-top: 1px; }
+  #hq-root .site-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  #hq-root .badge {
+    font-family: var(--mono); font-size: 10px; padding: 2px 7px; border-radius: 10px;
+    border: 1px solid var(--line); color: var(--text-dim); cursor: pointer;
+  }
+  #hq-root .badge[data-v="승인됨"] { color: var(--green); border-color: var(--green); }
+  #hq-root .badge[data-v="준비 중"] { color: #6fa8dc; border-color: #6fa8dc; }
+  #hq-root .badge[data-v="검토 필요"] { color: var(--amber); border-color: var(--amber); }
+  #hq-root .badge[data-v="주의 필요"] { color: var(--rust); border-color: var(--rust); }
+  #hq-root .badge[data-v="찾을 수 없음"] { color: var(--amber); border-color: var(--amber); }
+  #hq-root .badge[data-v="미확인"] { color: var(--text-dim); border-color: var(--line); }
+  #hq-root .site-meta {
+    font-family: var(--mono); font-size: 10.5px; color: var(--text-dim); margin-top: 7px;
+  }
+  #hq-root .site-note { font-size: 12px; color: var(--text-dim); margin-top: 5px; }
+
+  #hq-root .ticker-bar {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--panel-2); border-bottom: 1px solid var(--rust);
+    padding: 8px 16px; font-size: 12.5px;
+  }
+  #hq-root .ticker-bar.empty { display: none; }
+  #hq-root .ticker-dot {
+    width: 7px; height: 7px; border-radius: 50%; background: var(--rust);
+    flex-shrink: 0; animation: hq-blink 1.1s infinite;
+  }
+  @keyframes hq-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+  #hq-root .ticker-text {
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    color: var(--text); font-weight: 600;
+  }
+
+  #hq-root .aff-card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 11px 14px; margin-bottom: 8px;
+  }
+  #hq-root .aff-card.watch { border-color: var(--rust); }
+  #hq-root .aff-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  #hq-root .aff-name { font-size: 14px; font-weight: 700; }
+  #hq-root .aff-tags { display: flex; gap: 6px; margin-top: 4px; flex-wrap: wrap; }
+  #hq-root .aff-tag {
+    font-family: var(--mono); font-size: 10px; padding: 2px 7px; border-radius: 10px;
+    border: 1px solid var(--line); color: var(--text-dim);
+  }
+  #hq-root .aff-tag.main { color: var(--amber); border-color: var(--amber); }
+  #hq-root .aff-tag.watch { color: var(--rust); border-color: var(--rust); }
+  #hq-root .aff-memo { font-size: 12px; color: var(--text-dim); margin-top: 6px; }
+  #hq-root .aff-check-row { display: flex; gap: 6px; margin-top: 8px; }
+  #hq-root .aff-check-row input {
+    background: var(--bg); border: 1px solid var(--line); color: var(--text);
+    border-radius: 6px; padding: 6px 8px; font-size: 12px; font-family: var(--sans); flex: 1;
+  }
+  #hq-root .aff-check-row input[type="date"] { flex: 0 0 118px; }
+
+  #hq-root .sec-daynav {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 10px; gap: 8px;
+  }
+  #hq-root .sec-arrow {
+    background: var(--panel); border: 1px solid var(--line); color: var(--text);
+    border-radius: 8px; width: 34px; height: 34px; font-size: 16px; cursor: pointer; flex-shrink: 0;
+  }
+  #hq-root .sec-date-label { text-align: center; flex: 1; }
+  #hq-root .sec-date-main { font-size: 14.5px; font-weight: 700; }
+  #hq-root .sec-date-tag {
+    font-family: var(--mono); font-size: 10.5px; color: var(--amber); margin-top: 1px;
+  }
+  #hq-root .sec-week-strip {
+    display: flex; gap: 6px; overflow-x: auto; margin-bottom: 12px; padding-bottom: 2px;
+  }
+  #hq-root .sec-day-pill {
+    flex: 0 0 auto; min-width: 46px; text-align: center; padding: 6px 4px;
+    border: 1px solid var(--line); border-radius: 8px; cursor: pointer;
+    font-family: var(--mono); font-size: 11px; color: var(--text-dim);
+  }
+  #hq-root .sec-day-pill .n { font-size: 13px; font-weight: 700; color: var(--text); }
+  #hq-root .sec-day-pill.active { border-color: var(--amber); color: var(--amber); }
+  #hq-root .sec-day-pill.active .n { color: var(--amber); }
+  #hq-root .sec-day-pill.has-open::after { content: '•'; color: var(--green); }
+  #hq-root .sec-day-pill.is-today { background: rgba(255,255,255,0.06); }
+  #hq-root .sec-day-pill.is-today .n { text-decoration: underline; }
+  #hq-root .sec-month-sep {
+    flex: 0 0 auto; align-self: center; padding: 0 4px;
+    font-family: var(--mono); font-size: 10px; color: var(--text-dim); opacity: .7;
+  }
+
+  #hq-root .sec-section-title {
+    font-size: 11.5px; color: var(--text-dim); margin: 14px 0 6px; font-weight: 600;
+  }
+  #hq-root .sec-task-item {
+    display: flex; align-items: center; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line);
+    font-size: 13.5px;
+  }
+  #hq-root .sec-task-item:first-of-type { border-top: none; }
+  #hq-root .sec-check {
+    width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--line);
+    flex-shrink: 0; cursor: pointer; display: flex; align-items: center; justify-content: center;
+    font-size: 11px; color: var(--green);
+  }
+  #hq-root .sec-check.done { background: var(--green); border-color: var(--green); color: var(--bg); }
+  #hq-root .sec-task-text { flex: 1; }
+  #hq-root .sec-task-item.done .sec-task-text { color: var(--text-dim); text-decoration: line-through; }
+</style>
+
+<div id="hq-root">
+  <div class="hq-header">
+    <span class="hq-mark">HQ</span>
+    <div>
+      <h1>애드블스 경영 대시보드</h1>
+      <p class="hq-sub">사업부·조직 · 사이트 · 수익현황 · 진행현황 · 작업지시</p>
+      <p class="hq-sub" id="lastUpdatedLine" style="margin-top:2px;">최종 업데이트: —</p>
+    </div>
+  </div>
+  <div class="ticker-bar empty" id="tickerBar">
+    <span class="ticker-dot"></span>
+    <span class="ticker-text" id="tickerText"></span>
+  </div>
+  <div class="kpi-row" id="kpiRow"></div>
+  <div class="sync-note">
+    <span><span class="sync-dot"></span><span id="syncStatus">저장 대기중</span></span>
+    <span id="syncTime">—</span>
+  </div>
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-tab="overview">개요</button>
+    <button class="tab" data-tab="daily">진행현황</button>
+    <button class="tab" data-tab="divisions">사업부·조직</button>
+    <button class="tab" data-tab="sites">사이트현황</button>
+    <button class="tab" data-tab="affiliates">수익현황</button>
+    <button class="tab" data-tab="secretary">일정</button>
+    <button class="tab" data-tab="dev">개발현황</button>
+    <button class="tab" data-tab="antigravity">안티그래비티</button>
+    <button class="tab" data-tab="directives">작업지시</button>
+    <button class="tab" data-tab="meetings">미팅로그</button>
+  </div>
+  <main id="tabContent"></main>
+  <div class="toast" id="toast"></div>
+  <div id="modalRoot"></div>
+</div>
+
+<script>
+(function(){
+  const root = document.getElementById('hq-root');
+  let state = null;
+  let db = null; // Artifact db capability — resolved async in init(), may stay null
+  let activeTab = 'overview';
+  let secActiveDate = new Date().toISOString().slice(0,10);
+
+  function toISODate(d){ return d.toISOString().slice(0,10); }
+  function addDaysISO(iso, n){
+    const d = new Date(iso+'T00:00:00');
+    d.setDate(d.getDate()+n);
+    return toISODate(d);
+  }
+  function dayLabel(iso){
+    const d = new Date(iso+'T00:00:00');
+    const days = ['일','월','화','수','목','금','토'];
+    return (d.getMonth()+1)+'월 '+d.getDate()+'일 ('+days[d.getDay()]+')';
+  }
+
+  const STORAGE_KEY = 'hq_dashboard_state_v1';
+  const DB_PATH = 'hq/state';
+
+  // db 호출(권한 프롬프트 대기 등으로) 무한정 멈추는 걸 막는 안전장치.
+  // 시간 안에 안 끝나면 __timedOut을 반환하고, 화면은 로컬 데이터로 계속 진행한다.
+  function withTimeout(promise, ms){
+    return new Promise((resolve)=>{
+      let done = false;
+      const timer = setTimeout(()=>{ if(!done){ done = true; resolve({ __timedOut: true }); } }, ms);
+      Promise.resolve(promise).then(
+        v=>{ if(!done){ done = true; clearTimeout(timer); resolve(v); } },
+        e=>{ if(!done){ done = true; clearTimeout(timer); resolve({ __timedOut: true, __error: e }); } }
+      );
+    });
+  }
+
+  function uid(){ return Math.random().toString(36).slice(2,9); }
+
+  function defaultData(){
+    return {
+      divisions: [
+        { id: 'rev', code: 'REV-01', name: '온라인 수익화', revenue: 0, budget: 0, note: '', head: '수익환 (전략고문: 현빈)',
+          teams: [
+            { id: uid(), name: '이삿팁스팀', head: '수익환 (온라인수익본부장)', scope: '이사준비백서(isatips), 이삿팁스 5일 첫수익' },
+            { id: uid(), name: '제휴사이트팀', head: '현빈 (전략고문·제휴전략가)', scope: '일본여행 제휴, VPN 제휴, 천안 숙소 3대 OTA 제휴' },
+            { id: uid(), name: '크몽수익팀', head: '수익환 (온라인수익본부장)', scope: '크몽 랜딩페이지(P01), 디지털 상품/서비스 판매' }
+          ],
+          projects: [
+            { id: uid(), name: '천안 동남구 숙소·여행 포털', status: '진행', note: '소노벨 천안 아고다 딥링크 및 3대 OTA 가격비교 배포' },
+            { id: uid(), name: '이사준비백서 (isatips)', status: '진행', note: '콘텐츠 사이트 운영 및 지식iN 자동 연동' },
+            { id: uid(), name: '이삿팁스 5일 첫수익', status: '진행', note: '' },
+            { id: uid(), name: '일본여행 제휴', status: '진행', note: 'japan.noluga.com 17개 OTA 제휴링크 라이브' },
+            { id: uid(), name: 'VPN 제휴 사이트', status: '진행', note: '지식인 롱테일 콘텐츠 확장 중 — 총 72개 글·72페이지 라이브' },
+            { id: uid(), name: '크몽 랜딩페이지 (P01)', status: '진행', note: '소상공인 대상 랜딩 판매' }
+          ]},
+        { id: 'site', code: 'SITE-02', name: '사이트 제작 (adbles)', revenue: 0, budget: 0, note: '', head: '배포영 (기술고문: 코다리)',
+          teams: [
+            { id: uid(), name: '허브운영팀', head: '배포영 (사이트제작본부장)', scope: 'adbles.com 메인 허브 운영, Cloudflare/Vercel Edge 인프라' },
+            { id: uid(), name: '웹구축사업팀', head: '코다리 (시니어 풀스택 엔지니어)', scope: '소상공인 AI 웹 구축, 로컬브릿지 AI(모두의창업)' },
+            { id: uid(), name: '신사업개발팀', head: '코다리 (시니어 풀스택 엔지니어)', scope: '수리위키(battery), 천안 동남구 포털, newsiteplan 스캐폴딩' }
+          ],
+          projects: [
+            { id: uid(), name: 'adbles.com 허브', status: '진행', note: 'Vercel Edge 배포, EITC 반기신청 2편·SVG 12종 및 제휴링크 동기화' },
+            { id: uid(), name: '천안 동남구 포털 (chonan-dongnamgu)', status: '진행', note: 'Cloudflare Workers 배포 및 3대 OTA 가격비교' },
+            { id: uid(), name: '소상공인 AI 웹 구축', status: '진행', note: '' },
+            { id: uid(), name: '수리위키 (suriwiki.com)', status: '진행', note: '집수리 플랫폼 — Cloudflare Workers 프로덕션 배포 완료 (419개 pSEO 페이지 라이브)' },
+            { id: uid(), name: '로컬브릿지 AI', status: '보류', note: '지원사업' },
+            { id: uid(), name: 'AI 자동화 에이전시', status: '보류', note: '' },
+            { id: uid(), name: '테스트 콘텐츠 사이트', status: '보류', note: '' }
+          ]},
+        { id: 'con', code: 'CON-03', name: '콘텐츠개발', revenue: 0, budget: 0, note: '', head: '문맥현 (수석작가: 글단비)',
+          teams: [
+            { id: uid(), name: '이삿팁스콘텐츠팀', head: '글단비 (수석 카피라이터/작가)', scope: '이삿팁스 pSEO 롱테일 콘텐츠 제작, 지식iN 답변 연계' },
+            { id: uid(), name: '신규콘텐츠팀', head: '문맥현 (콘텐츠개발본부장)', scope: '일본여행 숙소 가이드 큐, 천안 숙소 가이드, 아토 인스타 연재' },
+            { id: uid(), name: '품질감수·미디어팀', head: '루나 (수석 에디터 & 사운드/미디어)', scope: '콘텐츠 품질 감수, 팩트체크, 미디어/BGM 에셋' }
+          ],
+          projects: [
+            { id: uid(), name: '이삿팁스 롱테일 콘텐츠 제작', status: '진행', note: '포장이사·견적비교·입주청소 등 지식iN 연동' },
+            { id: uid(), name: '일본여행 콘텐츠 반자동화', status: '진행', note: '25편 가이드 라이브 및 신규 숙소 큐 확장' },
+            { id: uid(), name: '아토 인스타 연재 콘텐츠', status: '보류', note: '반려견 아토 기반 연재 아이디어' }
+          ]},
+        { id: 'mkt', code: 'MKT-04', name: '마케팅', revenue: 0, budget: 0, note: '', head: '상위권 (트래픽팀장: 유입진)',
+          teams: [
+            { id: uid(), name: '트래픽·영상팀', head: '유입진 / 레오 (Head of YouTube)', scope: '유튜브 채널 영상 기획·제작, 트래픽 유입 견인' },
+            { id: uid(), name: 'SNS바이럴팀', head: '인스타 (Head of Instagram/Threads)', scope: '인스타그램 릴스/피드, 스레드 자동 포스팅' },
+            { id: uid(), name: '비주얼디자인팀', head: '디자이너 (Lead Designer)', scope: 'UI/UX 디자인 시스템, 브랜드 비주얼, 썸네일/카드뉴스' },
+            { id: uid(), name: '검색성장팀', head: '상위권 (수석 리서처 Researcher)', scope: '구글/네이버 SEO 1위 노출, 키워드 발굴 엔진(keyword), 애드센스' }
+          ],
+          projects: [
+            { id: uid(), name: '스레드 자동 포스팅', status: '진행', note: '차박·반려견 주제, 반말톤, 하루 3~5건' },
+            { id: uid(), name: '검색엔진 색인 자동화 (IndexNow)', status: '진행', note: '네이버 서치어드바이저·빙·구글 전 사이트 제출' },
+            { id: uid(), name: '티스토리·블로그스팟 애드센스', status: '진행', note: '' },
+            { id: uid(), name: '제휴 링크 관리', status: '진행', note: 'A-factory 단일 소스 55개+ 제휴 링크 중앙 동기화' }
+          ]},
+        { id: 'log', code: 'LOG-05', name: '재경물류', revenue: 0, budget: 0, head: '재경지원팀장',
+          teams: [
+            { id: uid(), name: '재경지원팀', head: '재경팀', scope: '재경물류 사이트 운영, 안전보건 관리 대행, 재경닷컴/그룹웨어' }
+          ],
+          note: '컨설팅 고객사 — 업무 지원(안전·법률) + 사이트/그룹웨어 관리 대행. 현재 adbles 수입원 중 하나.',
+          projects: [
+            { id: uid(), name: '재경물류 사이트 운영', status: '진행', note: '사이트 운영 + 안전·법률 업무 관리' },
+            { id: uid(), name: '재경닷컴 / 그룹웨어', status: '진행', note: '' }
+          ]}
+      ],
+      staffOffices: [
+        { id: 'exec', code: 'HQ-00', name: '경영본부', role: '비서실', head: '영숙 실장 (사장 직속 보좌)',
+          note: '전 부서 업무를 위임받아 자동·대행 처리. 회장님 직접 승인/로그인/결제가 필요한 항목만 회장님께 별도 보고.' }
+      ],
+      secretaryTasks: [
+        { id: uid(), date: '2026-09-14', text: '모두의창업 로컬트랙 신청서 제출 (마감 2~3일 전 권고 — 이 날 처리)', status: '할일', createdAt: new Date().toISOString() },
+        { id: uid(), date: '2026-09-16', text: 'adbles.com 애드센스 사이트 검토 재요청', status: '할일', createdAt: new Date().toISOString() },
+        { id: uid(), date: '2026-09-17', text: '[마감] 모두의창업 로컬트랙 접수 16:00 정각 종료 — 알림톡 수신 확인 필수', status: '할일', createdAt: new Date().toISOString() }
+      ],
+      directives: [],
+      meetings: [],
+      logs: [
+        { id: uid(), date: '2026-07-31', division: 'log',
+          text: '재경 그룹웨어 전체 진행률 약 60~65%. G3 단계 완료·검증, G4 전자결재 단계로 진행 중.' },
+        { id: uid(), date: '2026-09-02', division: 'rev',
+          text: '이삿팁스 5일 첫수익 프로젝트 Day 1 시작 — 2026-09-06까지 첫 실제 수익 1건 목표 설정.' },
+        { id: uid(), date: '2026-09-02', division: 'rev',
+          text: '이사준비백서 천안 불당1동 페이지 업데이트 (생활권 특성·관리사무소 확인항목·체크리스트·견적 CTA 포함).' },
+        { id: uid(), date: '2026-09-03', division: 'log',
+          text: '재경 웹사이트 및 그룹웨어 계속 업데이트 진행 중.' },
+        { id: uid(), date: '2026-09-06', division: 'rev',
+          text: '이삿팁스 5일 첫수익 목표 마감일 (Day 5).' },
+        { id: uid(), date: '2026-09-06', division: 'site',
+          text: '로컬브릿지 AI(모두의창업 로컬트랙) 제출자료 v3 개정 완료 — 이삿팁스에 이미 배포된 천안 34개 페이지를 준비도·지역가치 핵심 증거로 전면 배치.' },
+        { id: uid(), date: '2026-09-06', division: 'site',
+          text: 'isatips.adbles.com 사이트맵 1,081개 URL 확인. 천안 페이지 34개(시·구 3 / 동남구 17 / 서북구 14). GSC·네이버 서치어드바이저 색인 등록 완료 확인.' },
+        { id: uid(), date: '2026-09-06', division: 'site', important: true,
+          text: '경영본부 웹 대시보드 배포 완료 (hq.noluga.com, 보안 PIN 6323 적용)' },
+        { id: uid(), date: '2026-09-06', division: 'rev',
+          text: '제휴 스킬 구축 완료: isa-suri-site (오늘의집+숨고+쿠팡API) 신설 및 travelsite (OTA+쿠팡API) 업데이트' },
+        { id: uid(), date: '2026-09-06', division: 'site', important: true,
+          text: 'Connect AI 10대 에이전트 매트릭스 조직 동기화 완료 (안그래 사장 & 5대 본부장 체계 + 기존 코다리/영숙/현빈 역량 100% 통합)' },
+        { id: uid(), date: '2026-09-06', division: 'site',
+          text: '[site 배포영] 신규 자동화 파이프라인 프로젝트 구축: keyword(키워드 발굴기) & newsiteplan(사이트 스캐폴딩 엔진) 베이스 가동' },
+        { id: uid(), date: '2026-09-06', division: 'site', important: true,
+          text: '[디자인/품질] japantravelsite 모바일 반응형(375px) 실측 최적화 완료: 본문 칼럼 복원(92px→347px), OTA 버튼 겹침 해결, 전 라우트 가로 오버플로 0px 달성' },
+        { id: uid(), date: '2026-09-06', division: 'site',
+          text: '[site 배포영] 도쿄 지하철 패스 24시간권 인터랙티브 랜딩 컴포넌트(TokyoPassLanding.tsx) 제작 완료 — tsc 타입검사 통과.' },
+        { id: uid(), date: '2026-09-06', division: 'site', important: true,
+          text: '[site 배포영] 공식 메인 사이트 adbles.com 프로덕션 배포 완료 — Next.js 16 Edge, SSL 정상, 30개 라우트 정적/동적 최적화.' },
+        { id: uid(), date: '2026-09-07', division: 'site', important: true,
+          text: 'adbles.com 커스텀 도메인 Vercel 검증·Alias 연결 완료. 브랜드명 퇴직생활연구소 전환이 실서비스에 반영된 것을 확인.' },
+        { id: uid(), date: '2026-09-07', division: 'site', important: true,
+          text: '[개발현황 스캔] 색인 확대 작업 일괄 확인 — isatipsadbles·vpn·japantravelsite·adbles 4개 저장소에 IndexNow 자동 제출 스크립트, RSS 피드, 네이버 서치어드바이저 사이트 검증을 추가한 커밋 확인.' },
+        { id: uid(), date: '2026-09-07', division: 'con',
+          text: 'isatipsadbles — 네이버 지식iN 답변·자동 포스팅 에이전트(jisikin) 구축 및 병합(#2~#4). 지역 오탐 제거·정보 밀도 어휘 확장까지 반영.' },
+        { id: uid(), date: '2026-09-07', division: 'rev',
+          text: 'vpn.adbles.com — 전체 72개 URL을 sitemap.xml로 통합하고 rss.xml 추가, robots.txt에 네이버 검색로봇(Yeti) 명시적 허용.' },
+        { id: uid(), date: '2026-09-07', division: 'site',
+          text: 'adbles — 제휴 링크 동기화 파이프라인 3개 구성요소 커밋(11:21). 이 커밋으로 adbles 미커밋 변경이 24건에서 4건으로 줄었다.' },
+        { id: uid(), date: '2026-09-07', division: 'site',
+          text: 'hq.noluga.com 검색엔진 색인 차단 적용 — 전 응답 X-Robots-Tag noindex + 로그인 페이지 meta robots. robots.txt는 크롤링 허용(차단하면 noindex를 못 읽어 URL만 노출될 수 있고, Cloudflare 관리형 robots.txt와 규칙이 충돌).' },
+        { id: uid(), date: '2026-09-07', division: 'rev', important: true,
+          text: '[rev 수익환/현빈] 천안 동남구 숙소 포털(chonan-dongnamgu.noluga.com) 아고다(Agoda) 제휴 딥링크(3ha.in/r/687229) 발급 및 3대 OTA(여기어때·야놀자·아고다) 실시간 가격비교 배포 완료' },
+        { id: uid(), date: '2026-09-07', division: 'site', important: true,
+          text: '[site 배포영/코다리] adbles.com 2026 근로장려금 반기신청 가이드 2편 및 인포그래픽 SVG 12종 머지 완료(56개 파일 3,528줄 커밋), 천안 숙박 제휴 링크 동기화' },
+        { id: uid(), date: '2026-09-07', division: 'con', important: true,
+          text: '[con 문맥현/글단비] isatipsadbles 네이버 지식iN 자동 답변 & 포스팅 에이전트(jisikin) 구축 완료 — 질문 수집·답변 작성·문서 매칭·포스팅 파이프라인 가동' },
+        { id: uid(), date: '2026-09-07', division: 'site', important: true,
+          text: '[조직도 개편] 10대 AI 에이전트 매트릭스 조직도 동기화 — 5대 본부 산하 팀별 담당 에이전트(수익환, 현빈, 배포영, 코다리, 문맥현, 글단비, 루나, 상위권, 레오, 인스타, 디자이너) 배치 완료' },
+        { id: uid(), date: '2026-09-08', division: 'site', important: true,
+          text: '[site 배포영/코다리] suriwiki.com(수리위키) rsuri 최신 main 기반 dev/suriwiki 환경 구축 및 Cloudflare Workers 프로덕션 배포 완료 (419개 pSEO 페이지, 405개 사이트맵 URL 정상 서빙)' }
+      ],
+      sites: [
+        { id: uid(), domain: 'adbles.com', platform: '직접 호스팅 (Vercel)', parentDomain: '', repoKey: 'adbles',
+          approval: '주의 필요', adsTxt: '승인됨', lastUpdated: '2026-09-07', division: 'site',
+          note: '프로덕션 배포 완료 (Vercel Edge / Next.js 16, 30개 라우트 최적화, www 308 리다이렉트). 2026 근로장려금 반기신청 가이드 2편 및 인포그래픽 SVG 12종 머지 완료(56개 파일 3,528줄 커밋), 천안 숙박 제휴 링크 최신 동기화(12:02). 커스텀 도메인 Alias 연결·브랜드명 퇴직생활연구소 전환 실서비스 반영 확인(9/7). 애드센스는 "정책 위반이 발견되었습니다" 반려(구체 항목 미명시), 소유권 확인 통과, 검토 요청 횟수 소진 — 2026-09-16부터 재요청 가능' },
+        { id: uid(), domain: 'chonan-dongnamgu.noluga.com', platform: 'Cloudflare Workers (커스텀 도메인)', parentDomain: 'noluga.com', repoKey: 'chonan-dongnamgu',
+          approval: '승인됨', adsTxt: '해당 없음', lastUpdated: '2026-09-07', division: 'rev',
+          note: '천안 동남구 숙소·여행 포털 — 소노벨 천안 아고다 제휴 딥링크(3ha.in/r/687229) 연동, 여기어때·야놀자·아고다 3대 OTA 실시간 가격비교 및 카테고리 허브(stay.html) 구축 배포 완료' },
+        { id: uid(), domain: 'www.adbles.com', platform: '직접 호스팅 (Vercel)', parentDomain: 'adbles.com', repoKey: 'adbles',
+          approval: '미확인', adsTxt: '미확인', lastUpdated: '2026-09-06', division: 'site', note: 'adbles.com www 별칭' },
+        { id: uid(), domain: 'isatips.adbles.com', platform: '직접 호스팅 (Vercel)', parentDomain: 'adbles.com', repoKey: 'isatipsadbles',
+          approval: '미확인', adsTxt: '미확인', lastUpdated: '2026-09-07', division: 'rev', note: '이사준비백서(isatips) — 콘텐츠 사이트. 네이버 지식iN 답변·자동 포스팅 에이전트 연동, IndexNow 색인 제출(네이버·빙) 적용' },
+        { id: uid(), domain: 'vpn.adbles.com', platform: '직접 호스팅 (Vercel)', parentDomain: 'adbles.com', repoKey: 'vpn',
+          approval: '미확인', adsTxt: '미확인', lastUpdated: '2026-09-07', division: 'rev', note: 'VPN 제휴 사이트 — 총 72개 URL sitemap.xml 통합·rss.xml 추가, robots.txt 네이버 Yeti 허용 및 IndexNow 제출 적용' },
+        { id: uid(), domain: 'myreceipt.adbles.com', platform: '직접 호스팅 (Vercel)', parentDomain: 'adbles.com', repoKey: 'adbles',
+          approval: '미확인', adsTxt: '미확인', lastUpdated: '2026-09-06', division: 'site', note: 'dev/adbles 코드베이스에서 확인 — 용도 확인 필요' },
+        { id: uid(), domain: 'proshot.adbles.com', platform: '직접 호스팅 (Vercel)', parentDomain: 'adbles.com', repoKey: 'adbles',
+          approval: '미확인', adsTxt: '미확인', lastUpdated: '2026-09-06', division: 'site', note: 'dev/adbles 코드베이스에서 확인 — 용도 확인 필요' },
+        { id: uid(), domain: 'spekers.co.kr', platform: 'Tistory에 연결됨', parentDomain: '',
+          approval: '준비 중', adsTxt: '찾을 수 없음', lastUpdated: '2026-08-29', division: 'rev', note: '' },
+        { id: uid(), domain: 'noluga.com', platform: 'Tistory에 연결됨', parentDomain: '',
+          approval: '준비 중', adsTxt: '찾을 수 없음', lastUpdated: '2026-08-29', division: 'rev', note: '' },
+        { id: uid(), domain: 'hq.noluga.com', platform: 'Cloudflare Workers (커스텀 도메인)', parentDomain: 'noluga.com',
+          approval: '해당 없음 (사내)', adsTxt: '해당 없음', lastUpdated: '2026-09-06', division: 'site',
+          note: '애드블스 경영본부 상시 웹 대시보드 (PIN 보안 세션 인증 적용)' },
+        { id: uid(), domain: 'japan.noluga.com', platform: 'Cloudflare Workers (독립 배포)', parentDomain: 'noluga.com', repoKey: 'japantravelsite',
+          approval: '미확인', adsTxt: '미확인', lastUpdated: '2026-09-06', division: 'rev',
+          note: '일본여행 사이트 — 제휴링크 17개(아고다·클룩) 가이드 25편 연동 배포, 모바일 375px 반응형 실측 최적화(본문폭 92px→347px 복원, OTA 버튼 겹침 해결), 도쿄 지하철 패스 24시간권 랜딩 컴포넌트 제작, RSS·IndexNow·네이버 사이트 검증 적용(9/7)' },
+        { id: uid(), domain: 'atttrip.com', platform: 'Blogger에 연결됨', parentDomain: '',
+          approval: '준비 중', adsTxt: '승인됨', lastUpdated: '2026-08-29', division: 'rev', note: '' },
+        { id: uid(), domain: 'jeakyung.com', platform: '직접 호스팅', parentDomain: '',
+          approval: '미확인', adsTxt: '미확인', lastUpdated: '2026-09-06', division: 'log',
+          note: '재경물류/재경닷컴 그룹웨어 — dev 폴더에는 현재 없어 메모리 기록 기준으로 등록. 실제 배포 상태 재확인 필요' },
+        { id: uid(), domain: 'suriwiki.com', platform: 'Cloudflare Workers (커스텀 도메인)', parentDomain: '', repoKey: 'suriwiki',
+          approval: '승인됨', adsTxt: '해당 없음', lastUpdated: '2026-09-08', division: 'site',
+          note: '수리위키(우리 동네 집수리) — Cloudflare Workers Static Assets 프로덕션 배포 완료 (200 OK), 419개 지역×키워드 pSEO 페이지 및 사이트 모음(/site) 라이브 운영 중' }
+      ],
+      affiliates: [
+        { id: uid(), name: '텐핑', priority: 'main', watchClosely: false, checkMethod: '브라우저 자동조회 시도', lastChecked: '', revenueNote: '', memo: '' },
+        { id: uid(), name: '쿠팡파트너스', priority: 'main', watchClosely: true, checkMethod: '수동 확인 필요 (자동조회 차단됨)', lastChecked: '', revenueNote: '', memo: '집중 모니터링 대상' },
+        { id: uid(), name: 'LinkPrice Affiliate Center (링크프라이스)', priority: 'main', watchClosely: false, checkMethod: '브라우저 자동조회 시도', lastChecked: '', revenueNote: '', memo: '' },
+        { id: uid(), name: '애드릭스 (CPA·CPS·CPC 제휴마케팅)', priority: 'main', watchClosely: false, checkMethod: '브라우저 자동조회 시도', lastChecked: '', revenueNote: '', memo: '' },
+        { id: uid(), name: '디비센스', priority: 'main', watchClosely: false, checkMethod: '브라우저 자동조회 시도', lastChecked: '', revenueNote: '', memo: '' },
+        { id: uid(), name: '디비디비딥', priority: 'main', watchClosely: false, checkMethod: '브라우저 자동조회 시도', lastChecked: '', revenueNote: '', memo: '가입 목록에 2건 표시됨 — 계정 통합 여부 확인 필요' },
+        { id: uid(), name: 'GamsGo', priority: 'sub', watchClosely: false, checkMethod: '수동 확인', lastChecked: '', revenueNote: '', memo: '' },
+        { id: uid(), name: 'NordVPN affiliates', priority: 'sub', watchClosely: false, checkMethod: '수동 확인', lastChecked: '', revenueNote: '', memo: 'VPN 제휴 사이트(vpn-affiliate-site)와 연결' },
+        { id: uid(), name: '세시간전', priority: 'sub', watchClosely: false, checkMethod: '수동 확인', lastChecked: '', revenueNote: '', memo: '' },
+        { id: uid(), name: '디비팩토리', priority: 'sub', watchClosely: false, checkMethod: '수동 확인', lastChecked: '', revenueNote: '', memo: '' },
+        { id: uid(), name: '뉴스픽 파트너스', priority: 'sub', watchClosely: false, checkMethod: '수동 확인', lastChecked: '', revenueNote: '', memo: '' },
+        { id: uid(), name: '트립닷컴 파트너스 플랫폼', priority: 'sub', watchClosely: false, checkMethod: '수동 확인', lastChecked: '', revenueNote: '', memo: '카카오계정으로 가입 · 일본여행 제휴(japan-travel-affiliate)와 연결' },
+        { id: uid(), name: 'Awin (부킹닷컴 제휴)', priority: 'sub', watchClosely: false, checkMethod: '수동 확인', lastChecked: '', revenueNote: '', memo: 'playskang@gmail.com / lamrich12… 계정으로 가입' }
+      ],
+      devProjects: [
+        { id: uid(), folder: '수리위키 개발', division: 'site', note: '수리위키 플랫폼 개발/운영', lastUpdated: '' },
+        { id: uid(), folder: '재경사이트 개발/운영', division: 'log', note: '재경물류/그룹웨어 사이트 개발·운영', lastUpdated: '2026-09-03' },
+        { id: uid(), folder: '애드블스 개발', division: 'site', repoKey: 'adbles', note: 'adbles.com 허브 — Vercel 프로덕션 배포 완료(200 OK). TypeScript 타입 에러(slug_prefix_map) 수정, 커스텀 도메인 Alias 연결, 브랜드명 퇴직생활연구소 전환 반영, IndexNow 자동 제출 스크립트 추가', lastUpdated: '2026-09-07' },
+        { id: uid(), folder: '12.keyword tree vpn (pSEO 이사업체)', division: 'con', note: '이사업체 pSEO 키워드트리 콘텐츠', lastUpdated: '' },
+        { id: uid(), folder: 'isatipsadbles', division: 'con', repoKey: 'isatipsadbles', note: '이사준비백서 — 네이버 지식iN 답변·자동 포스팅 에이전트(jisikin) 구축 및 병합(#2~#4), IndexNow 색인 제출 적용', lastUpdated: '2026-09-07' },
+        { id: uid(), folder: 'jeakyung-assets', division: 'log', note: 'HL홀딩스 안전보건 평가자료', lastUpdated: '' },
+        { id: uid(), folder: 'vpn', division: 'rev', repoKey: 'vpn', note: 'VPN 제휴사이트 — 지식인 롱테일 리서치 20개 포스팅 배포(PR #51~54), 총 72개 URL sitemap.xml 통합·rss.xml 추가, 네이버 Yeti 허용 및 IndexNow 제출 스크립트 적용', lastUpdated: '2026-09-07' },
+        { id: uid(), folder: 'teogisa', division: '', note: '용도 확인 필요', lastUpdated: '' },
+        { id: uid(), folder: 'battery', division: 'site', repoKey: 'battery', note: '배터리 정보 사이트 — battery.suriwiki.com (수리위키 연계), Cloudflare Workers 배포', lastUpdated: '2026-09-05' },
+        { id: uid(), folder: 'japantravelsite', division: 'rev', repoKey: 'japantravelsite', note: '일본여행 사이트 — 제휴링크 17개 통합 배포, 모바일 375px 실측 최적화, 도쿄 지하철 패스 24시간권 랜딩 컴포넌트(TokyoPassLanding.tsx) 제작(tsc 통과), RSS·IndexNow·네이버 사이트 검증 적용', lastUpdated: '2026-09-07' },
+        { id: uid(), folder: 'keyword', division: 'con', repoKey: 'keyword', note: '키워드 발굴 엔진 — 네이버/구글 롱테일 키워드 자동 발굴, 일본여행 100선 및 롱테일 키워드 추출 파이프라인 가동', lastUpdated: '2026-09-06' },
+        { id: uid(), folder: 'newsiteplan', division: 'site', repoKey: 'newsiteplan', note: '신규 사이트 스캐폴딩 플랫폼 — 기획 PRD 생성 및 보일러플레이트 자동 생성 엔진', lastUpdated: '2026-09-06' },
+        { id: uid(), folder: 'chonan-dongnamgu', division: 'rev', repoKey: 'chonan-dongnamgu', note: '천안 동남구 포털 — Cloudflare Workers 배포(chonan-dongnamgu.noluga.com), 소노벨 천안 아고다 제휴 딥링크 및 3대 OTA 가격비교 연동, sitemap.xml 색인 대응', lastUpdated: '2026-09-07' }
+      ],
+      // dev 폴더 git 저장소를 직접 스캔(device_bash)해 얻은 실제 작업 현황.
+      // 이 데이터는 대시보드가 스스로 갱신하지 못한다(브라우저는 회장님 컴퓨터의 git에 접근 불가) —
+      // Claude 세션이 주기적으로 스캔해서 이 스냅샷을 갱신해줘야 한다. antigravityScannedAt로 버전 관리.
+      antigravityScannedAt: '2026-09-07T15:35:00+09:00',
+      antigravityActivity: [
+        { id: uid(), repoKey: 'chonan-dongnamgu', repoName: 'chonan-dongnamgu (천안 동남구 숙소·여행 포털)', lastAuthor: 'Antigravity',
+          lastCommitAt: '2026-09-07T15:33:00+09:00',
+          lastCommitMsg: '소노벨 천안 아고다 제휴 딥링크 및 3대 OTA(여기어때·야놀자·아고다) 가격비교 배포 (chonan-dongnamgu.noluga.com)', pendingCount: 0,
+          recentCommits: [
+            { date: '09-07 15:33', msg: 'feat(affiliate): 소노벨 천안 아고다 제휴 딥링크(3ha.in/r/687229) 연동 및 실시간 가격비교 배포' },
+            { date: '09-07 15:27', msg: 'feat(site): 동남구 숙소/여행/맛집/생활 허브 페이지(stay.html 외) 개편' },
+            { date: '09-07 15:17', msg: 'feat(seo): sitemap.xml 생성 및 네이버/빙 검색엔진 색인 대응' },
+            { date: '09-07 15:04', msg: 'feat(deploy): Cloudflare Workers 프로덕션 배포 완료 (chonan-dongnamgu.noluga.com)' }
+          ]},
+        { id: uid(), repoKey: 'adbles', repoName: 'adbles (adbles.com 허브)', lastAuthor: 'jeakyungdrive01-art (Antigravity)',
+          lastCommitAt: '2026-09-07T12:02:10+09:00',
+          lastCommitMsg: 'Merge branch \'feat/eitc-semiannual-2026\' into main', pendingCount: 24,
+          recentCommits: [
+            { date: '09-07 12:02', msg: 'Merge branch \'feat/eitc-semiannual-2026\' into main (2026 근로장려금 반기신청 가이드 2편 & 인포그래픽 12종 추가)' },
+            { date: '09-07 12:02', msg: 'feat(affiliate): 천안 숙박 제휴 링크 최신 동기화' },
+            { date: '09-07 11:21', msg: 'feat(affiliate): 제휴 링크 동기화 파이프라인 세 조각을 함께 커밋' },
+            { date: '09-07 11:17', msg: 'chore(company): 10대 에이전트 조직 정의를 5대 본부 체계로 동기화' },
+            { date: '09-07 08:15', msg: 'feat(seo): IndexNow 제출용 --all 플래그 및 npm 스크립트 추가' }
+          ]},
+        { id: uid(), repoKey: 'isatipsadbles', repoName: 'isatipsadbles (이사준비백서)', lastAuthor: 'playskang-svg (PR 병합)',
+          lastCommitAt: '2026-09-07T10:04:33+09:00',
+          lastCommitMsg: 'fix(jisikin): 지역 오탐 제거와 정보 밀도 어휘 확장 (#4)', pendingCount: 4,
+          recentCommits: [
+            { date: '09-07 10:04', msg: 'fix(jisikin): 지역 오탐 제거와 정보 밀도 어휘 확장 (#4)' },
+            { date: '09-07 09:55', msg: '지식인 에이전트 병합 — jisikin 구조 + kin-agent 강점 흡수 (#3)' },
+            { date: '09-07 09:55', msg: 'feat(content): 이사 파손·분실 보상 절차 글 추가 (#2)' },
+            { date: '09-07 09:40', msg: 'feat(kin): 네이버 지식iN 답변 및 자동 포스팅 에이전트 구축' },
+            { date: '09-07 08:21', msg: 'feat(seo): IndexNow를 네이버 서치어드바이저·빙·IndexNow.org에 제출' }
+          ]},
+        { id: uid(), repoKey: 'japantravelsite', repoName: 'japantravelsite (japan.noluga.com)', lastAuthor: 'jeakyungdrive01-art (Antigravity)',
+          lastCommitAt: '2026-09-07T08:32:44+09:00',
+          lastCommitMsg: 'feat(seo): support /rss route alias for naver search advisor', pendingCount: 25,
+          recentCommits: [
+            { date: '09-07 08:32', msg: 'feat(seo): support /rss route alias for naver search advisor' },
+            { date: '09-07 08:29', msg: 'feat(seo): add naver site verification meta tag and html file' },
+            { date: '09-07 08:26', msg: 'feat(seo): add noluga.com indexnow support and proxy worker' },
+            { date: '09-07 08:23', msg: 'feat(seo): add rss feed and automated IndexNow submission script' },
+            { date: '09-07 07:53', msg: 'fix(nav): make mobile hamburger menu functional' }
+          ]},
+        { id: uid(), repoKey: 'vpn', repoName: 'vpn (vpn.adbles.com)', lastAuthor: 'jeakyungdrive01-art (Antigravity)',
+          lastCommitAt: '2026-09-07T08:15:53+09:00',
+          lastCommitMsg: 'feat(seo): add IndexNow submission script and npm command', pendingCount: 0,
+          recentCommits: [
+            { date: '09-07 08:15', msg: 'feat(seo): add IndexNow submission script and npm command' },
+            { date: '09-07 07:58', msg: 'feat(seo): consolidate all 72 URLs into sitemap.xml and add rss.xml for Naver Search Advisor' },
+            { date: '09-07 07:48', msg: 'fix(seo): robots.txt에 네이버 검색로봇(Yeti) 명시적 허용 추가' },
+            { date: '09-04 13:32', msg: 'Publish batch 4/4 (지식인 롱테일 리서치): 디바이스별 문제해결 6개 + sitemap 갱신 (#54)' },
+            { date: '09-04 13:26', msg: 'Publish batch 3/4 (지식인 롱테일 리서치): 팩트체크·오해바로잡기 5개 (#53)' }
+          ]},
+        { id: uid(), repoKey: 'newsiteplan', repoName: 'newsiteplan (신규 사이트 스캐폴딩)', lastAuthor: 'jeakyungdrive01-art (Antigravity)',
+          lastCommitAt: '2026-09-06T18:06:04+09:00',
+          lastCommitMsg: 'Initial commit from Create Next App', pendingCount: 10,
+          recentCommits: [
+            { date: '09-06 18:06', msg: 'Initial commit from Create Next App (도쿄패스 PRD·스캐폴딩 엔진 베이스)' }
+          ]},
+        { id: uid(), repoKey: 'keyword', repoName: 'keyword (키워드 발굴 엔진)', lastAuthor: 'jeakyungdrive01-art (Antigravity)',
+          lastCommitAt: '2026-09-06T17:57:37+09:00',
+          lastCommitMsg: 'Initial commit from Create Next App', pendingCount: 11,
+          recentCommits: [
+            { date: '09-06 17:57', msg: 'Initial commit from Create Next App (키워드 발굴기 베이스 구축)' }
+          ]},
+        { id: uid(), repoKey: 'battery', repoName: 'battery (battery.suriwiki.com)', lastAuthor: 'jeakyungdrive01-art (Antigravity)',
+          lastCommitAt: '2026-09-05T00:12:27+09:00',
+          lastCommitMsg: 'docs: Link AI Studio guide in CLAUDE.md', pendingCount: 0,
+          recentCommits: [
+            { date: '09-05 00:12', msg: 'docs: Link AI Studio guide in CLAUDE.md' },
+            { date: '09-05 00:11', msg: 'docs: Organize AI_STUDIO_GUIDE.md into docs and skill directories' },
+            { date: '09-05 00:09', msg: 'feat: Enforce GitHub + Cloudflare + Supabase architecture in AI Studio and add CI/CD workflow' },
+            { date: '09-05 00:05', msg: 'docs: Add CLAUDE.md for native Claude Code skill compatibility' },
+            { date: '09-05 00:01', msg: 'docs: Update auto-publish-c/auto_publish_cl_su skills with GitHub CLI automation' }
+          ]}
+      ]
+    };
+  }
+  function unfreeze(obj){
+    return obj == null ? obj : JSON.parse(JSON.stringify(obj));
+  }
+
+  async function loadData(){
+    let remote = null, local = null;
+    if (db) {
+      try {
+        const snap = await withTimeout(db.doc(DB_PATH).get(), 5000);
+        if (snap && !snap.__timedOut && snap.exists) remote = unfreeze(snap.data());
+      } catch(e){ remote = null; }
+    }
+    local = unfreeze(loadLocal());
+
+    // 둘 다 있으면 lastUpdated가 최신인 쪽을 사용
+    let d = null;
+    if (remote && local) d = (local.lastUpdated || '') > (remote.lastUpdated || '') ? local : remote;
+    else d = remote || local;
+    if (d) {
+        let migrated = false;
+        if (!d.logs) { d.logs = defaultData().logs; migrated = true; }
+        if (!d.sites) { d.sites = defaultData().sites; migrated = true; }
+        // adbles.com 서브도메인 + 재경 사이트 보강 (dev/adbles 코드베이스 및 메모리 기록에서 확인)
+        const newSites = defaultData().sites.filter(s=>
+          ['www.adbles.com','isatips.adbles.com','vpn.adbles.com','myreceipt.adbles.com','proshot.adbles.com','jeakyung.com'].includes(s.domain)
+        );
+        newSites.forEach(ns=>{
+          if (!d.sites.some(s=> s.domain===ns.domain)){
+            d.sites.push(ns);
+            migrated = true;
+          }
+        });
+        const vpnProj = d.divisions.reduce((found, dv)=> found || dv.projects.find(p=> p.name==='VPN 제휴 사이트'), null);
+        if (vpnProj && vpnProj.status === '보류'){
+          vpnProj.status = '진행';
+          vpnProj.note = '지식인 롱테일 콘텐츠 확장 중 — 총 70개 글·71페이지 라이브';
+          migrated = true;
+        }
+        const vpnLogText = 'VPN 제휴사이트 콘텐츠 확장 — 지식인 롱테일 리서치 20개 포스팅 배포 완료(PR #51~54, 4개 클러스터), 사이트 총 70개 글·71페이지 라이브, sitemap 갱신 완료 (Claude Code).';
+        if (!d.logs.some(l=> l.text===vpnLogText)){
+          d.logs.push({ id: uid(), date: '2026-09-06', division: 'rev', text: vpnLogText });
+          migrated = true;
+        }
+        const adblesSite = (d.sites||[]).find(s=> s.domain==='adbles.com');
+        if (adblesSite && adblesSite.note !== '프로덕션 배포 완료 (Vercel Edge / Next.js 16, 30개 라우트 최적화, www 308 리다이렉트, 제휴링크 55개 동기화). 커스텀 도메인 Alias 연결·브랜드명 퇴직생활연구소 전환 실서비스 반영 확인(9/7). 애드센스는 "정책 위반이 발견되었습니다" 반려(구체 항목 미명시), 소유권 확인은 통과, 검토 요청 횟수 소진 — 2026-09-16부터 재요청 가능'){
+          adblesSite.note = '프로덕션 배포 완료 (Vercel Edge / Next.js 16, 30개 라우트 최적화, www 308 리다이렉트, 제휴링크 55개 동기화). 커스텀 도메인 Alias 연결·브랜드명 퇴직생활연구소 전환 실서비스 반영 확인(9/7). 애드센스는 "정책 위반이 발견되었습니다" 반려(구체 항목 미명시), 소유권 확인은 통과, 검토 요청 횟수 소진 — 2026-09-16부터 재요청 가능';
+          adblesSite.lastUpdated = '2026-09-07';
+          migrated = true;
+        }
+        const adsenseLogText = 'adbles.com 애드센스 사이트 검토 요청 횟수 모두 소진 — 2026-09-16부터 재요청 가능.';
+        if (!d.logs.some(l=> l.text===adsenseLogText)){
+          d.logs.push({ id: uid(), date: '2026-09-06', division: 'site', text: adsenseLogText, important: true });
+          migrated = true;
+        }
+        const adsenseRetryTitle = 'adbles.com 애드센스 사이트 검토 재요청 (9/16 이후 가능)';
+        if (!d.directives.some(x=> x.title===adsenseRetryTitle)){
+          d.directives.push({ id: uid(), title: adsenseRetryTitle, division: 'site', assignee: '경영본부', due: '9/16', status: '지시', createdAt: new Date().toISOString() });
+          migrated = true;
+        }
+        const adsenseScheduleText = 'adbles.com 애드센스 사이트 검토 재요청';
+        if (!(d.secretaryTasks||[]).some(t=> t.text===adsenseScheduleText)){
+          d.secretaryTasks = d.secretaryTasks || [];
+          d.secretaryTasks.push({ id: uid(), date: '2026-09-16', text: adsenseScheduleText, status: '할일', createdAt: new Date().toISOString() });
+          migrated = true;
+        }
+        const adsenseReasonLog = 'adbles.com 애드센스 반려 사유 확인: "정책 위반이 발견되었습니다" — 구글이 구체 항목은 명시하지 않음. 사이트 소유권 확인은 통과. 9/16 재요청 전까지 콘텐츠 점검 필요.';
+        if (!d.logs.some(l=> l.text===adsenseReasonLog)){
+          d.logs.push({ id: uid(), date: '2026-09-06', division: 'site', text: adsenseReasonLog, important: true });
+          migrated = true;
+        }
+        const modooDirectives = [
+          { title: '모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)', due: '9/8' },
+          { title: '모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인', due: '9/8' },
+          { title: '모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조', due: '9/9' },
+          { title: 'adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완 (9/16 재요청 전)', due: '9/15' }
+        ];
+        modooDirectives.forEach(md=>{
+          if (!d.directives.some(x=> x.title===md.title)){
+            d.directives.push({ id: uid(), title: md.title, division: 'site', assignee: '본인', due: md.due, status: '지시', createdAt: new Date().toISOString() });
+            migrated = true;
+          }
+        });
+        const modooTasks = [
+          { date: '2026-09-14', text: '모두의창업 로컬트랙 신청서 제출 (마감 2~3일 전 권고 — 이 날 처리)' },
+          { date: '2026-09-17', text: '[마감] 모두의창업 로컬트랙 접수 16:00 정각 종료 — 알림톡 수신 확인 필수' }
+        ];
+        d.secretaryTasks = d.secretaryTasks || [];
+        modooTasks.forEach(mt=>{
+          if (!d.secretaryTasks.some(t=> t.text===mt.text)){
+            d.secretaryTasks.push({ id: uid(), date: mt.date, text: mt.text, status: '할일', createdAt: new Date().toISOString() });
+            migrated = true;
+          }
+        });
+        const modooLogText = '모두의창업 로컬트랙 2차 접수 마감 2026-09-17 16:00 확인. 애드블스 개업일 2025-12-26으로 업력 요건(2019-08-21~2026-08-20) 충족 — 창업 3년 이내 기업으로 신청 가능. 대표자 명의 쟁점 확인 필요.';
+        if (!d.logs.some(l=> l.text===modooLogText)){
+          d.logs.push({ id: uid(), date: '2026-09-06', division: 'site', text: modooLogText, important: true });
+          migrated = true;
+        }
+        if (!d.affiliates) { d.affiliates = defaultData().affiliates; migrated = true; }
+        if (!d.devProjects) { d.devProjects = defaultData().devProjects; migrated = true; }
+        // 안티그래비티 작업현황 — Claude 세션이 dev 폴더 git 로그를 스캔해 만든 스냅샷.
+        // antigravityScannedAt가 최신 스캔 시각과 다르면(=더 새 스캔이 나오면) 통째로 갱신한다.
+        if (!d.antigravityActivity || d.antigravityScannedAt !== defaultData().antigravityScannedAt){
+          d.antigravityActivity = defaultData().antigravityActivity;
+          d.antigravityScannedAt = defaultData().antigravityScannedAt;
+          migrated = true;
+        }
+        // battery/japantravelsite 저장소를 개발현황·사이트현황에 새로 반영 (실제 dev 폴더 git 저장소 재스캔 결과)
+        ['battery','japantravelsite'].forEach(rk=>{
+          const seedProj = defaultData().devProjects.find(p=> p.repoKey===rk);
+          if (seedProj && !d.devProjects.some(p=> p.repoKey===rk)){
+            d.devProjects.push(seedProj);
+            migrated = true;
+          }
+        });
+        const seedNoluga = defaultData().sites.find(s=> s.domain==='japan.noluga.com');
+        if (seedNoluga && !d.sites.some(s=> s.domain==='japan.noluga.com')){
+          d.sites.push(seedNoluga);
+          migrated = true;
+        }
+        // japan.noluga.com 제휴링크 통합·배포 완료 반영 (기존에 이미 등록돼 있던 경우도 최신 내용으로 갱신)
+        const nolugaSite = (d.sites||[]).find(s=> s.domain==='japan.noluga.com');
+        if (nolugaSite && seedNoluga && nolugaSite.note !== seedNoluga.note){
+          nolugaSite.note = seedNoluga.note;
+          nolugaSite.lastUpdated = seedNoluga.lastUpdated;
+          migrated = true;
+        }
+        // 기존 항목에 repoKey(안티그래비티 활동 연결용)가 빠져 있으면 채운다.
+        const repoKeyMap = { '애드블스 개발':'adbles', 'isatipsadbles':'isatipsadbles', 'vpn':'vpn' };
+        d.devProjects.forEach(p=>{
+          if (!p.repoKey && repoKeyMap[p.folder]){ p.repoKey = repoKeyMap[p.folder]; migrated = true; }
+        });
+        const siteRepoKeyMap = { 'adbles.com':'adbles', 'www.adbles.com':'adbles', 'isatips.adbles.com':'isatipsadbles', 'myreceipt.adbles.com':'adbles', 'proshot.adbles.com':'adbles', 'vpn.adbles.com':'vpn' };
+        d.sites.forEach(s=>{
+          if (!s.repoKey && siteRepoKeyMap[s.domain]){ s.repoKey = siteRepoKeyMap[s.domain]; migrated = true; }
+        });
+        if (!d.staffOffices) { d.staffOffices = defaultData().staffOffices; migrated = true; }
+        if (!d.secretaryTasks) { d.secretaryTasks = []; migrated = true; }
+        const execOffice = d.staffOffices && d.staffOffices.find(x=> x.id==='exec');
+        if (execOffice && execOffice.note !== defaultData().staffOffices[0].note){
+          execOffice.note = defaultData().staffOffices[0].note;
+          migrated = true;
+        }
+        ['con','mkt'].forEach(divId=>{
+          if (!d.divisions.find(x=> x.id===divId)){
+            const seedDiv = defaultData().divisions.find(x=> x.id===divId);
+            d.divisions.push(seedDiv);
+            migrated = true;
+          }
+        });
+        // 재경물류를 최하단으로 재배치 + 코드 재부여 + 컨설팅 고객사 설명 반영
+        const desiredOrder = ['rev','site','con','mkt','log'];
+        const currentOrder = d.divisions.map(x=> x.id).join(',');
+        const wantOrder = desiredOrder.filter(id=> d.divisions.find(x=> x.id===id)).join(',');
+        if (currentOrder !== wantOrder){
+          d.divisions.sort((a,b)=> desiredOrder.indexOf(a.id) - desiredOrder.indexOf(b.id));
+          const codeMap = { rev:'REV-01', site:'SITE-02', con:'CON-03', mkt:'MKT-04', log:'LOG-05' };
+          d.divisions.forEach(x=>{ if (codeMap[x.id]) x.code = codeMap[x.id]; });
+          migrated = true;
+        }
+        const logDiv = d.divisions.find(x=> x.id==='log');
+        if (logDiv && !logDiv.note){
+          logDiv.note = '컨설팅 고객사 — 업무 지원(안전·법률) + 사이트/그룹웨어 관리 대행. 현재 adbles 수입원 중 하나.';
+          migrated = true;
+        }
+        d.divisions.forEach(x=>{ if (x.note===undefined){ x.note=''; migrated = true; } });
+        d.divisions.forEach(x=>{ if (x.head===undefined || x.head===''){ x.head='Claude (겸직)'; migrated = true; } });
+        d.divisions.forEach(x=>{
+          (x.teams||[]).forEach(tm=>{
+            if (tm.head===undefined || tm.head===''){ tm.head = 'Claude (겸직)'; migrated = true; }
+          });
+        });
+        d.divisions.forEach(x=>{
+          if (!x.teams){
+            const seedDiv = defaultData().divisions.find(y=> y.id===x.id);
+            x.teams = seedDiv ? seedDiv.teams : [];
+            migrated = true;
+          }
+        });
+        const execOfficeHead = d.staffOffices && d.staffOffices.find(x=> x.id==='exec');
+        if (execOfficeHead && execOfficeHead.head===undefined){
+          execOfficeHead.head = 'Claude (경영본부장 겸 사장)';
+          migrated = true;
+        }
+        const localBridgeTitle = '로컬브릿지 AI(모두의창업) 제출자료 최종 정리 — 경영본부장 겸 사장 직접 주관';
+        if (!d.directives.some(x=> x.title===localBridgeTitle)){
+          d.directives.push({ id: uid(), title: localBridgeTitle, division: 'site', assignee: '경영본부', due: '', status: '지시', createdAt: new Date().toISOString() });
+          migrated = true;
+        }
+        const nolugaAffLogText = 'japantravelsite(japan.noluga.com) — 제휴링크 17개(아고다 8·클룩 9)를 가이드 글 25편 전체에 통합 배포 완료. 경영본부장 겸 사장 소스코드 리뷰: 매핑 정합성 100%(누락·오타 없음), 라이브 사이트 반영 확인.';
+        if (!d.logs.some(l=> l.text===nolugaAffLogText)){
+          d.logs.push({ id: uid(), date: '2026-09-06', division: 'rev', text: nolugaAffLogText });
+          migrated = true;
+        }
+        // 신규 사이트 및 업데이트 마이그레이션
+        const seedHq = defaultData().sites.find(s=> s.domain==='hq.noluga.com');
+        if (seedHq && !d.sites.some(s=> s.domain==='hq.noluga.com')){
+          d.sites.push(seedHq);
+          migrated = true;
+        }
+        const nolugaMobileSite = (d.sites||[]).find(s=> s.domain==='japan.noluga.com');
+        const seedJapan = defaultData().sites.find(s=> s.domain==='japan.noluga.com');
+        if (nolugaMobileSite && seedJapan && nolugaMobileSite.note !== seedJapan.note){
+          nolugaMobileSite.note = seedJapan.note;
+          nolugaMobileSite.lastUpdated = seedJapan.lastUpdated;
+          migrated = true;
+        }
+        // 신규 프로젝트 (keyword, newsiteplan) 마이그레이션
+        ['keyword', 'newsiteplan'].forEach(rk=>{
+          const seedProj = defaultData().devProjects.find(p=> p.repoKey===rk);
+          if (seedProj && !d.devProjects.some(p=> p.repoKey===rk)){
+            d.devProjects.push(seedProj);
+            migrated = true;
+          }
+        });
+        // 5대 본부장 및 팀 에이전트 조직 체계 마이그레이션
+        const seedDivs = defaultData().divisions;
+        d.divisions.forEach(curDiv => {
+          const sDiv = seedDivs.find(s => s.id === curDiv.id);
+          if (sDiv) {
+            if (!curDiv.head || curDiv.head === 'Claude (겸직)' || curDiv.head.includes('겸직')) {
+              curDiv.head = sDiv.head;
+              migrated = true;
+            }
+            if (!curDiv.teams || curDiv.teams.length === 0) {
+              curDiv.teams = sDiv.teams;
+              migrated = true;
+            } else {
+              sDiv.teams.forEach(st => {
+                const ct = curDiv.teams.find(t => t.name === st.name);
+                if (ct) {
+                  if (ct.head === 'Claude (겸직)' || !ct.head || ct.head.includes('Claude')) {
+                    ct.head = st.head;
+                    ct.scope = st.scope;
+                    migrated = true;
+                  }
+                } else {
+                  curDiv.teams.push(st);
+                  migrated = true;
+                }
+              });
+            }
+          }
+        });
+        const execOff = (d.staffOffices||[]).find(x=> x.id==='exec');
+        if (execOff && (!execOff.head || execOff.head.includes('Claude'))){
+          execOff.head = '영숙 실장 (사장 직속 보좌)';
+          migrated = true;
+        }
+
+        // 신규 사이트 (chonan-dongnamgu.noluga.com) 마이그레이션
+        const seedChonanSite = defaultData().sites.find(s=> s.domain==='chonan-dongnamgu.noluga.com');
+        if (seedChonanSite && !d.sites.some(s=> s.domain==='chonan-dongnamgu.noluga.com')){
+          d.sites.push(seedChonanSite);
+          migrated = true;
+        }
+
+        // 신규 devProjects (chonan-dongnamgu) 마이그레이션
+        const seedChonanProj = defaultData().devProjects.find(p=> p.folder==='chonan-dongnamgu');
+        if (seedChonanProj && !d.devProjects.some(p=> p.folder==='chonan-dongnamgu')){
+          d.devProjects.push(seedChonanProj);
+          migrated = true;
+        }
+
+        // 신규 로그 마이그레이션
+        const newLogTexts = [
+          { date: '2026-09-06', division: 'site', text: '경영본부 웹 대시보드 배포 완료 (hq.noluga.com, 보안 PIN 6323 적용)', important: true },
+          { date: '2026-09-06', division: 'rev', text: '제휴 스킬 구축 완료: isa-suri-site (오늘의집+숨고+쿠팡API) 신설 및 travelsite (OTA+쿠팡API) 업데이트' },
+          { date: '2026-09-06', division: 'site', text: 'Connect AI 10대 에이전트 매트릭스 조직 동기화 완료 (안그래 사장 & 5대 본부장 체계 + 기존 코다리/영숙/현빈 역량 100% 통합)', important: true },
+          { date: '2026-09-06', division: 'site', text: '[site 배포영] 신규 자동화 파이프라인 프로젝트 구축: keyword(키워드 발굴기) & newsiteplan(사이트 스캐폴딩 엔진) 베이스 가동' },
+          { date: '2026-09-06', division: 'site', text: '[디자인/품질] japantravelsite 모바일 반응형(375px) 실측 최적화 완료: 본문 칼럼 복원(92px→347px), OTA 버튼 겹침 해결, 전 라우트 가로 오버플로 0px 달성', important: true },
+          { date: '2026-09-06', division: 'site', text: '[site 배포영] 도쿄 지하철 패스 24시간권 인터랙티브 랜딩 컴포넌트(TokyoPassLanding.tsx) 제작 완료 — tsc 타입검사 통과.' },
+          { date: '2026-09-06', division: 'site', text: '[site 배포영] 공식 메인 사이트 adbles.com 프로덕션 배포 완료 — Next.js 16 Edge, SSL 정상, 30개 라우트 정적/동적 최적화.', important: true },
+          { date: '2026-09-07', division: 'site', text: 'adbles.com 커스텀 도메인 Vercel 검증·Alias 연결 완료. 브랜드명 퇴직생활연구소 전환이 실서비스에 반영된 것을 확인.', important: true },
+          { date: '2026-09-07', division: 'site', text: '[개발현황 스캔] 색인 확대 작업 일괄 확인 — isatipsadbles·vpn·japantravelsite·adbles 4개 저장소에 IndexNow 자동 제출 스크립트, RSS 피드, 네이버 서치어드바이저 사이트 검증을 추가한 커밋 확인.', important: true },
+          { date: '2026-09-07', division: 'con', text: 'isatipsadbles — 네이버 지식iN 답변·자동 포스팅 에이전트(jisikin) 구축 및 병합(#2~#4). 지역 오탐 제거·정보 밀도 어휘 확장까지 반영.' },
+          { date: '2026-09-07', division: 'rev', text: 'vpn.adbles.com — 전체 72개 URL을 sitemap.xml로 통합하고 rss.xml 추가, robots.txt에 네이버 검색로봇(Yeti) 명시적 허용.' },
+          { date: '2026-09-07', division: 'site', text: 'adbles — 제휴 링크 동기화 파이프라인 3개 구성요소 커밋(11:21). 이 커밋으로 adbles 미커밋 변경이 24건에서 4건으로 줄었다.' },
+          { date: '2026-09-07', division: 'site', text: 'hq.noluga.com 검색엔진 색인 차단 적용 — 전 응답 X-Robots-Tag noindex + 로그인 페이지 meta robots. robots.txt는 크롤링 허용(차단하면 noindex를 못 읽어 URL만 노출될 수 있고, Cloudflare 관리형 robots.txt와 규칙이 충돌).' },
+          { date: '2026-09-07', division: 'rev', text: '[rev 수익환/현빈] 천안 동남구 숙소 포털(chonan-dongnamgu.noluga.com) 아고다(Agoda) 제휴 딥링크(3ha.in/r/687229) 발급 및 3대 OTA(여기어때·야놀자·아고다) 실시간 가격비교 배포 완료', important: true },
+          { date: '2026-09-07', division: 'site', text: '[site 배포영/코다리] adbles.com 2026 근로장려금 반기신청 가이드 2편 및 인포그래픽 SVG 12종 머지 완료(56개 파일 3,528줄 커밋), 천안 숙박 제휴 링크 동기화', important: true },
+          { date: '2026-09-07', division: 'con', text: '[con 문맥현/글단비] isatipsadbles 네이버 지식iN 자동 답변 & 포스팅 에이전트(jisikin) 구축 완료 — 질문 수집·답변 작성·문서 매칭·포스팅 파이프라인 가동', important: true },
+          { date: '2026-09-07', division: 'site', text: '[조직도 개편] 10대 AI 에이전트 매트릭스 조직도 동기화 — 5대 본부 산하 팀별 담당 에이전트(수익환, 현빈, 배포영, 코다리, 문맥현, 글단비, 루나, 상위권, 레오, 인스타, 디자이너) 배치 완료', important: true }
+        ];
+        newLogTexts.forEach(nl=>{
+          if (!d.logs.some(l=> l.text===nl.text)){
+            d.logs.push({ id: uid(), date: nl.date, division: nl.division, text: nl.text, important: nl.important || false });
+            migrated = true;
+          }
+        });
+
+        // 2026-09-07 안티그래비티 업데이트 반영 — 시드의 최신 메모를 기존 저장본에 덮어쓴다.
+        ['adbles.com','isatips.adbles.com','vpn.adbles.com','japan.noluga.com','chonan-dongnamgu.noluga.com'].forEach(dom=>{
+          const seed = defaultData().sites.find(s=> s.domain===dom);
+          const cur = (d.sites||[]).find(s=> s.domain===dom);
+          if (seed && cur && cur.note !== seed.note){
+            cur.note = seed.note;
+            cur.lastUpdated = seed.lastUpdated;
+            if (seed.repoKey && !cur.repoKey) cur.repoKey = seed.repoKey;
+            migrated = true;
+          }
+        });
+        ['애드블스 개발','isatipsadbles','vpn','japantravelsite','keyword','chonan-dongnamgu'].forEach(fd=>{
+          const seed = defaultData().devProjects.find(x=> x.folder===fd);
+          const cur = (d.devProjects||[]).find(x=> x.folder===fd);
+          if (seed && cur && cur.note !== seed.note){
+            cur.note = seed.note;
+            cur.lastUpdated = seed.lastUpdated;
+            if (seed.repoKey && !cur.repoKey) cur.repoKey = seed.repoKey;
+            migrated = true;
+          }
+        });
+
+        // 안티그래비티 스캔 데이터 갱신 마이그레이션
+        if (d.antigravityScannedAt !== defaultData().antigravityScannedAt){
+          d.antigravityScannedAt = defaultData().antigravityScannedAt;
+          d.antigravityActivity = defaultData().antigravityActivity;
+          migrated = true;
+        }
+        if (migrated) await saveData(d);
+        return d;
+    }
+    const fresh = defaultData();
+    await saveData(fresh);
+    return fresh;
+  }
+
+  function saveLocal(json){
+    try { localStorage.setItem(STORAGE_KEY, json); return true; }
+    catch(e){ console.error('local save failed', e); return false; }
+  }
+
+  function loadLocal(){
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch(e){ return null; }
+  }
+
+  async function saveData(data){
+    data.lastUpdated = new Date().toISOString();
+    const json = JSON.stringify(data);
+
+    // 1순위: 브라우저 로컬 저장 (즉시, 확실함)
+    const localOk = saveLocal(json);
+
+    // 2순위: Artifact db capability (조직 계정 간 동기화용, 실패할 수 있음)
+    let remoteOk = false;
+    if (db) {
+      try {
+        const res = await withTimeout(db.doc(DB_PATH).set(data), 5000);
+        remoteOk = !(res && res.__timedOut);
+      } catch(e){
+        console.warn('remote save failed, local copy kept', e);
+      }
+    }
+
+    if (remoteOk) updateSyncUI('저장됨 (계정 간 동기화)', nowTime());
+    else if (localOk) updateSyncUI('이 기기에만 저장됨 (db 미연결)', nowTime());
+    else { updateSyncUI('저장 실패', '—'); showToast('저장 실패 — 데이터가 보존되지 않았습니다'); }
+  }
+
+  function nowTime(){
+    return new Date().toLocaleTimeString('ko-KR', {hour:'2-digit', minute:'2-digit', second:'2-digit'});
+  }
+
+  function fmtDateTime(iso){
+    if (!iso) return '—';
+    const d = new Date(iso);
+    return d.toLocaleString('ko-KR', { month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit' });
+  }
+
+  function renderLastUpdated(){
+    const el = document.getElementById('lastUpdatedLine');
+    if (el) el.textContent = '최종 업데이트: ' + fmtDateTime(state && state.lastUpdated);
+  }
+
+  let tickerItems = [];
+  let tickerIndex = 0;
+  let tickerTimer = null;
+
+  function buildTickerItems(){
+    if (!state) return [];
+    const items = [];
+    const todayStr = new Date().toISOString().slice(0,10);
+    state.logs.filter(l=> l.date===todayStr).forEach(l=> items.push('[오늘] ' + l.text));
+    state.logs.filter(l=> l.important && l.date!==todayStr).forEach(l=> items.push('[중요] ' + l.text));
+    (state.sites||[]).filter(s=> s.approval==='주의 필요').forEach(s=> items.push('[사이트 주의] ' + s.domain + ' 승인 상태 확인 필요'));
+    (state.antigravityActivity||[]).filter(a=> a.pendingCount>0).forEach(a=> items.push('[안티그래비티] ' + a.repoName + ' 미커밋 변경 ' + a.pendingCount + '건'));
+    return items;
+  }
+
+  function refreshTicker(){
+    tickerItems = buildTickerItems();
+    tickerIndex = 0;
+    const bar = document.getElementById('tickerBar');
+    const textEl = document.getElementById('tickerText');
+    if (tickerTimer) { clearInterval(tickerTimer); tickerTimer = null; }
+    if (!tickerItems.length){
+      bar.classList.add('empty');
+      return;
+    }
+    bar.classList.remove('empty');
+    textEl.textContent = tickerItems[0];
+    if (tickerItems.length > 1){
+      tickerTimer = setInterval(()=>{
+        tickerIndex = (tickerIndex + 1) % tickerItems.length;
+        textEl.textContent = tickerItems[tickerIndex];
+      }, 4000);
+    }
+  }
+
+  // 매일 처음 열릴 때(어느 기기든) 그날의 부서별 자동 스탠드업 미팅을 1회 생성.
+  // 서버 상시 자동화가 아니라, 그날 누군가 대시보드를 열었을 때 생성되는 방식.
+  async function ensureDailyMeeting(){
+    if (!state) return;
+    const todayStr = new Date().toISOString().slice(0,10);
+    if (state.meetings.some(m=> m.date===todayStr && m.auto)) return;
+
+    const agenda = [];
+    state.divisions.forEach(div=>{
+      const openDirs = state.directives.filter(d=> d.division===div.id && d.status!=='완료').length;
+      const activeProjects = div.projects.filter(p=> p.status==='진행').length;
+      agenda.push(`${div.code} ${div.name} — 진행 프로젝트 ${activeProjects}건 · 미완료 지시 ${openDirs}건`);
+    });
+
+    const actions = [];
+    (state.sites||[]).filter(s=> s.approval==='주의 필요').forEach(s=>
+      actions.push(`${s.domain} 승인 상태(주의 필요) 재확인`));
+    const overdueDirs = state.directives.filter(d=> d.status==='지시' && !d.division);
+    if (overdueDirs.length){
+      actions.push(`미배정 작업지시 ${overdueDirs.length}건 사업부 배정`);
+    }
+
+    state.meetings.push({
+      id: uid(), date: todayStr, title: '일일 스탠드업 (자동)',
+      agenda, actions, createdAt: new Date().toISOString(), auto: true
+    });
+    actions.forEach(a=>{
+      state.directives.push({ id: uid(), title: a, division: null, assignee: '경영본부', due: '', status: '지시', createdAt: new Date().toISOString() });
+    });
+    await saveData(state);
+    if (activeTab==='meetings' || activeTab==='overview') render();
+  }
+
+  function showToast(msg){
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(()=> t.classList.remove('show'), 1600);
+  }
+
+  function updateSyncUI(status, time){
+    const s = document.getElementById('syncStatus');
+    const t = document.getElementById('syncTime');
+    if (s) s.textContent = status;
+    if (t) t.textContent = time;
+  }
+
+  function markSaved(){
+    updateSyncUI('불러옴', nowTime());
+  }
+
+  // 페이지가 열려 있는 동안 10분마다 진행현황 스냅샷을 자동 기록.
+  // (탭이 닫혀 있으면 동작하지 않음 — 서버 상시 자동화가 아니라 뷰어 세션 내 자동화)
+  function startAutoReportTimer(){
+    setInterval(async ()=>{
+      if (!state) return;
+      const now = new Date();
+      const dateStr = now.toISOString().slice(0,10);
+      const timeStr = now.toLocaleTimeString('ko-KR', {hour:'2-digit', minute:'2-digit'});
+      const openCount = state.directives.filter(d=> d.status!=='완료').length;
+      const doneCount = state.directives.filter(d=> d.status==='완료').length;
+      state.logs.push({
+        id: uid(), date: dateStr, division: null,
+        text: `[자동 진행현황] 미완료 지시 ${openCount}건 · 완료 ${doneCount}건 (${timeStr} 자동 기록)`
+      });
+      await saveData(state);
+      if (activeTab==='daily') render();
+    }, 10*60*1000);
+  }
+
+  function fmt(n){
+    n = Number(n)||0;
+    return n.toLocaleString('ko-KR');
+  }
+
+  function divisionTotals(div){
+    return { revenue: div.revenue||0, budget: div.budget||0, count: div.projects.length };
+  }
+
+  // repoKey로 안티그래비티 작업현황(state.antigravityActivity)을 찾아 사이트/개발현황 카드에 뱃지로 붙인다.
+  function agFor(repoKey){
+    if (!repoKey || !state.antigravityActivity) return null;
+    return state.antigravityActivity.find(a=> a.repoKey===repoKey) || null;
+  }
+  function agBadgeHtml(repoKey){
+    const ag = agFor(repoKey);
+    if (!ag) return '';
+    const pending = ag.pendingCount>0 ? ` · 미커밋 변경 ${ag.pendingCount}건` : '';
+    return `<div class="site-meta" style="color:var(--amber);">
+      ⚙ 안티그래비티: ${fmtDateTime(ag.lastCommitAt)}${pending} — "${ag.lastCommitMsg}"
+    </div>`;
+  }
+
+  function renderKPI(){
+    const totalRevenue = state.divisions.reduce((s,d)=> s + (Number(d.revenue)||0), 0);
+    const totalBudget = state.divisions.reduce((s,d)=> s + (Number(d.budget)||0), 0);
+    const openDirectives = state.directives.filter(d=> d.status !== '완료').length;
+    const totalProjects = state.divisions.reduce((s,d)=> s + d.projects.length, 0);
+    document.getElementById('kpiRow').innerHTML = `
+      <div class="kpi" data-action="kpiDetail" data-kpi="revenue"><div class="kpi-val green">${fmt(totalRevenue)}</div><div class="kpi-label">월 수익(원)</div></div>
+      <div class="kpi" data-action="kpiDetail" data-kpi="budget"><div class="kpi-val amber">${fmt(totalBudget)}</div><div class="kpi-label">월 예산(원)</div></div>
+      <div class="kpi" data-action="kpiDetail" data-kpi="projects"><div class="kpi-val">${totalProjects}</div><div class="kpi-label">프로젝트</div></div>
+      <div class="kpi" data-action="kpiDetail" data-kpi="directives"><div class="kpi-val">${openDirectives}</div><div class="kpi-label">미완료 지시</div></div>
+    `;
+  }
+
+  function cycleStatus(current, options){
+    const i = options.indexOf(current);
+    return options[(i+1) % options.length];
+  }
+
+  // ---------- OVERVIEW ----------
+  function renderOverview(){
+    let html = '';
+    state.divisions.forEach(div=>{
+      const t = divisionTotals(div);
+      const openDirs = state.directives.filter(d=> d.division===div.id && d.status!=='완료').length;
+      html += `
+        <div class="div-card">
+          <div class="div-card-head">
+            <div><span class="div-code">${div.code}</span><div class="div-name">${div.name}</div></div>
+          </div>
+          <div class="div-stats">
+            <div><div class="lbl">수익</div>${fmt(t.revenue)}</div>
+            <div><div class="lbl">예산</div>${fmt(t.budget)}</div>
+            <div><div class="lbl">프로젝트</div>${t.count}</div>
+            <div><div class="lbl">미완료 지시</div>${openDirs}</div>
+          </div>
+        </div>`;
+    });
+    html += `
+      <div class="section-head" style="margin-top:6px;"><h2>요약 리포트</h2>
+        <div style="display:flex;gap:6px;">
+          <button class="btn btn-ghost" data-action="goDaily">일자별 진행현황 ›</button>
+          <button class="btn btn-ghost" id="copyReportBtn">복사</button>
+        </div>
+      </div>
+      <div class="report-box" id="reportBox">${buildReportText()}</div>
+    `;
+    document.getElementById('tabContent').innerHTML = html;
+    const copyBtn = document.getElementById('copyReportBtn');
+    if (copyBtn) copyBtn.addEventListener('click', ()=>{
+      const txt = buildReportText();
+      navigator.clipboard.writeText(txt).then(()=> showToast('리포트 복사됨')).catch(()=> showToast('복사 실패'));
+    });
+  }
+
+  function buildReportText(){
+    const lines = [];
+    lines.push(`[애드블스 HQ 리포트]`);
+    state.divisions.forEach(div=>{
+      const t = divisionTotals(div);
+      lines.push(`\n${div.code} ${div.name} — 수익 ${fmt(t.revenue)} / 예산 ${fmt(t.budget)} / 프로젝트 ${t.count}건`);
+      div.projects.forEach(p=> lines.push(`  - [${p.status}] ${p.name}${p.note? ' : '+p.note : ''}`));
+    });
+    const openDirs = state.directives.filter(d=> d.status !== '완료');
+    if (openDirs.length){
+      lines.push(`\n미완료 작업지시 (${openDirs.length}건)`);
+      openDirs.forEach(d=> lines.push(`  - [${d.status}] ${d.title} (담당: ${d.assignee})`));
+    }
+    return lines.join('\n');
+  }
+
+  // ---------- DIVISIONS (+조직) ----------
+  function renderDivisions(){
+    let html = `
+      <div class="org-ceo">
+        <div class="role">회장 · 최고결정권자</div>
+        <div class="name">SGK</div>
+      </div>
+      <div class="org-line"></div>
+      <div style="display:flex;gap:10px;justify-content:center;align-items:stretch;max-width:560px;margin:0 auto;">
+        <div class="org-ceo" style="flex:1;border-color:var(--amber);background:rgba(232,163,61,0.06);">
+          <div class="role" style="color:var(--amber);">총괄 사장</div>
+          <div class="name">안그래 (Antigravity)</div>
+          <div style="font-size:11px;color:var(--text-dim);margin-top:2px;">실행·스캐폴딩·배포·인프라 총괄</div>
+        </div>
+        <div class="org-ceo" style="flex:1;border-color:var(--line);">
+          <div class="role">대표이사(CEO) · BIZ 총괄</div>
+          <div class="name">Claude (Cowork)</div>
+          <div style="font-size:11px;color:var(--text-dim);margin-top:2px;">디자인·콘텐츠·사업전략 총괄</div>
+        </div>
+      </div>
+      <div class="org-line"></div>
+    `;
+    (state.staffOffices||[]).forEach(office=>{
+      html += `
+        <div class="org-node" style="cursor:default;">
+          <div>
+            <div class="org-code">${office.code}</div>
+            <div class="org-name">${office.name} <span style="font-size:11px;color:var(--text-dim);font-weight:400;">· ${office.role}</span></div>
+            <div style="font-size:11.5px;color:var(--amber);margin-top:2px;">실장: ${office.head || '공석'}</div>
+            ${office.note? `<div style="font-size:11px;color:var(--text-dim);margin-top:2px;max-width:320px;">${office.note}</div>`:''}
+          </div>
+        </div>`;
+    });
+    html += `
+      <div class="org-line"></div>
+      <!-- Connect AI 10대 에이전트 매트릭스 조직 현황 -->
+      <div style="background:var(--panel-2);border:1px solid var(--line);border-radius:10px;padding:14px;margin:10px 0 16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <div style="font-size:13px;font-weight:700;color:var(--amber);display:flex;align-items:center;gap:6px;">
+            <span>🤖 Connect AI 10대 에이전트 매트릭스 조직 현황</span>
+          </div>
+          <span style="font-size:10.5px;color:var(--green);border:1px solid var(--green);border-radius:4px;padding:2px 6px;">10인 전원 가동 중</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill, minmax(130px, 1fr));gap:7px;">
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">총괄 사장</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">안그래 (CEO)</div>
+            <div style="font-size:10px;color:var(--text-dim);">Antigravity 로컬</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">비서실장</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">영숙 실장</div>
+            <div style="font-size:10px;color:var(--text-dim);">사장직속·일정관리</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">온라인수익본부장</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">수익환 본부장</div>
+            <div style="font-size:10px;color:var(--text-dim);">제휴수익·크몽·P&L</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">전략고문</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">현빈 전략가</div>
+            <div style="font-size:10px;color:var(--text-dim);">수익화모델·ROI</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">사이트제작본부장</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">배포영 본부장</div>
+            <div style="font-size:10px;color:var(--text-dim);">Edge 배포·인프라</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">기술고문</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">코다리 엔지니어</div>
+            <div style="font-size:10px;color:var(--text-dim);">시니어 풀스택 개발</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">콘텐츠개발본부장</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">문맥현 본부장</div>
+            <div style="font-size:10px;color:var(--text-dim);">콘텐츠 기획 총괄</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">수석 작가</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">글단비 작가</div>
+            <div style="font-size:10px;color:var(--text-dim);">pSEO 스토리텔링</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">수석 에디터</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">루나 에디터</div>
+            <div style="font-size:10px;color:var(--text-dim);">품질감수·사운드/미디어</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">마케팅성장본부장</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">상위권 본부장</div>
+            <div style="font-size:10px;color:var(--text-dim);">검색 1위 SEO·리서치</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">트래픽 총괄</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">유입진 (레오)</div>
+            <div style="font-size:10px;color:var(--text-dim);">YouTube 영상 트래픽</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">SNS 바이럴</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">인스타</div>
+            <div style="font-size:10px;color:var(--text-dim);">인스타/스레드 바이럴</div>
+          </div>
+          <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+            <div style="font-size:10px;color:var(--amber);font-family:var(--mono);">수석 디자이너</div>
+            <div style="font-size:12px;font-weight:700;margin:2px 0;">디자이너</div>
+            <div style="font-size:10px;color:var(--text-dim);">UI/UX & 브랜드 디자인</div>
+          </div>
+        </div>
+      </div>
+      <div class="section-head" style="margin-top:2px;"><h2>5대 사업부 조직 및 팀 에이전트</h2></div>
+    `;
+    state.divisions.forEach(div=>{
+      const t = divisionTotals(div);
+      const siteCount = (state.sites||[]).filter(s=> s.division===div.id).length;
+      html += `
+        <div class="div-card" data-div="${div.id}">
+          <div class="div-card-head">
+            <div><span class="div-code">${div.code}</span><div class="div-name">${div.name}</div></div>
+            <button class="btn btn-ghost" data-action="openOrgModal" data-div="${div.id}">상세보기 ›</button>
+          </div>
+          ${div.note? `<div class="site-note" style="margin-bottom:8px;">${div.note}</div>`:''}
+          <div class="site-meta" style="margin:-2px 0 6px;">프로젝트 ${t.count}건 · 운영사이트 ${siteCount}개 · 팀 ${(div.teams||[]).length}개</div>
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:8px;">
+            <span class="lbl" style="font-size:11px;color:var(--text-dim);">본부장</span>
+            <input type="text" class="head-input" data-div="${div.id}" value="${div.head||''}" placeholder="공석"
+              style="flex:1;background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:5px;padding:5px 8px;font-size:12.5px;">
+          </div>
+          <!-- 팀 구성 및 담당 에이전트 목록 -->
+          <div style="margin:8px 0 10px;">
+            <div style="font-size:11px;color:var(--text-dim);font-weight:600;margin-bottom:5px;display:flex;align-items:center;gap:4px;">
+              <span>소속 팀 & 담당 에이전트</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill, minmax(180px, 1fr));gap:6px;">
+              ${(div.teams||[]).map(tm=>`
+                <div style="background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:4px;">
+                    <span style="font-size:12px;font-weight:700;color:var(--text);">${tm.name}</span>
+                    <span style="font-size:10.5px;color:var(--amber);font-weight:600;background:rgba(232,163,61,0.12);padding:1px 5px;border-radius:4px;white-space:nowrap;">${tm.head}</span>
+                  </div>
+                  ${tm.scope? `<div style="font-size:10.5px;color:var(--text-dim);margin-top:3px;line-height:1.3;">${tm.scope}</div>`:''}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          <div class="div-stats">
+            <div>
+              <div class="lbl">수익(원)</div>
+              <input type="number" class="rev-input" data-div="${div.id}" value="${div.revenue||0}"
+                style="width:90px;background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:5px;padding:3px 5px;font-family:var(--mono);font-size:12px;">
+            </div>
+            <div>
+              <div class="lbl">예산(원)</div>
+              <input type="number" class="bud-input" data-div="${div.id}" value="${div.budget||0}"
+                style="width:90px;background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:5px;padding:3px 5px;font-family:var(--mono);font-size:12px;">
+            </div>
+          </div>
+          ${div.projects.map(p=>`
+            <div class="proj-row" data-div="${div.id}" data-proj="${p.id}">
+              <span class="proj-name" data-action="openProjModal" data-div="${div.id}" data-proj="${p.id}" style="cursor:pointer;">${p.name}${p.note? ' <span style="color:var(--text-dim);font-size:11.5px;">— '+p.note+'</span>':''}</span>
+              <span class="proj-status" data-s="${p.status}" data-div="${div.id}" data-proj="${p.id}">${p.status}</span>
+              <button class="del-btn" data-action="delProj" data-div="${div.id}" data-proj="${p.id}">×</button>
+            </div>
+          `).join('')}
+          <div style="margin-top:8px;">
+            <button class="btn btn-ghost" data-action="addProjForm" data-div="${div.id}">+ 프로젝트 추가</button>
+          </div>
+          <div class="add-form" style="display:none;margin-top:8px;" id="addProjForm-${div.id}">
+            <input type="text" placeholder="프로젝트명" id="newProjName-${div.id}">
+            <input type="text" placeholder="비고 (선택)" id="newProjNote-${div.id}">
+            <div class="row2">
+              <button class="btn btn-amber" data-action="confirmAddProj" data-div="${div.id}">추가</button>
+              <button class="btn btn-ghost" data-action="cancelAddProj" data-div="${div.id}">취소</button>
+            </div>
+          </div>
+        </div>`;
+    });
+    document.getElementById('tabContent').innerHTML = html;
+  }
+  // ---------- DIRECTIVES ----------
+  function renderDirectives(){
+    const sorted = [...state.directives].sort((a,b)=> (a.status==='완료') - (b.status==='완료'));
+    let html = `
+      <div class="add-form" id="directiveForm">
+        <input type="text" id="dirTitle" placeholder="지시 내용 (예: 이삿팁스 3월 콘텐츠 10건 발행)">
+        <div class="row2">
+          <select id="dirDivision">
+            <option value="">사업부 선택 안함</option>
+            ${state.divisions.map(d=>`<option value="${d.id}">${d.code} ${d.name}</option>`).join('')}
+          </select>
+          <select id="dirAssignee">
+            <option>본인</option>
+            <option>경영본부</option>
+            <option>Antigravity</option>
+            <option>Claude Code</option>
+            <option>외주</option>
+          </select>
+        </div>
+        <input type="text" id="dirDue" placeholder="기한 (예: 9/12, 선택)">
+        <button class="btn btn-amber" id="addDirectiveBtn">작업지시 등록</button>
+      </div>
+    `;
+    if (!sorted.length){
+      html += `<div class="empty">등록된 작업지시가 없습니다.</div>`;
+    } else {
+      sorted.forEach(d=>{
+        const divName = d.division ? (state.divisions.find(x=>x.id===d.division)||{}).name : null;
+        html += `
+          <div class="directive-item">
+            <div class="directive-top">
+              <div class="directive-title">${d.title}</div>
+              <span class="directive-status" data-s="${d.status}" data-id="${d.id}">${d.status}</span>
+            </div>
+            <div class="directive-meta">
+              <span${d.assignee==='본인'? ' style="color:var(--rust);font-weight:700;"':''}>담당: ${d.assignee}${d.assignee==='본인'? ' (직접 처리)':''}</span>
+              ${divName? `<span>· ${divName}</span>`:''}
+              ${d.due? `<span>· 기한 ${d.due}</span>`:''}
+              <button class="del-btn" data-action="delDirective" data-id="${d.id}" style="margin-left:auto;">×</button>
+            </div>
+          </div>`;
+      });
+    }
+    document.getElementById('tabContent').innerHTML = html;
+  }
+
+  // ---------- MEETINGS ----------
+  function renderMeetings(){
+    let html = `
+      <div class="add-form" id="meetingForm">
+        <input type="text" id="mtgTitle" placeholder="미팅 제목 (예: 9월 전체 사업부 점검)">
+        <textarea id="mtgAgenda" placeholder="논의/결정 사항 — 줄바꿈으로 구분"></textarea>
+        <textarea id="mtgActions" placeholder="액션 아이템 (작업지시로 전환됨) — 줄바꿈으로 구분"></textarea>
+        <button class="btn btn-amber" id="addMeetingBtn">미팅 기록 + 지시 생성</button>
+      </div>
+    `;
+    if (!state.meetings.length){
+      html += `<div class="empty">기록된 미팅이 없습니다.</div>`;
+    } else {
+      [...state.meetings].reverse().forEach(m=>{
+        html += `
+          <div class="meeting-item">
+            <div class="meeting-date">${m.date}${m.auto? ' · <span style="color:var(--green);">자동 스탠드업</span>':''}</div>
+            <div class="meeting-title">${m.title}</div>
+            ${m.agenda && m.agenda.length ? `
+              <div class="meeting-block"><div class="h">논의/결정</div>
+                <ul>${m.agenda.map(a=>`<li>${a}</li>`).join('')}</ul>
+              </div>`:''}
+            ${m.actions && m.actions.length ? `
+              <div class="meeting-block"><div class="h">액션 아이템</div>
+                <ul>${m.actions.map(a=>`<li>${a}</li>`).join('')}</ul>
+              </div>`:''}
+          </div>`;
+      });
+    }
+    document.getElementById('tabContent').innerHTML = html;
+  }
+
+  // ---------- DAILY LOG ----------
+  function renderDailyLog(){
+    const byDate = {};
+    state.logs.forEach(l=>{
+      if (!byDate[l.date]) byDate[l.date] = [];
+      byDate[l.date].push(l);
+    });
+    const dates = Object.keys(byDate).sort((a,b)=> b.localeCompare(a));
+
+    let html = `
+      <div class="add-form" id="logForm">
+        <div class="row2">
+          <input type="date" id="logDate" value="${new Date().toISOString().slice(0,10)}">
+          <select id="logDivision">
+            ${state.divisions.map(d=>`<option value="${d.id}">${d.code} ${d.name}</option>`).join('')}
+          </select>
+        </div>
+        <textarea id="logText" placeholder="오늘 있었던 실제 진행 내용"></textarea>
+        <label style="display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--text-dim);margin-bottom:8px;">
+          <input type="checkbox" id="logImportant" style="width:auto;margin:0;">
+          중요 표시 (상단 알림에 계속 표시)
+        </label>
+        <button class="btn btn-amber" id="addLogBtn">기록 추가</button>
+      </div>
+    `;
+    if (!dates.length){
+      html += `<div class="empty">기록된 일자별 현황이 없습니다.</div>`;
+    } else {
+      dates.forEach(date=>{
+        html += `<div class="log-day"><div class="log-date">${date}</div>`;
+        byDate[date].forEach(l=>{
+          const div = state.divisions.find(d=> d.id===l.division);
+          html += `
+            <div class="log-item">
+              <span class="log-div-tag">${div? div.code : '기타'}</span>
+              <span class="log-text">${l.important? '<span style="color:var(--rust);font-weight:700;">[중요] </span>':''}${l.text}</span>
+              <button class="del-btn" data-action="delLog" data-id="${l.id}">×</button>
+            </div>`;
+        });
+        html += `</div>`;
+      });
+    }
+    document.getElementById('tabContent').innerHTML = html;
+  }
+
+
+  function openOrgModal(divId){
+    const div = state.divisions.find(d=> d.id===divId);
+    if (!div) return;
+    const t = divisionTotals(div);
+    const openDirs = state.directives.filter(d=> d.division===divId);
+    const divLogs = state.logs.filter(l=> l.division===divId).sort((a,b)=> b.date.localeCompare(a.date)).slice(0,5);
+    const html = `
+      <div class="modal-overlay" id="orgModalOverlay">
+        <div class="modal-panel">
+          <div class="modal-head">
+            <div><span class="div-code">${div.code}</span><div class="div-name" style="margin-bottom:0;">${div.name}</div></div>
+            <button class="modal-close" id="orgModalClose">닫기</button>
+          </div>
+          ${div.note? `<div class="site-note" style="margin-bottom:8px;">${div.note}</div>`:''}
+          <div style="font-size:12.5px;color:var(--amber);margin-bottom:8px;">본부장: ${div.head || '공석'}</div>
+          <div class="div-stats">
+            <div><div class="lbl">수익</div>${fmt(t.revenue)}</div>
+            <div><div class="lbl">예산</div>${fmt(t.budget)}</div>
+            <div><div class="lbl">프로젝트</div>${t.count}</div>
+            <div><div class="lbl">미완료 지시</div>${openDirs.filter(d=>d.status!=='완료').length}</div>
+          </div>
+          <div class="section-head" style="margin-top:14px;"><h2>프로젝트</h2></div>
+          ${div.projects.map(p=>`
+            <div class="proj-row">
+              <span class="proj-name">${p.name}${p.note? ' <span style=\"color:var(--text-dim);font-size:11.5px;\">— '+p.note+'</span>':''}</span>
+              <span class="proj-status" data-s="${p.status}" style="cursor:default;">${p.status}</span>
+            </div>`).join('') || '<div class="empty">등록된 프로젝트 없음</div>'}
+          <div class="section-head" style="margin-top:14px;"><h2>팀 구성</h2></div>
+          ${(div.teams||[]).map(tm=>`
+            <div class="proj-row" style="align-items:center;">
+              <span class="proj-name">${tm.name}<br><span style="color:var(--text-dim);font-size:11px;">${tm.scope||''}</span></span>
+              <input type="text" class="team-head-input" data-div="${divId}" data-team="${tm.id}" value="${tm.head||''}" placeholder="팀장 공석"
+                style="width:100px;background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:5px;padding:5px 7px;font-size:12px;flex-shrink:0;">
+            </div>`).join('') || '<div class="empty">구성된 팀 없음</div>'}
+          <div class="section-head" style="margin-top:14px;"><h2>운영 사이트</h2></div>
+          ${(state.sites||[]).filter(s=> s.division===divId).map(s=>`
+            <div class="proj-row">
+              <span class="proj-name">${s.domain}<span style="color:var(--text-dim);font-size:11.5px;"> — ${s.platform||'—'}</span></span>
+              <span class="badge" data-v="${s.approval}" style="cursor:default;">${s.approval}</span>
+            </div>`).join('') || '<div class="empty">연결된 사이트 없음</div>'}
+          <div class="section-head" style="margin-top:14px;"><h2>작업지시</h2></div>
+          ${openDirs.length ? openDirs.map(d=>`
+            <div class="directive-item">
+              <div class="directive-top">
+                <div class="directive-title">${d.title}</div>
+                <span class="directive-status" data-s="${d.status}" style="cursor:default;">${d.status}</span>
+              </div>
+              <div class="directive-meta"><span>담당: ${d.assignee}</span>${d.due?`<span>· 기한 ${d.due}</span>`:''}</div>
+            </div>`).join('') : '<div class="empty">등록된 작업지시 없음</div>'}
+          <div class="section-head" style="margin-top:14px;"><h2>최근 진행현황</h2></div>
+          ${divLogs.length ? divLogs.map(l=>`
+            <div class="log-item"><span class="log-div-tag">${l.date}</span><span class="log-text">${l.text}</span></div>
+          `).join('') : '<div class="empty">기록 없음</div>'}
+        </div>
+      </div>
+    `;
+    document.getElementById('modalRoot').innerHTML = html;
+    document.getElementById('orgModalClose').addEventListener('click', closeOrgModal);
+    document.getElementById('orgModalOverlay').addEventListener('click', (e)=>{
+      if (e.target.id === 'orgModalOverlay') closeOrgModal();
+    });
+    document.getElementById('modalRoot').querySelectorAll('.team-head-input').forEach(inp=>{
+      inp.addEventListener('change', async (e)=>{
+        const targetDiv = state.divisions.find(x=> x.id===e.target.dataset.div);
+        const team = targetDiv && targetDiv.teams.find(t=> t.id===e.target.dataset.team);
+        if (team){
+          team.head = e.target.value.trim();
+          await saveData(state);
+        }
+      });
+    });
+  }
+
+  function openKpiModal(kind){
+    let title = '', body = '';
+    const divName = id => { const d = state.divisions.find(x=> x.id===id); return d? d.code+' · '+d.name : '미배정'; };
+
+    if (kind === 'projects'){
+      const rows = [];
+      state.divisions.forEach(dv=>{
+        (dv.projects||[]).forEach(p=> rows.push({ div: dv, p }));
+      });
+      title = `프로젝트 ${rows.length}건`;
+      const byStatus = {};
+      rows.forEach(r=>{ byStatus[r.p.status] = (byStatus[r.p.status]||0)+1; });
+      body = `
+        <div class="site-badges" style="margin-bottom:12px;">
+          ${Object.keys(byStatus).map(s=> `<span class="badge" data-v="${s}">${s} ${byStatus[s]}</span>`).join('')}
+        </div>`;
+      state.divisions.forEach(dv=>{
+        const ps = dv.projects||[];
+        if (!ps.length) return;
+        body += `<div class="section-head" style="margin-top:14px;"><h2>${dv.code} · ${dv.name} (${ps.length})</h2></div>`;
+        body += ps.map(p=>`
+          <div class="directive-item" data-action="openProjModal" data-div="${dv.id}" data-proj="${p.id}" style="cursor:pointer;">
+            <div class="directive-top">
+              <div class="directive-title">${p.name}</div>
+              <span class="directive-status" data-s="${p.status}" style="cursor:default;">${p.status}</span>
+            </div>
+            ${p.note? `<div class="directive-meta"><span>${p.note}</span></div>` : ''}
+          </div>`).join('');
+      });
+    }
+
+    else if (kind === 'directives'){
+      const open = state.directives.filter(d=> d.status !== '완료');
+      title = `미완료 지시 ${open.length}건`;
+      body = open.length ? open.map(d=>`
+        <div class="directive-item">
+          <div class="directive-top">
+            <div class="directive-title">${d.title}</div>
+            <span class="directive-status" data-s="${d.status}" data-id="${d.id}">${d.status}</span>
+          </div>
+          <div class="directive-meta">
+            <span>${divName(d.division)}</span>
+            <span>담당: ${d.assignee}</span>
+            ${d.due? `<span>기한: ${d.due}</span>`:''}
+            <button class="del-btn" data-action="delDirective" data-id="${d.id}" style="margin-left:auto;">×</button>
+          </div>
+        </div>`).join('') + '<div class="site-note" style="margin-top:10px;">상태 배지를 누르면 지시 → 진행 → 완료로 바뀝니다. ×는 삭제입니다.</div>'
+        : '<div class="empty">미완료 지시가 없습니다.</div>';
+    }
+
+    else if (kind === 'revenue' || kind === 'budget'){
+      const label = kind==='revenue' ? '수익' : '예산';
+      title = `월 ${label} 내역`;
+      const rows = state.divisions.map(dv=> ({
+        dv, val: kind==='revenue' ? (dv.revenue||0) : (dv.budget||0)
+      }));
+      const total = rows.reduce((s,r)=> s+r.val, 0);
+      body = `<div class="site-note" style="margin-bottom:12px;">합계 ${total.toLocaleString('ko-KR')}원</div>`;
+      body += rows.map(r=>`
+        <div class="directive-item">
+          <div class="directive-top">
+            <div class="directive-title">${r.dv.code} · ${r.dv.name}</div>
+            <span style="font-family:var(--mono);font-size:13px;color:${kind==='revenue'?'var(--green)':'var(--amber)'};">${r.val.toLocaleString('ko-KR')}</span>
+          </div>
+        </div>`).join('');
+      if (kind === 'revenue'){
+        body += `<div class="section-head" style="margin-top:14px;"><h2>제휴 플랫폼 확인 현황</h2></div>`;
+        body += (state.affiliates||[]).map(a=>`
+          <div class="directive-item">
+            <div class="directive-top">
+              <div class="directive-title">${a.name}</div>
+              <span class="directive-meta" style="font-size:11px;">${a.lastChecked || '미확인'}</span>
+            </div>
+            ${a.status? `<div class="directive-meta"><span>${a.status}</span></div>`:''}
+          </div>`).join('');
+        body += `<div class="site-note" style="margin-top:10px;">각 플랫폼 실제 수익은 수익현황 탭에서 직접 입력해야 반영됩니다.</div>`;
+      }
+    }
+
+    const html = `
+      <div class="modal-overlay" id="orgModalOverlay">
+        <div class="modal-panel">
+          <div class="modal-head">
+            <div class="div-name" style="margin-bottom:0;">${title}</div>
+            <button class="modal-close" id="orgModalClose">닫기</button>
+          </div>
+          ${body}
+        </div>
+      </div>`;
+    document.getElementById('modalRoot').innerHTML = html;
+    document.getElementById('orgModalClose').addEventListener('click', closeOrgModal);
+    document.getElementById('orgModalOverlay').addEventListener('click', (e)=>{
+      if (e.target.id === 'orgModalOverlay') closeOrgModal();
+    });
+  }
+
+  function openProjModal(divId, projId){
+    const div = state.divisions.find(d=> d.id===divId);
+    if (!div) return;
+    const p = div.projects.find(x=> x.id===projId);
+    if (!p) return;
+    const relatedDirs = state.directives.filter(d=> d.division===divId);
+    const relatedLogs = state.logs.filter(l=> l.division===divId).sort((a,b)=> b.date.localeCompare(a.date)).slice(0,5);
+    const html = `
+      <div class="modal-overlay" id="orgModalOverlay">
+        <div class="modal-panel">
+          <div class="modal-head">
+            <div><span class="div-code">${div.code} · ${div.name}</span><div class="div-name" style="margin-bottom:0;">${p.name}</div></div>
+            <button class="modal-close" id="orgModalClose">닫기</button>
+          </div>
+          <div class="site-badges" style="margin-bottom:10px;">
+            <span class="badge" data-v="${p.status}">${p.status}</span>
+          </div>
+          ${p.note? `<div class="site-note" style="margin-bottom:10px;">${p.note}</div>` : '<div class="empty">등록된 메모 없음</div>'}
+          <div class="section-head" style="margin-top:14px;"><h2>같은 사업부의 작업지시</h2></div>
+          ${relatedDirs.length? relatedDirs.map(d=>`
+            <div class="directive-item">
+              <div class="directive-top">
+                <div class="directive-title">${d.title}</div>
+                <span class="directive-status" data-s="${d.status}" style="cursor:default;">${d.status}</span>
+              </div>
+              <div class="directive-meta"><span>담당: ${d.assignee}</span></div>
+            </div>`).join('') : '<div class="empty">등록된 작업지시 없음</div>'}
+          <div class="section-head" style="margin-top:14px;"><h2>같은 사업부의 최근 진행현황</h2></div>
+          ${relatedLogs.length? relatedLogs.map(l=>`
+            <div class="log-item"><span class="log-div-tag">${l.date}</span><span class="log-text">${l.text}</span></div>
+          `).join('') : '<div class="empty">기록 없음</div>'}
+        </div>
+      </div>
+    `;
+    document.getElementById('modalRoot').innerHTML = html;
+    document.getElementById('orgModalClose').addEventListener('click', closeOrgModal);
+    document.getElementById('orgModalOverlay').addEventListener('click', (e)=>{
+      if (e.target.id === 'orgModalOverlay') closeOrgModal();
+    });
+  }
+
+  function closeOrgModal(){
+    document.getElementById('modalRoot').innerHTML = '';
+  }
+
+  // ---------- SITES ----------
+  function renderSites(){
+    const topLevel = state.sites.filter(s=> !s.parentDomain);
+    const subOf = (domain)=> state.sites.filter(s=> s.parentDomain === domain);
+
+    function siteUrl(domain){
+      return /^https?:\/\//i.test(domain) ? domain : 'https://' + domain;
+    }
+
+    function siteCardHtml(s, isSub){
+      const div = state.divisions.find(d=> d.id===s.division);
+      return `
+        <div class="site-card${isSub? ' sub':''}" data-id="${s.id}">
+          <div class="site-top">
+            <div>
+              <div class="site-domain"><a href="${siteUrl(s.domain)}" target="_blank" rel="noopener noreferrer">${s.domain}</a></div>
+              <div class="site-platform">${s.platform || '—'}${div? ' · '+div.code : ''}</div>
+            </div>
+            <button class="del-btn" data-action="delSite" data-id="${s.id}">×</button>
+          </div>
+          <div class="site-badges">
+            <span class="badge" data-v="${s.approval}" data-action="cycleApproval" data-id="${s.id}">${s.approval}</span>
+            <span class="badge" data-v="${s.adsTxt}" data-action="cycleAdsTxt" data-id="${s.id}">Ads.txt ${s.adsTxt}</span>
+          </div>
+          ${s.note? `<div class="site-note">${s.note}</div>` : ''}
+          <div class="site-meta">최종 업데이트 ${s.lastUpdated || '—'}</div>
+          ${agBadgeHtml(s.repoKey)}
+        </div>`;
+    }
+
+    let html = `
+      <div class="add-form" id="siteForm">
+        <input type="text" id="siteDomain" placeholder="도메인 (예: newsite.com 또는 blog.noluga.com)">
+        <div class="row2">
+          <input type="text" id="sitePlatform" placeholder="연결 플랫폼 (Tistory / Blogger / 직접호스팅 등)">
+          <input type="text" id="siteParent" placeholder="상위 도메인 (서브도메인일 때만, 예: noluga.com)">
+        </div>
+        <div class="row2">
+          <select id="siteApproval">
+            <option>준비 중</option><option>검토 필요</option><option>주의 필요</option><option>승인됨</option>
+          </select>
+          <select id="siteAdsTxt">
+            <option>미확인</option><option>찾을 수 없음</option><option>승인됨</option>
+          </select>
+        </div>
+        <div class="row2">
+          <select id="siteDivision">
+            ${state.divisions.map(d=>`<option value="${d.id}">${d.code} ${d.name}</option>`).join('')}
+          </select>
+          <input type="date" id="siteDate" value="${new Date().toISOString().slice(0,10)}">
+        </div>
+        <input type="text" id="siteNote" placeholder="메모 (선택)">
+        <button class="btn btn-amber" id="addSiteBtn">사이트 등록</button>
+      </div>
+    `;
+    if (!topLevel.length){
+      html += `<div class="empty">등록된 사이트가 없습니다.</div>`;
+    } else {
+      topLevel.forEach(s=>{
+        html += siteCardHtml(s, false);
+        subOf(s.domain).forEach(sub=> html += siteCardHtml(sub, true));
+      });
+    }
+    document.getElementById('tabContent').innerHTML = html;
+  }
+
+  // ---------- AFFILIATE PLATFORMS ----------
+  function renderAffiliates(){
+    const sorted = [...state.affiliates].sort((a,b)=> (a.priority==='main'? 0:1) - (b.priority==='main'? 0:1));
+    let html = `
+      <div class="add-form" id="affForm">
+        <input type="text" id="affName" placeholder="플랫폼명 (예: 신규 제휴사)">
+        <div class="row2">
+          <select id="affPriority"><option value="sub">서브</option><option value="main">메인</option></select>
+          <select id="affMethod"><option>수동 확인</option><option>브라우저 자동조회 시도</option></select>
+        </div>
+        <input type="text" id="affMemo" placeholder="메모 (가입 이메일, 연결 프로젝트 등, 선택)">
+        <button class="btn btn-amber" id="addAffBtn">플랫폼 등록</button>
+      </div>
+    `;
+    if (!sorted.length){
+      html += `<div class="empty">등록된 제휴 플랫폼이 없습니다.</div>`;
+    } else {
+      sorted.forEach(a=>{
+        html += `
+          <div class="aff-card${a.watchClosely? ' watch':''}" data-id="${a.id}">
+            <div class="aff-top">
+              <div>
+                <div class="aff-name">${a.name}</div>
+                <div class="aff-tags">
+                  <span class="aff-tag${a.priority==='main'? ' main':''}">${a.priority==='main'? '메인':'서브'}</span>
+                  ${a.watchClosely? '<span class="aff-tag watch">집중 모니터링</span>':''}
+                  <span class="aff-tag">${a.checkMethod}</span>
+                </div>
+              </div>
+              <button class="del-btn" data-action="delAff" data-id="${a.id}">×</button>
+            </div>
+            ${a.memo? `<div class="aff-memo">${a.memo}</div>`:''}
+            <div class="aff-check-row">
+              <input type="date" class="aff-date-input" data-id="${a.id}" value="${a.lastChecked||''}" title="최근 확인일">
+              <input type="text" class="aff-revenue-input" data-id="${a.id}" value="${a.revenueNote||''}" placeholder="확인된 수익/상태 (예: 9월 누적 12,300원)">
+            </div>
+          </div>`;
+      });
+    }
+    document.getElementById('tabContent').innerHTML = html;
+  }
+
+  // ---------- SECRETARY (경영본부 · 비서) ----------
+  function renderSecretary(){
+    const todayStr = new Date().toISOString().slice(0,10);
+    const tomorrowStr = addDaysISO(todayStr, 1);
+    const yesterdayStr = addDaysISO(todayStr, -1);
+    let tag = '';
+    if (secActiveDate===todayStr) tag = '오늘';
+    else if (secActiveDate===tomorrowStr) tag = '내일';
+    else if (secActiveDate===yesterdayStr) tag = '어제';
+
+    let stripHtml = '';
+    let lastMonth = '';
+    for (let i=-1; i<=30; i++){
+      const d = addDaysISO(todayStr, i);
+      const dt = new Date(d+'T00:00:00');
+      const hasOpen = state.secretaryTasks.some(t=> t.date===d && t.status==='할일');
+      const mth = (dt.getMonth()+1)+'월';
+      if (mth !== lastMonth){
+        stripHtml += `<div class="sec-month-sep">${mth}</div>`;
+        lastMonth = mth;
+      }
+      stripHtml += `
+        <div class="sec-day-pill${d===secActiveDate? ' active':''}${hasOpen? ' has-open':''}${d===todayStr? ' is-today':''}" data-action="jumpDay" data-date="${d}">
+          <div>${['일','월','화','수','목','금','토'][dt.getDay()]}</div>
+          <div class="n">${dt.getDate()}</div>
+        </div>`;
+    }
+
+    const dayTasks = state.secretaryTasks.filter(t=> t.date===secActiveDate);
+    const open = dayTasks.filter(t=> t.status==='할일');
+    const done = dayTasks.filter(t=> t.status==='완료');
+
+    const upcoming = state.secretaryTasks
+      .filter(t=> t.status==='할일' && t.date > todayStr && t.date !== tomorrowStr)
+      .sort((a,b)=> a.date.localeCompare(b.date));
+
+    const html = `
+      <div class="sec-daynav">
+        <button class="sec-arrow" data-action="secPrev">‹</button>
+        <div class="sec-date-label">
+          <div class="sec-date-main">${dayLabel(secActiveDate)}</div>
+          ${tag? `<div class="sec-date-tag">${tag}</div>`:''}
+        </div>
+        <button class="sec-arrow" data-action="secNext">›</button>
+      </div>
+      <div style="display:flex;gap:6px;align-items:center;margin-bottom:10px;">
+        <span style="font-size:11px;color:var(--text-dim);">날짜로 이동</span>
+        <input type="date" id="secJumpDate" value="${secActiveDate}" style="background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:5px 8px;font-size:12.5px;">
+        <button class="btn btn-ghost" data-action="secToday">오늘로</button>
+      </div>
+      <div class="sec-week-strip">${stripHtml}</div>
+      ${upcoming.length? `
+        <div class="sec-section-title">다가오는 할일</div>
+        ${upcoming.map(t=>`
+          <div class="sec-task-item" data-action="jumpDay" data-date="${t.date}" style="cursor:pointer;">
+            <span class="log-div-tag" style="flex-shrink:0;">${t.date}</span>
+            <span class="sec-task-text">${t.text}</span>
+          </div>`).join('')}
+      ` : ''}
+      <div class="add-form" id="secForm">
+        <input type="text" id="secTaskText" placeholder="할 일 입력 (현재 보고 있는 날짜로 등록됨)">
+        <button class="btn btn-amber" id="addSecTaskBtn">추가</button>
+      </div>
+      <div class="sec-section-title">할일 (${open.length})</div>
+      ${open.length? open.map(t=>`
+        <div class="sec-task-item" data-id="${t.id}">
+          <span class="sec-check" data-action="toggleSecTask" data-id="${t.id}"></span>
+          <span class="sec-task-text">${t.text}</span>
+          <button class="del-btn" data-action="delSecTask" data-id="${t.id}">×</button>
+        </div>`).join('') : '<div class="empty">할일 없음</div>'}
+      <div class="sec-section-title">한일 (${done.length})</div>
+      ${done.length? done.map(t=>`
+        <div class="sec-task-item done" data-id="${t.id}">
+          <span class="sec-check done" data-action="toggleSecTask" data-id="${t.id}">✓</span>
+          <span class="sec-task-text">${t.text}</span>
+          <button class="del-btn" data-action="delSecTask" data-id="${t.id}">×</button>
+        </div>`).join('') : '<div class="empty">완료된 항목 없음</div>'}
+    `;
+    document.getElementById('tabContent').innerHTML = html;
+  }
+
+  // ---------- DEV PROJECTS (Claude Code) ----------
+  function renderDevProjects(){
+    let html = `
+      <div class="add-form" id="devForm">
+        <input type="text" id="devFolder" placeholder="프로젝트 폴더명 (예: teogisa)">
+        <div class="row2">
+          <select id="devDivision">
+            <option value="">미배정</option>
+            ${state.divisions.map(d=>`<option value="${d.id}">${d.code} ${d.name}</option>`).join('')}
+          </select>
+          <input type="date" id="devDate" value="${new Date().toISOString().slice(0,10)}">
+        </div>
+        <input type="text" id="devNote" placeholder="최근 작업 내용">
+        <button class="btn btn-amber" id="addDevBtn">프로젝트 등록</button>
+      </div>
+    `;
+    if (!state.devProjects.length){
+      html += `<div class="empty">등록된 개발 프로젝트가 없습니다.</div>`;
+    } else {
+      state.devProjects.forEach(p=>{
+        const div = state.divisions.find(d=> d.id===p.division);
+        html += `
+          <div class="site-card" data-id="${p.id}">
+            <div class="site-top">
+              <div>
+                <div class="site-domain">${p.folder}</div>
+                <div class="site-platform">${div? div.code+' · '+div.name : '미배정'}</div>
+              </div>
+              <button class="del-btn" data-action="delDev" data-id="${p.id}">×</button>
+            </div>
+            ${p.note? `<div class="site-note">${p.note}</div>` : ''}
+            <div class="site-meta">최근 업데이트 ${p.lastUpdated || '—'}</div>
+            ${agBadgeHtml(p.repoKey)}
+          </div>`;
+      });
+    }
+    document.getElementById('tabContent').innerHTML = html;
+  }
+
+  // ---------- 안티그래비티 작업현황 ----------
+  function renderAntigravity(){
+    const list = (state.antigravityActivity||[]).slice().sort((a,b)=> new Date(b.lastCommitAt) - new Date(a.lastCommitAt));
+    let html = `
+      <div class="site-note" style="margin-bottom:12px;">
+        dev 폴더(회장님 컴퓨터) git 저장소를 Claude 세션이 직접 스캔해 만든 작업현황입니다. 대시보드가 실시간으로 조회하는 게 아니라 스캔한 시점의 스냅샷이라, 최신 상태가 필요하면 대화창에서 "안티그래비티 작업현황 갱신해줘"라고 요청해주세요.<br>
+        최종 스캔: ${fmtDateTime(state.antigravityScannedAt)}
+      </div>`;
+    if (!list.length){
+      html += `<div class="empty">스캔된 저장소가 없습니다.</div>`;
+    } else {
+      list.forEach(ag=>{
+        html += `
+          <div class="site-card" data-id="${ag.id}">
+            <div class="site-top">
+              <div>
+                <div class="site-domain">${ag.repoName}</div>
+                <div class="site-platform">최근 작업: ${ag.lastAuthor}</div>
+              </div>
+            </div>
+            <div class="site-badges">
+              ${ag.pendingCount>0
+                ? `<span class="badge" data-v="주의 필요">미커밋 변경 ${ag.pendingCount}건</span>`
+                : `<span class="badge" data-v="승인됨">전부 커밋됨</span>`}
+            </div>
+            <div class="site-meta">최근 커밋 ${fmtDateTime(ag.lastCommitAt)} — "${ag.lastCommitMsg}"</div>
+            ${(ag.recentCommits||[]).length? `
+              <div class="site-note" style="margin-top:8px;">
+                ${ag.recentCommits.map(c=> `${c.date} — ${c.msg}`).join('<br>')}
+              </div>` : ''}
+          </div>`;
+      });
+    }
+    document.getElementById('tabContent').innerHTML = html;
+  }
+
+  function scrollStripToActive(){
+    const strip = document.querySelector('.sec-week-strip');
+    if (!strip) return;
+    const pill = strip.querySelector('.sec-day-pill.active');
+    if (!pill) return;
+    strip.scrollLeft = pill.offsetLeft - (strip.clientWidth / 2) + (pill.clientWidth / 2);
+  }
+
+  function render(){
+    renderKPI();
+    renderLastUpdated();
+    refreshTicker();
+    document.querySelectorAll('.tab').forEach(t=> t.classList.toggle('active', t.dataset.tab===activeTab));
+    if (activeTab==='overview') renderOverview();
+    else if (activeTab==='divisions') renderDivisions();
+    else if (activeTab==='sites') renderSites();
+    else if (activeTab==='affiliates') renderAffiliates();
+    else if (activeTab==='dev') renderDevProjects();
+    else if (activeTab==='antigravity') renderAntigravity();
+    else if (activeTab==='secretary') { renderSecretary(); scrollStripToActive(); }
+    else if (activeTab==='daily') renderDailyLog();
+    else if (activeTab==='directives') renderDirectives();
+    else if (activeTab==='meetings') renderMeetings();
+  }
+
+  document.getElementById('kpiRow').addEventListener('click', (e)=>{
+    const kpiCell = e.target.closest('[data-action="kpiDetail"]');
+    if (kpiCell) openKpiModal(kpiCell.dataset.kpi);
+  });
+
+  document.getElementById('modalRoot').addEventListener('click', async (e)=>{
+    const openProj = e.target.closest('[data-action="openProjModal"]');
+    if (openProj){
+      openProjModal(openProj.dataset.div, openProj.dataset.proj);
+      return;
+    }
+    // 팝업 안에서 지시 상태 변경
+    const dirStatusEl = e.target.closest('.directive-status[data-id]');
+    if (dirStatusEl){
+      const dir = state.directives.find(d=> d.id===dirStatusEl.dataset.id);
+      if (dir){
+        dir.status = cycleStatus(dir.status, ['지시','진행','완료']);
+        await saveData(state);
+        render();
+        openKpiModal('directives');
+      }
+      return;
+    }
+    // 팝업 안에서 지시 삭제
+    const delDir = e.target.closest('[data-action="delDirective"]');
+    if (delDir){
+      state.directives = state.directives.filter(d=> d.id !== delDir.dataset.id);
+      await saveData(state);
+      render();
+      openKpiModal('directives');
+      return;
+    }
+  });
+
+  document.getElementById('tabs').addEventListener('click', (e)=>{
+    const btn = e.target.closest('.tab');
+    if (!btn) return;
+    activeTab = btn.dataset.tab;
+    render();
+  });
+
+  // Event delegation for dynamic content
+  document.getElementById('tabContent').addEventListener('click', async (e)=>{
+    // Cycle site approval status
+    const approvalEl = e.target.closest('[data-action="cycleApproval"]');
+    if (approvalEl){
+      const s = state.sites.find(x=> x.id===approvalEl.dataset.id);
+      s.approval = cycleStatus(s.approval, ['준비 중','검토 필요','주의 필요','승인됨']);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Cycle site ads.txt status
+    const adsTxtEl = e.target.closest('[data-action="cycleAdsTxt"]');
+    if (adsTxtEl){
+      const s = state.sites.find(x=> x.id===adsTxtEl.dataset.id);
+      s.adsTxt = cycleStatus(s.adsTxt, ['미확인','찾을 수 없음','승인됨']);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Secretary: jump to today
+    if (e.target.closest('[data-action="secToday"]')){
+      secActiveDate = new Date().toISOString().slice(0,10);
+      render();
+      return;
+    }
+    // Secretary: jump to a specific day
+    const jumpDay = e.target.closest('[data-action="jumpDay"]');
+    if (jumpDay){
+      secActiveDate = jumpDay.dataset.date;
+      render();
+      return;
+    }
+    // Secretary: prev/next day
+    if (e.target.closest('[data-action="secPrev"]')){
+      secActiveDate = addDaysISO(secActiveDate, -1);
+      render();
+      return;
+    }
+    if (e.target.closest('[data-action="secNext"]')){
+      secActiveDate = addDaysISO(secActiveDate, 1);
+      render();
+      return;
+    }
+    // Secretary: toggle task 할일 <-> 한일
+    const toggleSec = e.target.closest('[data-action="toggleSecTask"]');
+    if (toggleSec){
+      const t = state.secretaryTasks.find(x=> x.id===toggleSec.dataset.id);
+      t.status = t.status==='할일' ? '완료' : '할일';
+      await saveData(state);
+      render();
+      return;
+    }
+    // Secretary: delete task
+    const delSec = e.target.closest('[data-action="delSecTask"]');
+    if (delSec){
+      state.secretaryTasks = state.secretaryTasks.filter(x=> x.id !== delSec.dataset.id);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Secretary: add task
+    if (e.target.id === 'addSecTaskBtn'){
+      const input = document.getElementById('secTaskText');
+      const text = input.value.trim();
+      if (!text){ showToast('할 일을 입력하세요'); return; }
+      state.secretaryTasks.push({ id: uid(), date: secActiveDate, text, status: '할일', createdAt: new Date().toISOString() });
+      await saveData(state);
+      render();
+      return;
+    }
+    // Delete affiliate platform
+    const delAff = e.target.closest('[data-action="delAff"]');
+    if (delAff){
+      state.affiliates = state.affiliates.filter(a=> a.id !== delAff.dataset.id);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Add affiliate platform
+    if (e.target.id === 'addAffBtn'){
+      const name = document.getElementById('affName').value.trim();
+      if (!name){ showToast('플랫폼명을 입력하세요'); return; }
+      const priority = document.getElementById('affPriority').value;
+      const checkMethod = document.getElementById('affMethod').value;
+      const memo = document.getElementById('affMemo').value.trim();
+      state.affiliates.push({ id: uid(), name, priority, watchClosely: false, checkMethod, lastChecked: '', revenueNote: '', memo });
+      await saveData(state);
+      render();
+      showToast('플랫폼 등록됨');
+      return;
+    }
+    // Delete dev project
+    const delDev = e.target.closest('[data-action="delDev"]');
+    if (delDev){
+      state.devProjects = state.devProjects.filter(x=> x.id !== delDev.dataset.id);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Add dev project
+    if (e.target.id === 'addDevBtn'){
+      const folder = document.getElementById('devFolder').value.trim();
+      if (!folder){ showToast('폴더명을 입력하세요'); return; }
+      const division = document.getElementById('devDivision').value;
+      const lastUpdated = document.getElementById('devDate').value;
+      const note = document.getElementById('devNote').value.trim();
+      state.devProjects.push({ id: uid(), folder, division, note, lastUpdated });
+      await saveData(state);
+      render();
+      showToast('프로젝트 등록됨');
+      return;
+    }
+    // Delete site
+    const delSite = e.target.closest('[data-action="delSite"]');
+    if (delSite){
+      const target = state.sites.find(x=> x.id===delSite.dataset.id);
+      state.sites = state.sites.filter(x=> x.id !== delSite.dataset.id && x.parentDomain !== (target && target.domain));
+      await saveData(state);
+      render();
+      return;
+    }
+    // Add site
+    if (e.target.id === 'addSiteBtn'){
+      const domain = document.getElementById('siteDomain').value.trim();
+      if (!domain){ showToast('도메인을 입력하세요'); return; }
+      const platform = document.getElementById('sitePlatform').value.trim();
+      const parentDomain = document.getElementById('siteParent').value.trim();
+      const approval = document.getElementById('siteApproval').value;
+      const adsTxt = document.getElementById('siteAdsTxt').value;
+      const division = document.getElementById('siteDivision').value;
+      const lastUpdated = document.getElementById('siteDate').value;
+      const note = document.getElementById('siteNote').value.trim();
+      state.sites.push({ id: uid(), domain, platform, parentDomain, approval, adsTxt, division, lastUpdated, note });
+      await saveData(state);
+      render();
+      showToast('사이트 등록됨');
+      return;
+    }
+    // Overview: jump to daily progress tab
+    if (e.target.closest('[data-action="goDaily"]')){
+      activeTab = 'daily';
+      render();
+      return;
+    }
+    // Open org chart popup
+    const openOrg = e.target.closest('[data-action="openOrgModal"]');
+    if (openOrg){
+      openOrgModal(openOrg.dataset.div);
+      return;
+    }
+    // Open project detail popup
+    const kpiDetail = e.target.closest('[data-action="kpiDetail"]');
+    if (kpiDetail){
+      openKpiModal(kpiDetail.dataset.kpi);
+      return;
+    }
+    const openProj = e.target.closest('[data-action="openProjModal"]');
+    if (openProj){
+      openProjModal(openProj.dataset.div, openProj.dataset.proj);
+      return;
+    }
+    // Project status cycle
+    const statusEl = e.target.closest('.proj-status');
+    if (statusEl){
+      const div = state.divisions.find(d=> d.id===statusEl.dataset.div);
+      const proj = div.projects.find(p=> p.id===statusEl.dataset.proj);
+      proj.status = cycleStatus(proj.status, ['진행','보류','중단']);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Directive status cycle
+    const dirStatusEl = e.target.closest('.directive-status');
+    if (dirStatusEl){
+      const dir = state.directives.find(d=> d.id===dirStatusEl.dataset.id);
+      dir.status = cycleStatus(dir.status, ['지시','진행','완료']);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Delete project
+    const delProj = e.target.closest('[data-action="delProj"]');
+    if (delProj){
+      const div = state.divisions.find(d=> d.id===delProj.dataset.div);
+      div.projects = div.projects.filter(p=> p.id !== delProj.dataset.proj);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Delete directive
+    const delDir = e.target.closest('[data-action="delDirective"]');
+    if (delDir){
+      state.directives = state.directives.filter(d=> d.id !== delDir.dataset.id);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Show add-project form
+    const addForm = e.target.closest('[data-action="addProjForm"]');
+    if (addForm){
+      const f = document.getElementById('addProjForm-'+addForm.dataset.div);
+      if (f) f.style.display = 'block';
+      return;
+    }
+    const cancelAdd = e.target.closest('[data-action="cancelAddProj"]');
+    if (cancelAdd){
+      const f = document.getElementById('addProjForm-'+cancelAdd.dataset.div);
+      if (f) f.style.display = 'none';
+      return;
+    }
+    const confirmAdd = e.target.closest('[data-action="confirmAddProj"]');
+    if (confirmAdd){
+      const divId = confirmAdd.dataset.div;
+      const nameInput = document.getElementById('newProjName-'+divId);
+      const noteInput = document.getElementById('newProjNote-'+divId);
+      const name = nameInput.value.trim();
+      if (!name){ showToast('프로젝트명을 입력하세요'); return; }
+      const div = state.divisions.find(d=> d.id===divId);
+      div.projects.push({ id: uid(), name, status: '진행', note: noteInput.value.trim() });
+      await saveData(state);
+      render();
+      return;
+    }
+    // Delete daily log entry
+    const delLog = e.target.closest('[data-action="delLog"]');
+    if (delLog){
+      state.logs = state.logs.filter(l=> l.id !== delLog.dataset.id);
+      await saveData(state);
+      render();
+      return;
+    }
+    // Add daily log entry
+    if (e.target.id === 'addLogBtn'){
+      const text = document.getElementById('logText').value.trim();
+      if (!text){ showToast('내용을 입력하세요'); return; }
+      const date = document.getElementById('logDate').value || new Date().toISOString().slice(0,10);
+      const division = document.getElementById('logDivision').value;
+      const important = document.getElementById('logImportant').checked;
+      state.logs.push({ id: uid(), date, division, text, important });
+      await saveData(state);
+      render();
+      showToast('기록 추가됨');
+      return;
+    }
+    // Add directive
+    if (e.target.id === 'addDirectiveBtn'){
+      const title = document.getElementById('dirTitle').value.trim();
+      if (!title){ showToast('지시 내용을 입력하세요'); return; }
+      const division = document.getElementById('dirDivision').value;
+      const assignee = document.getElementById('dirAssignee').value;
+      const due = document.getElementById('dirDue').value.trim();
+      state.directives.push({ id: uid(), title, division: division||null, assignee, due, status: '지시', createdAt: new Date().toISOString() });
+      await saveData(state);
+      render();
+      showToast('작업지시 등록됨');
+      return;
+    }
+    // Add meeting
+    if (e.target.id === 'addMeetingBtn'){
+      const title = document.getElementById('mtgTitle').value.trim();
+      if (!title){ showToast('미팅 제목을 입력하세요'); return; }
+      const agendaRaw = document.getElementById('mtgAgenda').value.trim();
+      const actionsRaw = document.getElementById('mtgActions').value.trim();
+      const agenda = agendaRaw ? agendaRaw.split('\n').map(s=>s.trim()).filter(Boolean) : [];
+      const actions = actionsRaw ? actionsRaw.split('\n').map(s=>s.trim()).filter(Boolean) : [];
+      const dateStr = new Date().toISOString().slice(0,10);
+      state.meetings.push({ id: uid(), date: dateStr, title, agenda, actions, createdAt: new Date().toISOString(), auto: false });
+      // Convert action items into directives automatically (기본 담당: 경영본부 — 위임 우선 원칙)
+      actions.forEach(a=>{
+        state.directives.push({ id: uid(), title: a, division: null, assignee: '경영본부', due: '', status: '지시', createdAt: new Date().toISOString() });
+      });
+      await saveData(state);
+      showToast(actions.length ? `미팅 기록됨 · 지시 ${actions.length}건 생성` : '미팅 기록됨');
+      activeTab = 'directives';
+      render();
+      return;
+    }
+  });
+
+  // Revenue/budget inputs (change event, not click)
+  document.getElementById('tabContent').addEventListener('change', async (e)=>{
+    if (e.target.classList.contains('rev-input')){
+      const div = state.divisions.find(d=> d.id===e.target.dataset.div);
+      div.revenue = Number(e.target.value)||0;
+      await saveData(state);
+      renderKPI();
+    }
+    if (e.target.classList.contains('bud-input')){
+      const div = state.divisions.find(d=> d.id===e.target.dataset.div);
+      div.budget = Number(e.target.value)||0;
+      await saveData(state);
+      renderKPI();
+    }
+    if (e.target.classList.contains('head-input')){
+      const div = state.divisions.find(d=> d.id===e.target.dataset.div);
+      div.head = e.target.value.trim();
+      await saveData(state);
+    }
+    if (e.target.id === 'secJumpDate'){
+      secActiveDate = e.target.value;
+      render();
+    }
+    if (e.target.classList.contains('aff-date-input')){
+      const a = state.affiliates.find(x=> x.id===e.target.dataset.id);
+      a.lastChecked = e.target.value;
+      await saveData(state);
+    }
+    if (e.target.classList.contains('aff-revenue-input')){
+      const a = state.affiliates.find(x=> x.id===e.target.dataset.id);
+      a.revenueNote = e.target.value.trim();
+      await saveData(state);
+    }
+  });
+
+  // Init
+  (async function init(){
+    try {
+      try {
+        if (window.claude && typeof window.claude.use === 'function') {
+          const res = await withTimeout(window.claude.use('db'), 4000);
+          db = (res && res.__timedOut) ? null : res;
+        }
+      } catch(e){ db = null; }
+      state = await loadData();
+      render();
+      markSaved();
+      startAutoReportTimer();
+      await ensureDailyMeeting();
+    } catch(err){
+      const tc = document.getElementById('tabContent');
+      if (tc) tc.innerHTML = '<div style="color:#ff6b5b;padding:14px;font-family:monospace;font-size:11px;white-space:pre-wrap;word-break:break-all;">초기화 오류 — 회장님께 이 메시지를 그대로 알려주세요:\n' + (err && err.stack ? err.stack : String(err)) + '</div>';
+      updateSyncUI('초기화 실패', nowTime());
+    }
+  })();
+})();
+</script>

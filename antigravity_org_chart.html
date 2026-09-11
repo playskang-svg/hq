@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect AI 10대 에이전트 매트릭스 조직도</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-card: rgba(22, 27, 34, 0.85);
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f0f6fc;
+      --text-muted: #8b949e;
+      --amber: #f59e0b;
+      --cyan: #06b6d4;
+      --green: #10b981;
+      --purple: #a855f7;
+      --rose: #f43f5e;
+      --blue: #3b82f6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      padding: 28px 24px 24px;
+      min-width: 1720px;
+      background-image: 
+        radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.15) 0%, transparent 60%),
+        radial-gradient(circle at 10% 30%, rgba(16, 185, 129, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 30%, rgba(245, 158, 11, 0.08) 0%, transparent 40%);
+    }
+
+    .container {
+      max-width: 1760px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .badge-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 14px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 999px;
+      color: var(--amber);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+    }
+
+    .header h1 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #ffffff 40%, #94a3b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    /* Top Level (HQ) */
+    .hq-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      position: relative;
+      margin-bottom: 28px;
+    }
+
+    .hq-card {
+      background: linear-gradient(145deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.95));
+      border: 1.5px solid rgba(245, 158, 11, 0.5);
+      box-shadow: 0 10px 30px -10px rgba(245, 158, 11, 0.25);
+      border-radius: 14px;
+      padding: 18px 24px;
+      min-width: 270px;
+      text-align: center;
+      position: relative;
+    }
+
+    .hq-card.sec {
+      border-color: rgba(59, 130, 246, 0.5);
+      box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.25);
+    }
+
+    .hq-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--amber);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .hq-card.sec .hq-tag {
+      color: var(--blue);
+    }
+
+    .hq-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .hq-agent-dir {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.1);
+      padding: 2px 8px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+
+    .hq-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Branch Grid */
+    .branches-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    /* Division Column */
+    .branch-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Division Header Card */
+    .div-card {
+      border-radius: 12px;
+      padding: 16px;
+      border: 1px solid var(--border);
+      position: relative;
+      backdrop-filter: blur(10px);
+    }
+
+    .div-card.rev {
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.18) 0%, rgba(16, 185, 129, 0.04) 100%);
+      border-color: rgba(16, 185, 129, 0.4);
+    }
+
+    .div-card.site {
+      background: linear-gradient(180deg, rgba(6, 182, 212, 0.18) 0%, rgba(6, 182, 212, 0.04) 100%);
+      border-color: rgba(6, 182, 212, 0.4);
+    }
+
+    .div-card.con {
+      background: linear-gradient(180deg, rgba(168, 85, 247, 0.18) 0%, rgba(168, 85, 247, 0.04) 100%);
+      border-color: rgba(168, 85, 247, 0.4);
+    }
+
+    .div-card.mkt {
+      background: linear-gradient(180deg, rgba(245, 158, 11, 0.18) 0%, rgba(245, 158, 11, 0.04) 100%);
+      border-color: rgba(245, 158, 11, 0.4);
+    }
+
+    .div-card.log {
+      background: linear-gradient(180deg, rgba(59, 130, 246, 0.18) 0%, rgba(59, 130, 246, 0.04) 100%);
+      border-color: rgba(59, 130, 246, 0.4);
+    }
+
+    .div-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+
+    .rev .div-code { background: rgba(16, 185, 129, 0.2); color: #34d399; }
+    .site .div-code { background: rgba(6, 182, 212, 0.2); color: #38bdf8; }
+    .con .div-code { background: rgba(168, 85, 247, 0.2); color: #c084fc; }
+    .mkt .div-code { background: rgba(245, 158, 11, 0.2); color: #fbbf24; }
+    .log .div-code { background: rgba(59, 130, 246, 0.2); color: #60a5fa; }
+
+    .div-name {
+      font-size: 17px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .div-lead {
+      font-size: 12px;
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+
+    /* Agent Cards */
+    .agent-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 14px;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+
+    .agent-card:hover {
+      border-color: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    .agent-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .agent-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .agent-role-pill {
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .pill-leader { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
+    .pill-advisor { background: rgba(168, 85, 247, 0.15); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.3); }
+    .pill-member { background: rgba(255, 255, 255, 0.08); color: #cbd5e1; }
+
+    .agent-path {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #38bdf8;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      padding: 2px 6px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-bottom: 7px;
+    }
+
+    .agent-desc {
+      font-size: 11.5px;
+      color: #94a3b8;
+      line-height: 1.45;
+      margin-bottom: 8px;
+    }
+
+    .agent-tasks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .task-tag {
+      font-size: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      color: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 3px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    /* Pipeline / Tools Sub-bar */
+    .pipeline-section {
+      margin-top: 30px;
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+
+    .pipeline-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pipeline-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+    }
+
+    .pipeline-card {
+      background: rgba(30, 41, 59, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .pipeline-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: #38bdf8;
+      font-family: 'JetBrains Mono', monospace;
+      margin-bottom: 2px;
+    }
+
+    .pipeline-desc {
+      font-size: 11px;
+      color: #94a3b8;
+      line-height: 1.35;
+    }
+
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="badge-top">⚡ ADBLES & CONNECT AI CO.</div>
+      <h1>경영본부 5대 사업부 & 14대 AI 에이전트 조직도</h1>
+      <p>실제 로컬 에이전트 디렉토리(/Users/sgk/dev/Agent/)와 1:1 매핑된 전사 직책 조직 현황</p>
+    </div>
+
+    <!-- HQ Leadership Level -->
+    <div class="hq-wrapper">
+      <div class="hq-card">
+        <div class="hq-tag">HQ-00 EXECUTIVE</div>
+        <div class="hq-title">안그래 (CEO)</div>
+        <div class="hq-agent-dir">Antigravity 로컬</div>
+        <div class="hq-desc">전사 총괄 디렉션 · 자원 배분 · 최종 의사결정</div>
+      </div>
+      <div style="font-size: 24px; color: var(--border);">⇄</div>
+      <div class="hq-card sec">
+        <div class="hq-tag">HQ-00 SECRETARIAT</div>
+        <div class="hq-title">영숙 실장</div>
+        <div class="hq-agent-dir">Agent/youngsook</div>
+        <div class="hq-desc">사장 직속 비서실장 · 일정 관리 · 5대 본부 조율 및 현황 동기화</div>
+      </div>
+    </div>
+
+    <!-- 5 Divisions & Agents Grid -->
+    <div class="branches-grid">
+
+      <!-- REV-01 -->
+      <div class="branch-col">
+        <div class="div-card rev">
+          <span class="div-code">REV-01</span>
+          <div class="div-name">온라인 수익화 본부</div>
+          <div class="div-lead">본부장: 수익환 · 전략고문: 현빈</div>
+        </div>
+
+        <!-- 수익환 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">수익환</div>
+            <span class="agent-role-pill pill-leader">온라인수익본부장</span>
+          </div>
+          <div class="agent-path">Agent/suikhwan</div>
+          <div class="agent-desc">이사준비백서 첫수익, 크몽 랜딩 판매(P01), 전사 손익(P&L) 관리 및 제휴 수익 파이프라인 총괄</div>
+          <div class="agent-tasks">
+            <span class="task-tag">이삿팁스 5일 수익</span>
+            <span class="task-tag">크몽 랜딩 P01</span>
+            <span class="task-tag">P&L 손익관리</span>
+          </div>
+        </div>
+
+        <!-- 현빈 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">현빈</div>
+            <span class="agent-role-pill pill-advisor">수익화전략가</span>
+          </div>
+          <div class="agent-path">Agent/hyunbin</div>
+          <div class="agent-desc">제휴 비즈니스 모델 설계, 고단가 제휴처 발굴, ROI 최적화 및 3대 OTA 제휴 딥링크 전략 수립</div>
+          <div class="agent-tasks">
+            <span class="task-tag">일본여행 제휴</span>
+            <span class="task-tag">VPN 제휴</span>
+            <span class="task-tag">소노벨 3대 OTA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SITE-02 -->
+      <div class="branch-col">
+        <div class="div-card site">
+          <span class="div-code">SITE-02</span>
+          <div class="div-name">사이트 제작 본부</div>
+          <div class="div-lead">본부장: 배포영 · 기술고문: 코다리</div>
+        </div>
+
+        <!-- 배포영 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">배포영</div>
+            <span class="agent-role-pill pill-leader">사이트제작본부장</span>
+          </div>
+          <div class="agent-path">Agent/baepoyoung</div>
+          <div class="agent-desc">adbles.com 메인 허브 운영, Cloudflare / Vercel Edge 배포, 무중단 인프라 및 도메인 자동화</div>
+          <div class="agent-tasks">
+            <span class="task-tag">adbles 메인허브</span>
+            <span class="task-tag">Cloudflare 배포</span>
+            <span class="task-tag">Edge 인프라</span>
+          </div>
+        </div>
+
+        <!-- 코다리 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">코다리</div>
+            <span class="agent-role-pill pill-advisor">시니어 풀스택</span>
+          </div>
+          <div class="agent-path">Agent/kodari</div>
+          <div class="agent-desc">소상공인 AI 웹 솔루션 개발, 수리위키/천안포털 플랫폼 풀스택 구축, 신규 사이트 스캐폴딩</div>
+          <div class="agent-tasks">
+            <span class="task-tag">Next.js/React</span>
+            <span class="task-tag">천안 동남구 포털</span>
+            <span class="task-tag">수리위키 플랫폼</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CON-03 -->
+      <div class="branch-col">
+        <div class="div-card con">
+          <span class="div-code">CON-03</span>
+          <div class="div-name">콘텐츠 개발 본부</div>
+          <div class="div-lead">본부장: 문맥현 · 수석작가: 글단비</div>
+        </div>
+
+        <!-- 문맥현 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">문맥현</div>
+            <span class="agent-role-pill pill-leader">콘텐츠개발본부장</span>
+          </div>
+          <div class="agent-path">Agent/moonmaekhyun</div>
+          <div class="agent-desc">전사 콘텐츠 기획 총괄, 여행/이사/생활정보 신규 포스팅 파이프라인 오케스트레이션</div>
+          <div class="agent-tasks">
+            <span class="task-tag">콘텐츠 기획 총괄</span>
+            <span class="task-tag">포스팅 큐 관리</span>
+            <span class="task-tag">E-E-A-T 품질</span>
+          </div>
+        </div>
+
+        <!-- 글단비 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">글단비</div>
+            <span class="agent-role-pill pill-member">수석 카피라이터</span>
+          </div>
+          <div class="agent-path">Agent/geuldanbi</div>
+          <div class="agent-desc">pSEO 롱테일 고전환 스토리텔링, 네이버 지식iN 연계 설득형 답변 및 전문 칼럼 집필</div>
+          <div class="agent-tasks">
+            <span class="task-tag">이삿팁스 롱테일</span>
+            <span class="task-tag">지식iN 맞춤 글</span>
+            <span class="task-tag">전환 카피라이팅</span>
+          </div>
+        </div>
+
+        <!-- 루나 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">루나</div>
+            <span class="agent-role-pill pill-member">수석 에디터</span>
+          </div>
+          <div class="agent-path">Agent/luna</div>
+          <div class="agent-desc">콘텐츠 팩트체크 및 교정·교열, 사운드/BGM/미디어 에셋 큐레이션 및 멀티미디어 최적화</div>
+          <div class="agent-tasks">
+            <span class="task-tag">품질 감수·교열</span>
+            <span class="task-tag">미디어/BGM 에셋</span>
+            <span class="task-tag">팩트체킹</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MKT-04 -->
+      <div class="branch-col">
+        <div class="div-card mkt">
+          <span class="div-code">MKT-04</span>
+          <div class="div-name">마케팅 성장 본부</div>
+          <div class="div-lead">본부장: 상위권 · 트래픽팀장: 유입진</div>
+        </div>
+
+        <!-- 상위권 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">상위권</div>
+            <span class="agent-role-pill pill-leader">마케팅성장본부장</span>
+          </div>
+          <div class="agent-path">Agent/sangwiquon</div>
+          <div class="agent-desc">구글/네이버 검색 1위 SEO 리서치, 골드키워드 발굴 엔진 가동, 색인 모니터링</div>
+          <div class="agent-tasks">
+            <span class="task-tag">SEO 1위 리서치</span>
+            <span class="task-tag">골드키워드 발굴</span>
+            <span class="task-tag">IndexNow 색인</span>
+          </div>
+        </div>
+
+        <!-- 유입진 & 레오 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">유입진 / 레오</div>
+            <span class="agent-role-pill pill-member">트래픽 · 영상총괄</span>
+          </div>
+          <div class="agent-path">Agent/yuipjin, leo</div>
+          <div class="agent-desc">유튜브 채널 롱폼/쇼츠 기획 및 영상 트래픽 대량 유입 견인, 멀티채널 트래픽 분석</div>
+          <div class="agent-tasks">
+            <span class="task-tag">Head of YouTube</span>
+            <span class="task-tag">쇼츠 트래픽 유입</span>
+            <span class="task-tag">영상 제작 파이프라인</span>
+          </div>
+        </div>
+
+        <!-- 인스타 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">인스타</div>
+            <span class="agent-role-pill pill-member">SNS 바이럴팀장</span>
+          </div>
+          <div class="agent-path">Agent/insta</div>
+          <div class="agent-desc">인스타그램 릴스·카드뉴스, 스레드(Threads) 자동 포스팅 및 커뮤니티 바이럴 확산</div>
+          <div class="agent-tasks">
+            <span class="task-tag">Threads 자동 포스팅</span>
+            <span class="task-tag">인스타 릴스/피드</span>
+            <span class="task-tag">SNS 유입 확장</span>
+          </div>
+        </div>
+
+        <!-- 디자이너 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">디자이너</div>
+            <span class="agent-role-pill pill-member">Lead Designer</span>
+          </div>
+          <div class="agent-path">Agent/designer</div>
+          <div class="agent-desc">UI/UX 디자인 시스템, 인포그래픽 SVG 12종 제작, 썸네일 및 브랜드 비주얼 아이덴티티</div>
+          <div class="agent-tasks">
+            <span class="task-tag">UI/UX 디자인시스템</span>
+            <span class="task-tag">인포그래픽 SVG</span>
+            <span class="task-tag">비주얼 브랜딩</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LOG-05 -->
+      <div class="branch-col">
+        <div class="div-card log">
+          <span class="div-code">LOG-05</span>
+          <div class="div-name">재경물류 지원 본부</div>
+          <div class="div-lead">팀장: 재경팀</div>
+        </div>
+
+        <!-- 재경팀 -->
+        <div class="agent-card">
+          <div class="agent-header">
+            <div class="agent-name">재경팀</div>
+            <span class="agent-role-pill pill-leader">재경지원팀장</span>
+          </div>
+          <div class="agent-path">Agent/jaekyung</div>
+          <div class="agent-desc">재경물류 사이트 운영, 안전보건 평가 자료 관리, 재경닷컴 그룹웨어 관리 대행 및 행정 지원</div>
+          <div class="agent-tasks">
+            <span class="task-tag">재경물류 사이트운영</span>
+            <span class="task-tag">안전보건 평가 대행</span>
+            <span class="task-tag">그룹웨어 관리</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Specialized Automation Agents Sub-bar -->
+    <div class="pipeline-section">
+      <div class="pipeline-title">
+        <span>⚙️ 실무 지원 및 파이프라인 전문 자동화 에이전트 (Sub-Agents in /Users/sgk/dev/Agent/)</span>
+      </div>
+      <div class="pipeline-grid">
+        <div class="pipeline-card">
+          <div class="pipeline-name">Agent/jisikin</div>
+          <div class="pipeline-desc">네이버 지식iN 자동 질의 검색, 답변 생성 및 이삿팁스 포스팅 연계</div>
+        </div>
+        <div class="pipeline-card">
+          <div class="pipeline-name">Agent/linkmgr</div>
+          <div class="pipeline-desc">55개+ 제휴 딥링크, 쿠팡 파트너스 API, OTA 실시간 링크 중앙 동기화</div>
+        </div>
+        <div class="pipeline-card">
+          <div class="pipeline-name">Agent/postgen</div>
+          <div class="pipeline-desc">SEO 최적화 마크다운/HTML 포스팅 초안 및 본문 대량 자동 생성</div>
+        </div>
+        <div class="pipeline-card">
+          <div class="pipeline-name">Agent/autoindex</div>
+          <div class="pipeline-desc">IndexNow (네이버·빙) 및 구글 서치콘솔 검색엔진 색인 자동 제출</div>
+        </div>
+        <div class="pipeline-card">
+          <div class="pipeline-name">Agent/autopub</div>
+          <div class="pipeline-desc">Cloudflare Workers 및 Vercel 원클릭 배포 자동화 및 헬스체크</div>
+        </div>
+        <div class="pipeline-card">
+          <div class="pipeline-name">Agent/sitecopy</div>
+          <div class="pipeline-desc">우수 사이트 UI 구조 및 디자인 시스템 고속 복제 및 pSEO 스캐폴딩</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Generated for Antigravity Workspace (/Users/sgk/dev) · 2026 Connect AI Matrix Organization
+    </div>
+
+  </div>
+</body>
+</html>

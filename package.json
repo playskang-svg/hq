@@ -1,0 +1,15 @@
+{
+  "name": "adbles-hq-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "scan": "node scripts/scan.mjs",
+    "sync": "sh scripts/sync.sh",
+    "deploy": "node scripts/scan.mjs && wrangler deploy",
+    "watch": "node watch-and-deploy.js",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^3.114.0"
+  }
+}

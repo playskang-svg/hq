@@ -1,0 +1,29 @@
+- [사이트 약칭 매핑](site-nicknames.md) — 이사팁스·일본여행 등 약칭 ↔ 도메인 ↔ 폴더
+- [대상이 불분명하면 되묻기](ask-when-target-unclear.md) — 추측해서 엉뚱한 사이트 건드리지 말 것
+- [SEO 스킬 체인](seo-skill-chain.md) — rankcheck → goldkey → postgen → ship + jisikin·naver-blog, 전부 스킬이지 서브에이전트가 아니다
+- [이사팁스 SEO 실측 상태](isatips-seo-state.md) — 네이버 색인률 1.9%, 구글은 크롤링 예산 병목(품질 아님), 경쟁사 eaglelion.kr
+- [존댓말로만 대답](use-polite-korean.md) — 사용자에게 보이는 모든 텍스트는 존댓말
+- [선택은 클릭으로](show-clickable-choices.md) — 갈림길은 산문 질문 말고 선택 화면으로
+- [에이전트는 로컬 실행](agents-run-local.md) — 클라우드·샌드박스에 작업 넘기지 않기
+- [경영본부 대시보드는 두 곳 동시 배포](hq-dashboard-deploy-both.md) — Artifact + hq.noluga.com, 이 건만 상시 승인
+- [사이트 아이디어 백로그](site-ideas-backlog.md) — 미착수 주제 후보. 떠오르는 대로 여기에 쌓는다
+- [키워드 3단 구조](keyword-tier-architecture.md) — 사이트=대표·메뉴=중형·본문=롱테일, 라벨은 검색량으로 검증
+- [살림연구소 허브 구상](salimlab-hub-plan.md) — 생활정보 허브 + 전문 사이트 링크 분배, 깊이를 나눠야 이사팁스와 안 겹친다
+- [계획 정본은 newsiteplan/plan](newproject-folder.md) — newproject 스킬이 관리, 메모리보다 폴더가 최신
+- [adbles.com 배포 경로](adbles-deploy-path.md) — main 머지로는 안 나간다. Vercel CLI 직접 배포
+- [서치콘솔 API 두 갈래](gsc-api-two-versions.md) — 속성·성과는 webmasters/v3, URL 검사만 v1. 섞으면 404
+- [터미널에서는 배포까지 Claude가](claude-deploys-in-terminal.md) — 인계문으로 넘기지 말 것
+- [배포 완료 보고 형식](deploy-completion-report.md) — 배포 확인 즉시 「✅ 배포 완료」 블록부터 짧게. 부가 작업을 먼저 끼우지 말 것
+- [로컬 최신반영작업](local-sync-term.md) — ~/dev 전 저장소 git pull 동기화. 남의 미커밋은 백업·재적용, 푸시 안 함
+- [파이어베이스 자동배포 = autopub_f](firebase-autodeploy-autopub-f.md) — GitHub 머지 → Firebase Hosting. Cloudflare 계열과 분리
+- [nutrifit 배포·가격 자동화](nutrifit-deploy-and-automation.md) — 9/10부터 main 머지 → Actions 배포, 매주 월 05:00 가격 재수집
+- [펫피디아 배포 경로](petpedia-deploy-path.md) — 폴더는 pet.tipspidia(오타), 도메인은 pet.tipspedia.kr. wrangler 직접 배포
+- [스톡 사진 품종 불일치](stock-photo-breed-mismatch.md) — AI Studio 사이트 이미지는 대상과 안 맞는다. 눈으로 검증
+- [구글 계정은 psaksg](google-account-psaksg.md) — 서치콘솔·애드센스는 psaksg@gmail.com. 로그인 계정 playskang과 다르다
+- [autoindex 구글 권한 구멍](autoindex-gsc-permission-gap.md) — 서비스계정이 isatips에만 붙어 있다. 나머지는 google:done이 거짓 성공
+- [IndexNow 키는 사이트마다 다르다](indexnow-keys-per-site.md) — env 단일 키로 쏘면 403. 정본은 data/indexnow-keys.json
+- [Workers Assets가 워커를 가린다](workers-assets-hide-worker.md) — 홈 사전렌더가 조용히 사라지는 함정, run_worker_first
+- [애드센스 승인 체크리스트](adsense-approval-checklist.md) — 게시자 ID, 실제로 걸렸던 항목, 글자 수 기준
+- [함대 자동화 정본](fleet-automation.md) — adbles-agents 저장소. 사이트 저장소의 워크플로는 사본이니 거기서 고치지 말 것
+- [배터리콜 이력 분기](batterycall-history-split.md) — 로컬과 원격이 다른 사이트. pull --rebase 금지
+- [함대에 없는 시크릿](fleet-missing-credentials.md) — ANTHROPIC·CLOUDFLARE·FLEET_READ 토큰은 직접 발급 필요

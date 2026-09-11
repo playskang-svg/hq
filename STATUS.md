@@ -1,0 +1,73 @@
+# 경영본부 현황
+
+> 스캔 2026-09-11 09:06 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+
+## 할일 진척 — 완료율 11%
+
+`██░░░░░░░░░░░░░░░░░░` **1/9** 완료 · 진행 0 · 대기 4 · 이월 4
+
+```mermaid
+pie showData
+  title 할일 상태
+  "완료" : 1
+  "대기" : 4
+  "이월" : 4
+```
+
+### 본부별
+
+| 본부 | 진행 | 완료 | 이월 |
+|---|---|---|---|
+| 온라인 수익화 | `░░░░░░░░░░░░` 0% | 0/1 | 1 |
+| 사이트 제작 | `░░░░░░░░░░░░` 0% | 0/7 | 3 |
+| 경영본부 | `████████████` 100% | 1/1 |  |
+
+### ↻ 이월 — 다음으로 넘길 일 (4)
+
+- 09/08 모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희) @본인 _(사이트 제작)_ — **3일 지남**
+- 09/08 모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인 @본인 _(사이트 제작)_ — **3일 지남**
+- 09/08 크몽 랜딩페이지 서비스(P01) v2.1 등록 @수익환 _(온라인 수익화)_ — **3일 지남**
+- 09/09 모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조 @본인 _(사이트 제작)_ — **2일 지남**
+
+### 다가오는 7일 (4)
+
+- 09/14 모두의창업 로컬트랙 신청서 제출 (마감 2~3일 전 권고) @본인 _(사이트 제작)_
+- 09/15 adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완 @경영본부 _(사이트 제작)_
+- 09/16 adbles.com 애드센스 사이트 검토 재요청 @경영본부 _(사이트 제작)_
+- 09/17 [마감] 모두의창업 로컬트랙 접수 16:00 종료 — 알림톡 수신 확인 @본인 _(사이트 제작)_
+
+## 저장소 — 6/19 정상 (fetch 없이 마지막으로 받아온 원격 기준)
+
+| 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
+|---|---|---|---|---|
+| suriwiki | main | ⚠️ 미커밋 5 | 18 | 2026-09-10 리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20) |
+| japantravelsite | main | ⚠️ 미커밋 7 | 38 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ⚠️ 미커밋 3 | 29 | 2026-09-10 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| funnytest | main | ⚠️ 미커밋 3 | 4 | 2026-09-10 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
+| Gajun | main | ⚠️ 미커밋 3 | 24 | 2026-09-10 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| Nutrifit | main | ⚠️ 미커밋 3 | 33 | 2026-09-10 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| cheonan-noluga | main | ⚠️ 미커밋 11 | 13 | 2026-09-10 chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci] |
+| adbles | main | ⚠️ 미커밋 4 | 28 | 2026-09-10 chore: publish due scheduled posts |
+| batterycall | main | ⚠️ 원격 없음, 미커밋 3 | 7 | 2026-09-09 feat: add IndexNow verification key file |
+| jeakyung | main | ⚠️ 미커밋 2 | 13 | 2026-09-08 fix: remove hyphen from romanized english name & add card im |
+| newsiteplan | main | ⚠️ 원격 없음, 미커밋 14 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
+| keyword | main | ⚠️ 원격 없음, 미커밋 13 | 1 | 2026-09-06 Initial commit from Create Next App |
+| hq | main | ⚠️ 원격 없음, 미커밋 56 | 0 |   |
+| travelpromotion | main | ✅ 정상 | 10 | 2026-09-11 Merge pull request #8 from playskang-svg/codex/tripcom-fligh |
+| chonan-dongnamgu | main | ✅ 정상 | 10 | 2026-09-10 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 16 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| adbles-agents | main | ✅ 정상 | 18 | 2026-09-10 chore(signals): 함대 신호 갱신 2026-09-10T23:07Z |
+| adbles-agents-registry | feat/affiliate-registry | ✅ 정상 | 14 | 2026-09-10 chore(registry): 원본 문서에 동기화 절차 기록 + 동기화 멱등화 |
+| pet.tipspidia | main | ✅ 정상 | 9 | 2026-09-10 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
+
+## 에이전트 메모리 사본
+
+| 출처 | 파일 | 마지막 수정 |
+|---|---|---|
+| [Claude 메모리](mirror/claude-memory/) | 30 | 2026-09-11 09:06 |
+| [Codex(ChatGPT) 메모리](mirror/codex-memory/) | 2 | 2026-09-10 12:16 |
+| [안티그래비티 규칙](mirror/antigravity-rules/) | 2 | 2026-09-11 09:05 |
+
+ChatGPT 앱의 저장된 메모리는 OpenAI 서버에만 있어 여기 들어오지 않는다.
+
+안티그래비티 미처리 보고 10건 — `antigravity-hq-updates.json`
