@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-09-11 15:28 KST",
-  "today": "2026-09-11",
+  "scannedAt": "2026-09-12 01:40 KST",
+  "today": "2026-09-12",
   "todo": {
     "done": 4,
-    "doing": 1,
-    "todo": 8,
-    "carry": 4,
+    "doing": 0,
+    "todo": 7,
+    "carry": 6,
     "total": 17,
     "rate": 24,
     "byDivision": [
@@ -14,8 +14,8 @@
         "name": "온라인 수익화",
         "done": 0,
         "doing": 0,
-        "todo": 2,
-        "carry": 1,
+        "todo": 1,
+        "carry": 2,
         "total": 3,
         "rate": 0
       },
@@ -23,9 +23,9 @@
         "key": "site",
         "name": "사이트 제작",
         "done": 3,
-        "doing": 1,
+        "doing": 0,
         "todo": 6,
-        "carry": 3,
+        "carry": 4,
         "total": 13,
         "rate": 23
       },
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 3
+        "overdue": 4
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 3
+        "overdue": 4
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 3
+        "overdue": 4
       },
       {
         "line": 25,
@@ -75,26 +75,28 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 2
-      }
-    ],
-    "upcoming": [
+        "overdue": 3
+      },
       {
         "line": 33,
-        "status": "todo",
+        "status": "carry",
         "due": "2026-09-11",
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
-        "owner": null
+        "owner": null,
+        "overdue": 1
       },
       {
         "line": 34,
-        "status": "doing",
+        "status": "carry",
         "due": "2026-09-11",
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
-        "owner": null
-      },
+        "owner": null,
+        "overdue": 1
+      }
+    ],
+    "upcoming": [
       {
         "line": 38,
         "status": "todo",
@@ -156,12 +158,12 @@
   },
   "repos": {
     "total": 23,
-    "ok": 10,
-    "dirty": 12,
+    "ok": 7,
+    "dirty": 13,
     "unpushed": 0,
-    "behind": 8,
+    "behind": 10,
     "noRemote": 3,
-    "fetched": false,
+    "fetched": true,
     "list": [
       {
         "name": "Gajun",
@@ -169,13 +171,13 @@
         "upstream": "origin/main",
         "dirty": 3,
         "ahead": 0,
-        "behind": 1,
+        "behind": 3,
         "lastCommitAt": "2026-09-10T22:42:39Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 24,
         "issues": [
           "미커밋 3",
-          "뒤처짐 1"
+          "뒤처짐 3"
         ],
         "ok": false
       },
@@ -199,14 +201,16 @@
         "name": "Tipspidea/sunmool",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 9,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T14:58:42+09:00",
-        "lastCommitMsg": "feat: connect verified Coupang products to Gift Journal (#2)",
-        "commits7d": 3,
-        "issues": [],
-        "ok": true
+        "lastCommitAt": "2026-09-11T16:54:10+09:00",
+        "lastCommitMsg": "fix: link header travel CTA to travel promotion (#4)",
+        "commits7d": 5,
+        "issues": [
+          "미커밋 9"
+        ],
+        "ok": false
       },
       {
         "name": "Tipspidea/tipspedia_main",
@@ -214,12 +218,14 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 0,
+        "behind": 5,
         "lastCommitAt": "2026-09-11T15:14:55+09:00",
         "lastCommitMsg": "feat: 꿀팁 인사이트 부제·한국적 디자인, 애드센스 심사용 황금키워드 10편 (#2)",
         "commits7d": 3,
-        "issues": [],
-        "ok": true
+        "issues": [
+          "뒤처짐 5"
+        ],
+        "ok": false
       },
       {
         "name": "adbles",
@@ -230,7 +236,7 @@
         "behind": 1,
         "lastCommitAt": "2026-09-10T21:09:58Z",
         "lastCommitMsg": "chore: publish due scheduled posts",
-        "commits7d": 28,
+        "commits7d": 26,
         "issues": [
           "미커밋 4",
           "뒤처짐 1"
@@ -243,12 +249,14 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 0,
+        "behind": 2,
         "lastCommitAt": "2026-09-11T05:31:37Z",
         "lastCommitMsg": "chore(fleet): 함대 상태 롤업 2026-09-11",
         "commits7d": 20,
-        "issues": [],
-        "ok": true
+        "issues": [
+          "뒤처짐 2"
+        ],
+        "ok": false
       },
       {
         "name": "adbles-agents-registry",
@@ -328,14 +336,14 @@
         "name": "hq",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 3,
+        "dirty": 4,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T15:20:10+09:00",
-        "lastCommitMsg": "chore(status): 스캔 2026-09-11 15:20",
-        "commits7d": 12,
+        "lastCommitAt": "2026-09-11T15:28:18+09:00",
+        "lastCommitMsg": "feat(hq): 경영보드 9/11 현시점 갱신 + 작업 전 pull 규칙",
+        "commits7d": 13,
         "issues": [
-          "미커밋 3"
+          "미커밋 4"
         ],
         "ok": false
       },
@@ -364,7 +372,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-10T23:32:43Z",
         "lastCommitMsg": "chore(agents): 일본여행 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 38,
+        "commits7d": 29,
         "issues": [
           "미커밋 7"
         ],

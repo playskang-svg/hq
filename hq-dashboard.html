@@ -614,7 +614,13 @@
         // parentDomain을 비워 둔다 — tipspedia.kr이 목록에 없어서 하위로 두면 사이트현황 탭에 안 그려진다.
         { id: uid(), domain: 'present.tipspedia.kr', platform: 'Firebase Hosting (tipspedia-present)', parentDomain: '', repoKey: 'sunmool',
           approval: '미신청 (tipspedia.kr 하위)', adsTxt: '해당 없음', lastUpdated: '2026-09-11', division: 'site',
-          note: '선물저널(Gift Journal) — 관계·연령·예산·상황별 선물 추천 큐레이션. React+Vite, main 머지 → GitHub Actions가 Firebase Hosting 배포 후 도메인·커밋 검증. 라이브 200 확인(9/11)' }
+          note: '선물저널(Gift Journal) — 관계·연령·예산·상황별 선물 추천 큐레이션. React+Vite, main 머지 → GitHub Actions가 Firebase Hosting 배포 후 도메인·커밋 검증. 라이브 200 확인(9/11)' },
+        { id: uid(), domain: 'bizhelp.kr', platform: '미개통 (DNS 없음)', parentDomain: '',
+          approval: '준비 중', adsTxt: '해당 없음', lastUpdated: '2026-09-11', division: 'rev',
+          note: '루트 도메인은 DNS 미연결로 현재 접속 불가 — 실제 서비스는 하위 도메인 landing.bizhelp.kr에서 운영 중' },
+        { id: uid(), domain: 'landing.bizhelp.kr', platform: 'Firebase Hosting (landing-bizhelp) · Cloudflare DNS', parentDomain: '', repoKey: 'landingpage',
+          approval: '미확인', adsTxt: '해당 없음', lastUpdated: '2026-09-11', division: 'rev',
+          note: '비즈헬프 — 소상공인 랜딩페이지 제작 서비스(69,000/249,000/490,000원 패키지, 체크리스트→문자 문의). GitHub Actions → Firebase Hosting(landing-bizhelp) 자동 배포로 전환(GitHub OIDC), 배포 후 커밋 SHA 대조 검증(verify:live) 적용. 라이브 200 확인' }
       ],
       affiliates: [
         { id: uid(), name: '텐핑', priority: 'main', watchClosely: false, checkMethod: '브라우저 자동조회 시도', lastChecked: '', revenueNote: '', memo: '' },
@@ -644,7 +650,8 @@
         { id: uid(), folder: 'japantravelsite', division: 'rev', repoKey: 'japantravelsite', note: '일본여행 사이트 — 제휴링크 17개 통합 배포, 모바일 375px 실측 최적화, 도쿄 지하철 패스 24시간권 랜딩 컴포넌트(TokyoPassLanding.tsx) 제작(tsc 통과), RSS·IndexNow·네이버 사이트 검증 적용', lastUpdated: '2026-09-07' },
         { id: uid(), folder: 'keyword', division: 'con', repoKey: 'keyword', note: '키워드 발굴 엔진 — 네이버/구글 롱테일 키워드 자동 발굴, 일본여행 100선 및 롱테일 키워드 추출 파이프라인 가동', lastUpdated: '2026-09-06' },
         { id: uid(), folder: 'newsiteplan', division: 'site', repoKey: 'newsiteplan', note: '신규 사이트 스캐폴딩 플랫폼 — 기획 PRD 생성 및 보일러플레이트 자동 생성 엔진', lastUpdated: '2026-09-06' },
-        { id: uid(), folder: 'chonan-dongnamgu', division: 'rev', repoKey: 'chonan-dongnamgu', note: '천안 동남구 포털 — Cloudflare Workers 배포(chonan-dongnamgu.noluga.com), 소노벨 천안 아고다 제휴 딥링크 및 3대 OTA 가격비교 연동, sitemap.xml 색인 대응', lastUpdated: '2026-09-07' }
+        { id: uid(), folder: 'chonan-dongnamgu', division: 'rev', repoKey: 'chonan-dongnamgu', note: '천안 동남구 포털 — Cloudflare Workers 배포(chonan-dongnamgu.noluga.com), 소노벨 천안 아고다 제휴 딥링크 및 3대 OTA 가격비교 연동, sitemap.xml 색인 대응', lastUpdated: '2026-09-07' },
+        { id: uid(), folder: 'landingpage', division: 'rev', repoKey: 'landingpage', note: '비즈헬프 랜딩페이지(landing.bizhelp.kr) — 체크리스트→문자 문의 자동 생성, 320~1440px 반응형 검증. 호스팅을 Cloudflare Workers에서 Firebase Hosting(landing-bizhelp)으로 이전, GitHub Actions·OIDC 자동 배포 및 커밋 대조 검증(verify:live) 적용', lastUpdated: '2026-09-11' }
       ],
       // dev 폴더 git 저장소를 직접 스캔(device_bash)해 얻은 실제 작업 현황.
       // 이 데이터는 대시보드가 스스로 갱신하지 못한다(브라우저는 회장님 컴퓨터의 git에 접근 불가) —
@@ -1101,6 +1108,18 @@
         if (seedPresent && !d.sites.some(s=> s.domain===seedPresent.domain)){
           d.sites.push(seedPresent);
           migrated = true;
+        }
+        // 비즈헬프 — 루트 도메인(DNS 미연결)과 실제 서비스 도메인(landing.bizhelp.kr) 카드 추가
+        ['bizhelp.kr', 'landing.bizhelp.kr'].forEach(dom=>{
+          const seedSite = defaultData().sites.find(s=> s.domain===dom);
+          if (seedSite && !d.sites.some(s=> s.domain===dom)){
+            d.sites.push(seedSite);
+            migrated = true;
+          }
+        });
+        if (!d.devProjects.some(p=> p.repoKey==='landingpage')){
+          const seedLanding = defaultData().devProjects.find(p=> p.repoKey==='landingpage');
+          if (seedLanding){ d.devProjects.push(seedLanding); migrated = true; }
         }
         const nolugaMobileSite = (d.sites||[]).find(s=> s.domain==='japan.noluga.com');
         const seedJapan = defaultData().sites.find(s=> s.domain==='japan.noluga.com');
