@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-11 15:19 KST",
+  "scannedAt": "2026-09-11 15:28 KST",
   "today": "2026-09-11",
   "todo": {
     "done": 4,
@@ -157,11 +157,11 @@
   "repos": {
     "total": 23,
     "ok": 10,
-    "dirty": 11,
+    "dirty": 12,
     "unpushed": 0,
-    "behind": 9,
+    "behind": 8,
     "noRemote": 3,
-    "fetched": true,
+    "fetched": false,
     "list": [
       {
         "name": "Gajun",
@@ -243,14 +243,12 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 2,
-        "lastCommitAt": "2026-09-10T23:07:59Z",
-        "lastCommitMsg": "chore(signals): 함대 신호 갱신 2026-09-10T23:07Z",
-        "commits7d": 18,
-        "issues": [
-          "뒤처짐 2"
-        ],
-        "ok": false
+        "behind": 0,
+        "lastCommitAt": "2026-09-11T05:31:37Z",
+        "lastCommitMsg": "chore(fleet): 함대 상태 롤업 2026-09-11",
+        "commits7d": 20,
+        "issues": [],
+        "ok": true
       },
       {
         "name": "adbles-agents-registry",
@@ -330,14 +328,16 @@
         "name": "hq",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 3,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T15:17:55+09:00",
-        "lastCommitMsg": "chore(status): 스캔 2026-09-11 15:17",
-        "commits7d": 11,
-        "issues": [],
-        "ok": true
+        "lastCommitAt": "2026-09-11T15:20:10+09:00",
+        "lastCommitMsg": "chore(status): 스캔 2026-09-11 15:20",
+        "commits7d": 12,
+        "issues": [
+          "미커밋 3"
+        ],
+        "ok": false
       },
       {
         "name": "isatipsadbles",
@@ -504,8 +504,8 @@
     {
       "name": "claude-memory",
       "label": "Claude 메모리",
-      "files": 32,
-      "latest": "2026-09-11 15:18"
+      "files": 33,
+      "latest": "2026-09-11 15:27"
     },
     {
       "name": "codex-memory",

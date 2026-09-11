@@ -5,7 +5,7 @@
   "scripts": {
     "scan": "node scripts/scan.mjs",
     "sync": "sh scripts/sync.sh",
-    "deploy": "node scripts/scan.mjs && wrangler deploy",
+    "deploy": "git pull --rebase --autostash --quiet && node scripts/scan.mjs && wrangler deploy",
     "watch": "node watch-and-deploy.js",
     "dev": "wrangler dev"
   },

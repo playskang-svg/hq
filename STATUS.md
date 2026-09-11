@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-11 15:19 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-11 15:28 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -42,14 +42,14 @@ pie showData
 - 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_
 - 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_
 
-## 저장소 — 10/23 정상
+## 저장소 — 10/23 정상 (fetch 없이 마지막으로 받아온 원격 기준)
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
+| hq | main | ⚠️ 미커밋 3 | 12 | 2026-09-11 chore(status): 스캔 2026-09-11 15:20 |
 | suriwiki | main | ⚠️ 미커밋 6, 뒤처짐 3 | 18 | 2026-09-10 리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20) |
 | japantravelsite | main | ⚠️ 미커밋 7 | 38 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
 | isatipsadbles | main | ⚠️ 미커밋 3, 뒤처짐 1 | 29 | 2026-09-10 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| adbles-agents | main | ⚠️ 뒤처짐 2 | 18 | 2026-09-10 chore(signals): 함대 신호 갱신 2026-09-10T23:07Z |
 | funnytest | main | ⚠️ 미커밋 3, 뒤처짐 1 | 4 | 2026-09-10 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
 | pet.tipspidia | main | ⚠️ 뒤처짐 1 | 9 | 2026-09-10 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
 | Gajun | main | ⚠️ 미커밋 3, 뒤처짐 1 | 24 | 2026-09-10 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
@@ -59,13 +59,13 @@ pie showData
 | batterycall | main | ⚠️ 원격 없음, 미커밋 3 | 7 | 2026-09-09 feat: add IndexNow verification key file |
 | newsiteplan | main | ⚠️ 원격 없음, 미커밋 15 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
 | keyword | main | ⚠️ 원격 없음, 미커밋 13 | 1 | 2026-09-06 Initial commit from Create Next App |
-| hq | main | ✅ 정상 | 11 | 2026-09-11 chore(status): 스캔 2026-09-11 15:17 |
 | Tipspidea/tipspedia_main | main | ✅ 정상 | 3 | 2026-09-11 feat: 꿀팁 인사이트 부제·한국적 디자인, 애드센스 심사용 황금키워드 10편 (#2) |
 | Tipspidea/sunmool | main | ✅ 정상 | 3 | 2026-09-11 feat: connect verified Coupang products to Gift Journal (#2) |
 | jeakyung | main | ✅ 정상 | 17 | 2026-09-11 fix(deploy): restore production Cloudflare account |
 | threads-agent | main | ✅ 정상 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | travelpromotion | main | ✅ 정상 | 22 | 2026-09-11 fix: prevent Firebase route redirect loop (#15) |
 | landingpage | main | ✅ 정상 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| adbles-agents | main | ✅ 정상 | 20 | 2026-09-11 chore(fleet): 함대 상태 롤업 2026-09-11 |
 | chonan-dongnamgu | main | ✅ 정상 | 10 | 2026-09-10 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
 | vpn | main | ✅ 정상 | 12 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | adbles-agents-registry | feat/affiliate-registry | ✅ 정상 | 14 | 2026-09-10 chore(registry): 원본 문서에 동기화 절차 기록 + 동기화 멱등화 |
@@ -74,7 +74,7 @@ pie showData
 
 | 출처 | 파일 | 마지막 수정 |
 |---|---|---|
-| [Claude 메모리](mirror/claude-memory/) | 32 | 2026-09-11 15:18 |
+| [Claude 메모리](mirror/claude-memory/) | 33 | 2026-09-11 15:27 |
 | [Codex(ChatGPT) 메모리](mirror/codex-memory/) | 2 | 2026-09-10 12:16 |
 | [안티그래비티 규칙](mirror/antigravity-rules/) | 2 | 2026-09-11 09:05 |
 

@@ -21,12 +21,13 @@
 
 ```bash
 npm run scan     # 생성만
-npm run deploy   # 스캔 → workers.dev 배포
+npm run deploy   # pull → 스캔 → workers.dev 배포
 npm run sync     # pull → 스캔(--fetch) → 커밋 → 푸시 → 배포
 ```
 
 ## 규칙
 
+- **⚠️ 손대기 전에 pull부터**: 사장님이 GitHub 저장소(폰 앱 포함)에서 직접 고친다. 스캔·편집·Artifact 재발행·배포 어느 것보다 먼저 `git pull --rebase --autostash`로 원격을 받는다. 충돌하면 원격(사장님 수정)을 우선하고, 로컬 변경을 덮기 전에 알린다. `npm run sync`·`npm run deploy`는 pull을 먼저 한다.
 - **대시보드 배포는 상시 승인**: `hq-dashboard.html`을 고치면 Artifact 재발행과 `npm run deploy`를 한 묶음으로 한다. 이 승인은 hq에만 해당한다.
 - **main 직접 커밋**: 이 저장소는 스냅샷 저장소라 `npm run sync`가 main에 바로 푸시한다. 전역 규칙의 "main 직접 푸시 금지"는 이 저장소에만 예외다.
 - **접속 방식**: 별도 로그인이나 PIN 없이 workers.dev 주소에서 바로 연다.

@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: ca54d62f-a5a4-404e-86b4-50bdc8476ef4
-  modified: 2026-09-11T05:47:12.933Z
+  modified: 2026-09-11T06:22:03.339Z
 ---
 
 사용자는 사이트를 도메인이 아니라 한국어 약칭으로 부른다. 2026-09-07에 "이사팁스=isatips.adbles.com, 일본여행=japan.noluga.com 이런식"이라고 직접 알려준 규칙.
@@ -18,7 +18,7 @@ metadata:
 | 천안 동남구 | chonan-dongnamgu.noluga.com | `~/dev/chonan-dongnamgu` |
 | 천안놀러가 (서북구 성성·신부·두정) | cheonan.noluga.com | `~/dev/cheonan-noluga` — 두 천안 사이트 모두 사이트명이 "천안놀러가"라서 "천안놀러가"만 들으면 어느 쪽인지 되묻는다 |
 | 선물저널 | present.tipspedia.kr | `~/dev/Tipspidea/sunmool` (Firebase `tipspedia-kr` / 사이트 `tipspedia-present`, 저장소 playskang-svg/sunmool, main 머지 → Actions 배포) |
-| 경영본부 (HQ 대시보드) | hq.noluga.com | `~/dev/hq` |
+| 경영본부 · 경영보드 (HQ 대시보드) | adbles-hq-dashboard.playskang.workers.dev (hq.noluga.com은 9/11 DNS 삭제) | `~/dev/hq` — 작업 전 pull 필수 [[hq-pull-first]] |
 | 퇴직생활연구소 (퇴기사) | adbles.com | `~/dev/adbles` |
 | 가전 (가전비교연구소) | gajun.kr | `~/dev/Gajun` |
 | 펫피디아 | pet.tipspedia.kr | `~/dev/pet.tipspidia` |

@@ -5,7 +5,8 @@
 - [존댓말로만 대답](use-polite-korean.md) — 사용자에게 보이는 모든 텍스트는 존댓말
 - [선택은 클릭으로](show-clickable-choices.md) — 갈림길은 산문 질문 말고 선택 화면으로
 - [에이전트는 로컬 실행](agents-run-local.md) — 클라우드·샌드박스에 작업 넘기지 않기
-- [경영본부 대시보드는 두 곳 동시 배포](hq-dashboard-deploy-both.md) — Artifact + hq.noluga.com, 이 건만 상시 승인
+- [⚠️ 경영본부는 pull 먼저](hq-pull-first.md) — 사용자가 GitHub에서 직접 고친다. 로컬에서 손대기 전 반드시 git pull
+- [경영본부 대시보드는 두 곳 동시 배포](hq-dashboard-deploy-both.md) — Artifact + workers.dev, 이 건만 상시 승인
 - [팁스피디아](tipspedia-site.md) — tipspedia.kr·꿀팁 인사이트, 폴더 Tipspidea/tipspedia_main, 사람 사진은 한국인만, 새 글은 goldkey 1위가능
 - [경영본부 관찰 허브](hq-observation-hub.md) — 정본 ~/dev/hq(비공개 GitHub), 할일은 TODO.md, npm run scan/sync, 첫 화면 요약판
 - [사이트 아이디어 백로그](site-ideas-backlog.md) — 미착수 주제 후보. 떠오르는 대로 여기에 쌓는다
