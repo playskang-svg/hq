@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-11 12:05 KST",
+  "scannedAt": "2026-09-11 12:08 KST",
   "today": "2026-09-11",
   "todo": {
     "done": 2,
@@ -298,14 +298,14 @@
         "name": "hq",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 3,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T12:03:24+09:00",
-        "lastCommitMsg": "feat: add HQ site shortcuts",
-        "commits7d": 5,
+        "lastCommitAt": "2026-09-11T12:06:03+09:00",
+        "lastCommitMsg": "chore(status): record local track deadline",
+        "commits7d": 6,
         "issues": [
-          "미커밋 1"
+          "미커밋 3"
         ],
         "ok": false
       },
@@ -505,5 +505,5 @@
       "latest": "2026-09-11 09:05"
     }
   ],
-  "pendingReports": 10
+  "pendingReports": 0
 }

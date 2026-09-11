@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-11 12:05 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-11 12:08 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 13%
 
@@ -46,7 +46,7 @@ pie showData
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
-| hq | main | ⚠️ 미커밋 1 | 5 | 2026-09-11 feat: add HQ site shortcuts |
+| hq | main | ⚠️ 미커밋 3 | 6 | 2026-09-11 chore(status): record local track deadline |
 | tipspedia | design/korean-sentiment | ⚠️ 원격 없음, 미커밋 5 | 2 | 2026-09-11 feat(content): 첫 발행 10편 — 다섯 데스크 각 2편, 공식 출처 확인 (#1) |
 | suriwiki | main | ⚠️ 미커밋 6, 뒤처짐 1 | 18 | 2026-09-10 리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20) |
 | japantravelsite | main | ⚠️ 미커밋 7 | 38 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
@@ -78,5 +78,3 @@ pie showData
 | [안티그래비티 규칙](mirror/antigravity-rules/) | 2 | 2026-09-11 09:05 |
 
 ChatGPT 앱의 저장된 메모리는 OpenAI 서버에만 있어 여기 들어오지 않는다.
-
-안티그래비티 미처리 보고 10건 — `antigravity-hq-updates.json`

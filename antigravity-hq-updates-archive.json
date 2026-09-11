@@ -103,5 +103,95 @@
     "lastUpdated": "2026-09-07",
     "processedAt": "2026-09-07T10:55:00+09:00",
     "processedBy": "Claude Code (hq 세션)"
+  },
+  {
+    "type": "log",
+    "division": "rev",
+    "date": "2026-09-07",
+    "text": "[rev 수익환/현빈] 천안 동남구 숙소 포털(chonan-dongnamgu.noluga.com) 아고다(Agoda) 제휴 딥링크(3ha.in/r/687229) 발급 및 3대 OTA(여기어때·야놀자·아고다) 실시간 가격비교 배포 완료",
+    "important": true,
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)"
+  },
+  {
+    "type": "site_note",
+    "domain": "chonan-dongnamgu.noluga.com",
+    "note": "천안 동남구 숙소·여행 포털 — 소노벨 천안 아고다 제휴 딥링크 연동, 여기어때·야놀자·아고다 3대 OTA 실시간 가격비교 및 카테고리 허브(stay.html) 구축 배포 완료",
+    "lastUpdated": "2026-09-07",
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)",
+    "processedNote": "기존 사이트 메모에 제휴 딥링크 주소까지 포함한 확장 문구로 반영됨"
+  },
+  {
+    "type": "dev_project_note",
+    "folder": "chonan-dongnamgu",
+    "note": "천안 동남구 포털 — Cloudflare Workers 배포(chonan-dongnamgu.noluga.com), 소노벨 천안 아고다 제휴 딥링크 및 3대 OTA 가격비교 연동, sitemap.xml 색인 대응",
+    "lastUpdated": "2026-09-07",
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)"
+  },
+  {
+    "type": "log",
+    "division": "site",
+    "date": "2026-09-07",
+    "text": "[site 배포영/코다리] adbles.com 2026 근로장려금 반기신청 가이드 2편 및 인포그래픽 SVG 12종 머지 완료(56개 파일 3,528줄 커밋), 천안 숙박 제휴 링크 동기화",
+    "important": true,
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)"
+  },
+  {
+    "type": "site_note",
+    "domain": "adbles.com",
+    "note": "2026 근로장려금 반기신청 가이드 2편 및 인포그래픽 SVG 12종 머지 완료(56개 파일 3,528줄 커밋), 천안 숙박 제휴 링크 최신 동기화 반영",
+    "lastUpdated": "2026-09-07",
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)",
+    "processedNote": "기존 사이트 메모의 배포 상태 및 애드센스 상태와 함께 반영됨"
+  },
+  {
+    "type": "dev_project_note",
+    "folder": "adbles",
+    "note": "2026 근로장려금 반기신청 가이드 및 SVG 12종 머지, 천안 숙박 제휴 링크 동기화 완료",
+    "lastUpdated": "2026-09-07",
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)",
+    "processedNote": "기존 개발현황 메모에 배포 및 색인 상태를 포함한 확장 문구로 반영됨"
+  },
+  {
+    "type": "log",
+    "division": "con",
+    "date": "2026-09-07",
+    "text": "[con 문맥현/글단비] isatipsadbles 네이버 지식iN 자동 답변 & 포스팅 에이전트(jisikin) 구축 완료 — 질문 수집·답변 작성·문서 매칭·포스팅 파이프라인 가동",
+    "important": true,
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)"
+  },
+  {
+    "type": "dev_project_note",
+    "folder": "isatipsadbles",
+    "note": "네이버 지식iN 자동 답변 및 포스팅 에이전트(jisikin) 구축(#2~#4), 지역 오탐 제거·어휘 확장, IndexNow 색인 제출 적용",
+    "lastUpdated": "2026-09-07",
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)",
+    "processedNote": "기존 개발현황 메모에 동일 내용이 확장 문구로 반영됨"
+  },
+  {
+    "type": "log",
+    "division": "site",
+    "date": "2026-09-07",
+    "text": "[조직도 개편] 10대 AI 에이전트 매트릭스 조직도 동기화 — 5대 본부 산하 팀별 담당 에이전트(수익환, 현빈, 배포영, 코다리, 문맥현, 글단비, 루나, 상위권, 레오, 인스타, 디자이너) 배치 완료",
+    "important": true,
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)"
+  },
+  {
+    "type": "log",
+    "division": "rev",
+    "date": "2026-09-08",
+    "text": "[rev 수익환] 크몽 랜딩페이지 서비스(P01) v2.1 등록 진행 중 (오픈특가 선착순 20명, STANDARD 69k, 간편결제 옵션 추가 등 내용 업데이트)",
+    "important": true,
+    "processedAt": "2026-09-11T12:07:46+09:00",
+    "processedBy": "Codex (hq 세션)",
+    "processedNote": "전체 대시보드 프로젝트 메모와 중요 로그에 반영됨"
   }
 ]
