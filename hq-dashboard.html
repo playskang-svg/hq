@@ -583,7 +583,8 @@
         { id: uid(), domain: 'suriwiki.com', platform: 'Cloudflare Workers (커스텀 도메인)', parentDomain: '', repoKey: 'suriwiki',
           approval: '승인됨', adsTxt: '해당 없음', lastUpdated: '2026-09-08', division: 'site',
           note: '수리위키(우리 동네 집수리) — Cloudflare Workers Static Assets 프로덕션 배포 완료 (200 OK), 419개 지역×키워드 pSEO 페이지 및 사이트 모음(/site) 라이브 운영 중' },
-        { id: uid(), domain: 'present.tipspedia.kr', platform: 'Firebase Hosting (tipspedia-present)', parentDomain: 'tipspedia.kr', repoKey: 'sunmool',
+        // parentDomain을 비워 둔다 — tipspedia.kr이 목록에 없어서 하위로 두면 사이트현황 탭에 안 그려진다.
+        { id: uid(), domain: 'present.tipspedia.kr', platform: 'Firebase Hosting (tipspedia-present)', parentDomain: '', repoKey: 'sunmool',
           approval: '미신청 (tipspedia.kr 하위)', adsTxt: '해당 없음', lastUpdated: '2026-09-11', division: 'site',
           note: '선물저널(Gift Journal) — 관계·연령·예산·상황별 선물 추천 큐레이션. React+Vite, main 머지 → GitHub Actions가 Firebase Hosting 배포 후 도메인·커밋 검증. 라이브 200 확인(9/11)' }
       ],
