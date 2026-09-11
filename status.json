@@ -1,32 +1,32 @@
 {
-  "scannedAt": "2026-09-11 09:09 KST",
+  "scannedAt": "2026-09-11 09:19 KST",
   "today": "2026-09-11",
   "todo": {
     "done": 1,
-    "doing": 0,
-    "todo": 4,
+    "doing": 1,
+    "todo": 6,
     "carry": 4,
-    "total": 9,
-    "rate": 11,
+    "total": 12,
+    "rate": 8,
     "byDivision": [
       {
         "key": "rev",
         "name": "온라인 수익화",
         "done": 0,
         "doing": 0,
-        "todo": 0,
+        "todo": 1,
         "carry": 1,
-        "total": 1,
+        "total": 2,
         "rate": 0
       },
       {
         "key": "site",
         "name": "사이트 제작",
         "done": 0,
-        "doing": 0,
-        "todo": 4,
+        "doing": 1,
+        "todo": 5,
         "carry": 3,
-        "total": 7,
+        "total": 9,
         "rate": 0
       },
       {
@@ -80,6 +80,30 @@
     ],
     "upcoming": [
       {
+        "line": 32,
+        "status": "todo",
+        "due": "2026-09-11",
+        "div": "site",
+        "text": "선물추천 사이트 개발 및 론칭",
+        "owner": null
+      },
+      {
+        "line": 33,
+        "status": "todo",
+        "due": "2026-09-11",
+        "div": "rev",
+        "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
+        "owner": null
+      },
+      {
+        "line": 34,
+        "status": "doing",
+        "due": "2026-09-11",
+        "div": "site",
+        "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
+        "owner": null
+      },
+      {
         "line": 26,
         "status": "todo",
         "due": "2026-09-14",
@@ -116,10 +140,10 @@
   },
   "repos": {
     "total": 19,
-    "ok": 7,
-    "dirty": 12,
+    "ok": 6,
+    "dirty": 13,
     "unpushed": 0,
-    "behind": 0,
+    "behind": 1,
     "noRemote": 3,
     "fetched": true,
     "list": [
@@ -216,12 +240,13 @@
         "upstream": "origin/main",
         "dirty": 11,
         "ahead": 0,
-        "behind": 0,
+        "behind": 1,
         "lastCommitAt": "2026-09-10T21:44:00Z",
         "lastCommitMsg": "chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci]",
         "commits7d": 13,
         "issues": [
-          "미커밋 11"
+          "미커밋 11",
+          "뒤처짐 1"
         ],
         "ok": false
       },
@@ -257,14 +282,16 @@
         "name": "hq",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T09:07:35+09:00",
-        "lastCommitMsg": "feat: 경영본부 관찰 허브 — 비공개 저장소 연동, 요약판, 전 저장소·메모리 스캔",
-        "commits7d": 1,
-        "issues": [],
-        "ok": true
+        "lastCommitAt": "2026-09-11T09:09:51+09:00",
+        "lastCommitMsg": "chore(status): 스캔 2026-09-11 09:09",
+        "commits7d": 2,
+        "issues": [
+          "미커밋 1"
+        ],
+        "ok": false
       },
       {
         "name": "isatipsadbles",
