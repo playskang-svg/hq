@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-11 09:06 KST",
+  "scannedAt": "2026-09-11 09:09 KST",
   "today": "2026-09-11",
   "todo": {
     "done": 1,
@@ -116,12 +116,12 @@
   },
   "repos": {
     "total": 19,
-    "ok": 6,
-    "dirty": 13,
+    "ok": 7,
+    "dirty": 12,
     "unpushed": 0,
     "behind": 0,
-    "noRemote": 4,
-    "fetched": false,
+    "noRemote": 3,
+    "fetched": true,
     "list": [
       {
         "name": "Gajun",
@@ -256,18 +256,15 @@
       {
         "name": "hq",
         "branch": "main",
-        "upstream": null,
-        "dirty": 56,
+        "upstream": "origin/main",
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": null,
-        "lastCommitMsg": null,
-        "commits7d": 0,
-        "issues": [
-          "원격 없음",
-          "미커밋 56"
-        ],
-        "ok": false
+        "lastCommitAt": "2026-09-11T09:07:35+09:00",
+        "lastCommitMsg": "feat: 경영본부 관찰 허브 — 비공개 저장소 연동, 요약판, 전 저장소·메모리 스캔",
+        "commits7d": 1,
+        "issues": [],
+        "ok": true
       },
       {
         "name": "isatipsadbles",
@@ -406,8 +403,8 @@
     {
       "name": "claude-memory",
       "label": "Claude 메모리",
-      "files": 30,
-      "latest": "2026-09-11 09:06"
+      "files": 31,
+      "latest": "2026-09-11 09:08"
     },
     {
       "name": "codex-memory",

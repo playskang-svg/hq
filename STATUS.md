@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-11 09:06 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-11 09:09 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 11%
 
@@ -36,7 +36,7 @@ pie showData
 - 09/16 adbles.com 애드센스 사이트 검토 재요청 @경영본부 _(사이트 제작)_
 - 09/17 [마감] 모두의창업 로컬트랙 접수 16:00 종료 — 알림톡 수신 확인 @본인 _(사이트 제작)_
 
-## 저장소 — 6/19 정상 (fetch 없이 마지막으로 받아온 원격 기준)
+## 저장소 — 7/19 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ pie showData
 | jeakyung | main | ⚠️ 미커밋 2 | 13 | 2026-09-08 fix: remove hyphen from romanized english name & add card im |
 | newsiteplan | main | ⚠️ 원격 없음, 미커밋 14 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
 | keyword | main | ⚠️ 원격 없음, 미커밋 13 | 1 | 2026-09-06 Initial commit from Create Next App |
-| hq | main | ⚠️ 원격 없음, 미커밋 56 | 0 |   |
+| hq | main | ✅ 정상 | 1 | 2026-09-11 feat: 경영본부 관찰 허브 — 비공개 저장소 연동, 요약판, 전 저장소·메모리 스캔 |
 | travelpromotion | main | ✅ 정상 | 10 | 2026-09-11 Merge pull request #8 from playskang-svg/codex/tripcom-fligh |
 | chonan-dongnamgu | main | ✅ 정상 | 10 | 2026-09-10 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
 | vpn | main | ✅ 정상 | 16 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
@@ -64,7 +64,7 @@ pie showData
 
 | 출처 | 파일 | 마지막 수정 |
 |---|---|---|
-| [Claude 메모리](mirror/claude-memory/) | 30 | 2026-09-11 09:06 |
+| [Claude 메모리](mirror/claude-memory/) | 31 | 2026-09-11 09:08 |
 | [Codex(ChatGPT) 메모리](mirror/codex-memory/) | 2 | 2026-09-10 12:16 |
 | [안티그래비티 규칙](mirror/antigravity-rules/) | 2 | 2026-09-11 09:05 |
 
