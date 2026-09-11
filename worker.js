@@ -1,4 +1,5 @@
 import dashboardHtml from "./hq-dashboard.html";
+import linksHtml from "./links.html";
 import summaryHtml from "./summary.html";
 import statusMd from "./STATUS.md";
 
@@ -35,6 +36,10 @@ export default {
       return htmlResponse(summaryHtml);
     }
 
+    if (url.pathname === "/links") {
+      return htmlResponse(linksHtml);
+    }
+
     if (url.pathname === "/status.md") {
       return new Response(statusMd, {
         status: 200,
@@ -53,16 +58,19 @@ export default {
       });
     }
 
-    const summaryLink = `
-    <div style="position: fixed; bottom: 16px; right: 16px; z-index: 9999;">
+    const quickLinks = `
+    <div style="position: fixed; bottom: 16px; right: 16px; z-index: 9999; display: flex; gap: 6px;">
       <a href="/" style="display: inline-flex; align-items: center; gap: 6px; background: rgba(20,23,28,0.9); border: 1px solid #2a2f38; color: #e8a33d; font-size: 11px; padding: 6px 12px; border-radius: 8px; text-decoration: none; backdrop-filter: blur(8px);">
         <span>◐</span> 요약판
+      </a>
+      <a href="/links" style="display: inline-flex; align-items: center; gap: 6px; background: rgba(20,23,28,0.9); border: 1px solid #2a2f38; color: #f0f1f3; font-size: 11px; padding: 6px 12px; border-radius: 8px; text-decoration: none; backdrop-filter: blur(8px);">
+        <span>↗</span> 사이트
       </a>
     </div>`;
 
     const content = dashboardHtml.includes("</body>")
-      ? dashboardHtml.replace("</body>", `${summaryLink}</body>`)
-      : dashboardHtml + summaryLink;
+      ? dashboardHtml.replace("</body>", `${quickLinks}</body>`)
+      : dashboardHtml + quickLinks;
 
     return htmlResponse(content);
   },

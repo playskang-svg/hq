@@ -11,7 +11,8 @@
 | `TODO.md` | 사람·모든 에이전트 | 할일 정본. 진척률·이월이 여기서 나온다 |
 | `antigravity-hq-updates.json` | 안티그래비티 | 보고 대기열 — `ANTIGRAVITY_HQ_SYNC.md` 참고 |
 | `hq-dashboard.html` | Claude | 전체 대시보드 (`/dashboard`, Artifact와 같은 HTML) |
-| `worker.js` | Claude | workers.dev 공개 화면 — `/` 요약판, `/dashboard` |
+| `links.html` | Claude | 전체 사이트 바로가기 (`/links`) |
+| `worker.js` | Claude | workers.dev 공개 화면 — `/` 요약판, `/dashboard`, `/links` |
 | `scripts/scan.mjs` | — | 스캔. 아래 생성물을 만든다 |
 | `STATUS.md` · `status.json` · `summary.html` | **생성물** | 직접 고치지 않는다 |
 | `mirror/` | **생성물** | Claude·Codex 메모리, 안티그래비티 규칙 사본 (토큰 패턴 가림) |

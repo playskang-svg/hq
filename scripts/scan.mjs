@@ -358,7 +358,7 @@ function renderHtml(d) {
   <header>
     <span class="mark">HQ</span>
     <div><h1>경영본부 요약판</h1><p class="sub">스캔 ${esc(d.scannedAt)} · 오늘 ${esc(d.today)}</p></div>
-    <nav><a class="primary" href="/dashboard">전체 대시보드 →</a></nav>
+    <nav><a class="primary" href="/dashboard">전체 대시보드 →</a><a href="/links">사이트 바로가기</a></nav>
   </header>
 
   <section aria-label="할일 진척">
