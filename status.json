@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-11 15:17 KST",
+  "scannedAt": "2026-09-11 15:19 KST",
   "today": "2026-09-11",
   "todo": {
     "done": 4,
@@ -156,8 +156,8 @@
   },
   "repos": {
     "total": 23,
-    "ok": 9,
-    "dirty": 12,
+    "ok": 10,
+    "dirty": 11,
     "unpushed": 0,
     "behind": 9,
     "noRemote": 3,
@@ -330,16 +330,14 @@
         "name": "hq",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T15:01:29+09:00",
-        "lastCommitMsg": "fix(hq): show 선물저널 as top-level site card",
-        "commits7d": 10,
-        "issues": [
-          "미커밋 1"
-        ],
-        "ok": false
+        "lastCommitAt": "2026-09-11T15:17:55+09:00",
+        "lastCommitMsg": "chore(status): 스캔 2026-09-11 15:17",
+        "commits7d": 11,
+        "issues": [],
+        "ok": true
       },
       {
         "name": "isatipsadbles",
@@ -507,7 +505,7 @@
       "name": "claude-memory",
       "label": "Claude 메모리",
       "files": 32,
-      "latest": "2026-09-11 14:47"
+      "latest": "2026-09-11 15:18"
     },
     {
       "name": "codex-memory",

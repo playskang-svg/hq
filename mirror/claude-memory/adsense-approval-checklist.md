@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 5c3ff3ec-29bf-4f07-9c3b-828623a8acfd
-  modified: 2026-09-09T08:13:43.206Z
+  modified: 2026-09-11T06:18:32.739Z
 ---
 
 **게시자 ID: `ca-pub-4030620718116834`** (playskang@gmail.com 계정)
@@ -21,7 +21,9 @@ google.com, pub-4030620718116834, DIRECT, f08c47fec0942fa0
 
 두 ID가 다르면 애드센스가 "인증되지 않은 판매자"로 표시한다. **승인 전에 가짜 ID로 ads.txt를 올리지 않는다.**
 
-## nutrifit.kr에서 실제로 걸렸던 것 (2026-09-09 해결)
+## nutrifit.kr 신청 전 자체 점검에서 걸렸던 것 (2026-09-09 해결)
+
+**애드센스가 거절한 게 아니다.** nutrifit은 거절된 적이 없다(2026-09-11 사용자 정정). 아래는 신청 전에 스스로 찾아 고친 항목이다 — "거절 사유"라고 말하지 않는다.
 
 1. **정책 페이지 부재** — `/about` `/editorial` `/contact` `/privacy` `/terms`가 전부 404였다. 한국 심사 최다 거절 사유. 개인정보처리방침에는 쿠키·제3자 광고·DART 쿠키·옵트아웃 경로를 반드시 명시한다.
 2. **홈이 크롤러에게 빈 문서** — [[workers-assets-hide-worker]]. 이게 가장 컸다.

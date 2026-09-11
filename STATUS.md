@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-11 15:17 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-11 15:19 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -42,11 +42,10 @@ pie showData
 - 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_
 - 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_
 
-## 저장소 — 9/23 정상
+## 저장소 — 10/23 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
-| hq | main | ⚠️ 미커밋 1 | 10 | 2026-09-11 fix(hq): show 선물저널 as top-level site card |
 | suriwiki | main | ⚠️ 미커밋 6, 뒤처짐 3 | 18 | 2026-09-10 리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20) |
 | japantravelsite | main | ⚠️ 미커밋 7 | 38 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
 | isatipsadbles | main | ⚠️ 미커밋 3, 뒤처짐 1 | 29 | 2026-09-10 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
@@ -60,6 +59,7 @@ pie showData
 | batterycall | main | ⚠️ 원격 없음, 미커밋 3 | 7 | 2026-09-09 feat: add IndexNow verification key file |
 | newsiteplan | main | ⚠️ 원격 없음, 미커밋 15 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
 | keyword | main | ⚠️ 원격 없음, 미커밋 13 | 1 | 2026-09-06 Initial commit from Create Next App |
+| hq | main | ✅ 정상 | 11 | 2026-09-11 chore(status): 스캔 2026-09-11 15:17 |
 | Tipspidea/tipspedia_main | main | ✅ 정상 | 3 | 2026-09-11 feat: 꿀팁 인사이트 부제·한국적 디자인, 애드센스 심사용 황금키워드 10편 (#2) |
 | Tipspidea/sunmool | main | ✅ 정상 | 3 | 2026-09-11 feat: connect verified Coupang products to Gift Journal (#2) |
 | jeakyung | main | ✅ 정상 | 17 | 2026-09-11 fix(deploy): restore production Cloudflare account |
@@ -74,7 +74,7 @@ pie showData
 
 | 출처 | 파일 | 마지막 수정 |
 |---|---|---|
-| [Claude 메모리](mirror/claude-memory/) | 32 | 2026-09-11 14:47 |
+| [Claude 메모리](mirror/claude-memory/) | 32 | 2026-09-11 15:18 |
 | [Codex(ChatGPT) 메모리](mirror/codex-memory/) | 2 | 2026-09-10 12:16 |
 | [안티그래비티 규칙](mirror/antigravity-rules/) | 2 | 2026-09-11 09:05 |
 
