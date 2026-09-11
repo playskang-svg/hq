@@ -1,13 +1,13 @@
 {
-  "scannedAt": "2026-09-11 09:19 KST",
+  "scannedAt": "2026-09-11 12:05 KST",
   "today": "2026-09-11",
   "todo": {
-    "done": 1,
+    "done": 2,
     "doing": 1,
-    "todo": 6,
+    "todo": 8,
     "carry": 4,
-    "total": 12,
-    "rate": 8,
+    "total": 15,
+    "rate": 13,
     "byDivision": [
       {
         "key": "rev",
@@ -22,12 +22,12 @@
       {
         "key": "site",
         "name": "사이트 제작",
-        "done": 0,
+        "done": 1,
         "doing": 1,
-        "todo": 5,
+        "todo": 7,
         "carry": 3,
-        "total": 9,
-        "rate": 0
+        "total": 12,
+        "rate": 8
       },
       {
         "key": "hq",
@@ -104,11 +104,19 @@
         "owner": null
       },
       {
+        "line": 37,
+        "status": "todo",
+        "due": "2026-09-13",
+        "div": "site",
+        "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
+        "owner": "본인"
+      },
+      {
         "line": 26,
         "status": "todo",
         "due": "2026-09-14",
         "div": "site",
-        "text": "모두의창업 로컬트랙 신청서 제출 (마감 2~3일 전 권고)",
+        "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인"
       },
       {
@@ -132,20 +140,28 @@
         "status": "todo",
         "due": "2026-09-17",
         "div": "site",
-        "text": "[마감] 모두의창업 로컬트랙 접수 16:00 종료 — 알림톡 수신 확인",
+        "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인"
+      },
+      {
+        "line": 36,
+        "status": "todo",
+        "due": "2026-09-18",
+        "div": "site",
+        "text": "팁스피디아 첫 10편 색인 확인 후 다음 글 착수 (공통규칙 4절)",
+        "owner": "Claude"
       }
     ],
     "doingList": []
   },
   "repos": {
-    "total": 19,
-    "ok": 6,
-    "dirty": 13,
+    "total": 22,
+    "ok": 8,
+    "dirty": 14,
     "unpushed": 0,
-    "behind": 1,
-    "noRemote": 3,
-    "fetched": true,
+    "behind": 2,
+    "noRemote": 4,
+    "fetched": false,
     "list": [
       {
         "name": "Gajun",
@@ -285,9 +301,9 @@
         "dirty": 1,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T09:09:51+09:00",
-        "lastCommitMsg": "chore(status): 스캔 2026-09-11 09:09",
-        "commits7d": 2,
+        "lastCommitAt": "2026-09-11T12:03:24+09:00",
+        "lastCommitMsg": "feat: add HQ site shortcuts",
+        "commits7d": 5,
         "issues": [
           "미커밋 1"
         ],
@@ -355,10 +371,23 @@
         "ok": false
       },
       {
+        "name": "landingpage",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-11T10:53:26+09:00",
+        "lastCommitMsg": "feat: migrate Bizhelp hosting to Firebase with scoped GitHub OIDC (#1)",
+        "commits7d": 3,
+        "issues": [],
+        "ok": true
+      },
+      {
         "name": "newsiteplan",
         "branch": "main",
         "upstream": null,
-        "dirty": 14,
+        "dirty": 15,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-08T11:46:01+09:00",
@@ -366,7 +395,7 @@
         "commits7d": 2,
         "issues": [
           "원격 없음",
-          "미커밋 14"
+          "미커밋 15"
         ],
         "ok": false
       },
@@ -387,13 +416,43 @@
         "name": "suriwiki",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 5,
+        "dirty": 6,
         "ahead": 0,
-        "behind": 0,
+        "behind": 1,
         "lastCommitAt": "2026-09-10T23:43:10+09:00",
         "lastCommitMsg": "리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20)",
         "commits7d": 18,
         "issues": [
+          "미커밋 6",
+          "뒤처짐 1"
+        ],
+        "ok": false
+      },
+      {
+        "name": "threads-agent",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-11T11:09:08+09:00",
+        "lastCommitMsg": "fix: remove dashboard login screen (#3)",
+        "commits7d": 4,
+        "issues": [],
+        "ok": true
+      },
+      {
+        "name": "tipspedia",
+        "branch": "design/korean-sentiment",
+        "upstream": null,
+        "dirty": 5,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-11T10:38:16+09:00",
+        "lastCommitMsg": "feat(content): 첫 발행 10편 — 다섯 데스크 각 2편, 공식 출처 확인 (#1)",
+        "commits7d": 2,
+        "issues": [
+          "원격 없음",
           "미커밋 5"
         ],
         "ok": false
@@ -405,9 +464,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T08:59:57+09:00",
-        "lastCommitMsg": "Merge pull request #8 from playskang-svg/codex/tripcom-flight-search-20260911",
-        "commits7d": 10,
+        "lastCommitAt": "2026-09-11T11:00:25+09:00",
+        "lastCommitMsg": "fix: prevent Firebase route redirect loop (#15)",
+        "commits7d": 22,
         "issues": [],
         "ok": true
       },
@@ -430,8 +489,8 @@
     {
       "name": "claude-memory",
       "label": "Claude 메모리",
-      "files": 31,
-      "latest": "2026-09-11 09:08"
+      "files": 32,
+      "latest": "2026-09-11 10:59"
     },
     {
       "name": "codex-memory",

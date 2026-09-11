@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: ca54d62f-a5a4-404e-86b4-50bdc8476ef4
-  modified: 2026-09-11T00:06:26.303Z
+  modified: 2026-09-11T01:59:57.682Z
 ---
 
 사용자는 사이트를 도메인이 아니라 한국어 약칭으로 부른다. 2026-09-07에 "이사팁스=isatips.adbles.com, 일본여행=japan.noluga.com 이런식"이라고 직접 알려준 규칙.
@@ -20,6 +20,8 @@ metadata:
 | 퇴직생활연구소 (퇴기사) | adbles.com | `~/dev/adbles` |
 | 가전 (가전비교연구소) | gajun.kr | `~/dev/Gajun` |
 | 펫피디아 | pet.tipspedia.kr | `~/dev/pet.tipspidia` |
+| 팁스피디아 | tipspedia.kr (루트) | `~/dev/tipspedia` (Firebase `tipspedia-kr`, 저장소 playskang-svg/tipspedia) — [[tipspedia-site]] |
+| 배터리콜 | batterycall.kr | `~/dev/batterycall` (Workers `batterycall`, 원격 playskang-svg/baro-battery와 이력 분기 — [[batterycall-history-split]]) |
 | 수리위키 | suriwiki.com | `~/dev/suriwiki` (앱은 `web/`, 저장소 playskang-svg/rsuri. main 머지 → deploy.yml이 Workers 배포) |
 
 경영본부는 Cloudflare Worker(PIN은 Worker 시크릿 `HQ_PIN`)와 Artifact `6e1676f0-a5c4-41f7-be66-4b6de411b9a2` 두 곳에 같은 `hq-dashboard.html`이 올라간다 — 한쪽만 갱신하면 어긋난다. 구조는 [[hq-observation-hub]].

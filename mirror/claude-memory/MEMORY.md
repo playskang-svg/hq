@@ -6,6 +6,7 @@
 - [선택은 클릭으로](show-clickable-choices.md) — 갈림길은 산문 질문 말고 선택 화면으로
 - [에이전트는 로컬 실행](agents-run-local.md) — 클라우드·샌드박스에 작업 넘기지 않기
 - [경영본부 대시보드는 두 곳 동시 배포](hq-dashboard-deploy-both.md) — Artifact + hq.noluga.com, 이 건만 상시 승인
+- [팁스피디아](tipspedia-site.md) — tipspedia.kr 루트(.com은 판매 매물), 숨은돈·환불·피싱·증명서·생활정보, 정적 → Firebase
 - [경영본부 관찰 허브](hq-observation-hub.md) — 정본 ~/dev/hq(비공개 GitHub), 할일은 TODO.md, npm run scan/sync, 첫 화면 요약판
 - [사이트 아이디어 백로그](site-ideas-backlog.md) — 미착수 주제 후보. 떠오르는 대로 여기에 쌓는다
 - [키워드 3단 구조](keyword-tier-architecture.md) — 사이트=대표·메뉴=중형·본문=롱테일, 라벨은 검색량으로 검증

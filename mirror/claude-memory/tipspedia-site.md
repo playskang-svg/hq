@@ -1,0 +1,21 @@
+---
+name: tipspedia-site
+description: "팁스피디아(tipspedia.kr) — 생활의 숨은 돈·권리 뉴스룸. .com은 판매중이라 .kr 루트, 살림연구소와 경계 분리, 정적 빌드 → Firebase"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 4ce5d403-02f5-481d-8b9c-07f942dbf32d
+  modified: 2026-09-11T01:18:29.312Z
+---
+
+2026-09-11 착수. 사용자가 AXIS BRIEF형 인사이트 뉴스룸 디자인을 첨부하고 "팁스피디아 컨셉 — 생활 속 이슈 및 숨은팁"으로 지시했다.
+
+- **도메인**: 사용자는 Tipspedia.com을 말했지만 HugeDomains 판매 매물이었다(NameBright NS). 선택으로 보유 중인 **tipspedia.kr 루트**에 붙였다. 같은 존에 pet·travelpromotion 서브도메인이 있다.
+- **살림연구소와 경계 분리**(사용자 선택): 팁스피디아는 숨은돈찾기·환불·보상·보이스피싱·증명서발급·생활정보. 청소·정리·요금 절약 방법은 살림연구소가 깊게 맡는다.
+- **정적 블로그**(사용자 선택): 첨부의 글쓰기·수정·삭제·비밀글·댓글 화면은 만들지 않았다. 글은 `content/<데스크>/*.md` → PR 머지 → autopub_f 배포.
+- 메뉴 라벨은 searchad 실측으로 골랐다(숨은돈찾기 1,700 · 환불 4,670 · 보이스피싱 12,570 · 증명서발급 510 · 생활정보 490). "스마트폰꿀팁·생활팁·생활이슈"는 바닥값이라 기각.
+- 첫 10편은 데스크별 조사 에이전트 5개가 공식 출처로 썼다. 공통규칙대로 **10편 뒤 멈추고 색인 확인**.
+- Firebase 프로젝트 id는 `tipspedia-kr`(`tipspedia`는 남이 선점). 배포 시크릿 `FIREBASE_SERVICE_ACCOUNT_TIPSPEDIA_KR`.
+- 문의 주소 `contact@tipspedia.kr`은 MX가 없어 메일이 오지 않는다(nutrifit·gajun도 같은 상태). Cloudflare Email Routing 연결이 남아 있다.
+
+**How to apply:** 팁스피디아 글을 쓸 때는 저장소의 `CONTENT_GUIDE.md` 경계·사실확인 규칙을 따른다. 배포는 [[firebase-autodeploy-autopub-f]]. 약칭은 [[site-nicknames]], 경계 근거는 [[salimlab-hub-plan]].
