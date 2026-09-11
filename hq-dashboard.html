@@ -508,7 +508,7 @@
         { id: uid(), date: '2026-09-06', division: 'site',
           text: 'isatips.adbles.com 사이트맵 1,081개 URL 확인. 천안 페이지 34개(시·구 3 / 동남구 17 / 서북구 14). GSC·네이버 서치어드바이저 색인 등록 완료 확인.' },
         { id: uid(), date: '2026-09-06', division: 'site', important: true,
-          text: '경영본부 웹 대시보드 배포 완료 (hq.noluga.com, 보안 PIN 6323 적용)' },
+          text: '경영본부 웹 대시보드 초기 배포 완료' },
         { id: uid(), date: '2026-09-06', division: 'rev',
           text: '제휴 스킬 구축 완료: isa-suri-site (오늘의집+숨고+쿠팡API) 신설 및 travelsite (OTA+쿠팡API) 업데이트' },
         { id: uid(), date: '2026-09-06', division: 'site', important: true,
@@ -532,7 +532,7 @@
         { id: uid(), date: '2026-09-07', division: 'site',
           text: 'adbles — 제휴 링크 동기화 파이프라인 3개 구성요소 커밋(11:21). 이 커밋으로 adbles 미커밋 변경이 24건에서 4건으로 줄었다.' },
         { id: uid(), date: '2026-09-07', division: 'site',
-          text: 'hq.noluga.com 검색엔진 색인 차단 적용 — 전 응답 X-Robots-Tag noindex + 로그인 페이지 meta robots. robots.txt는 크롤링 허용(차단하면 noindex를 못 읽어 URL만 노출될 수 있고, Cloudflare 관리형 robots.txt와 규칙이 충돌).' },
+          text: '경영본부 대시보드 검색엔진 색인 차단 적용 — 전 응답 X-Robots-Tag noindex, robots.txt는 크롤링 허용.' },
         { id: uid(), date: '2026-09-07', division: 'rev', important: true,
           text: '[rev 수익환/현빈] 천안 동남구 숙소 포털(chonan-dongnamgu.noluga.com) 아고다(Agoda) 제휴 딥링크(3ha.in/r/687229) 발급 및 3대 OTA(여기어때·야놀자·아고다) 실시간 가격비교 배포 완료' },
         { id: uid(), date: '2026-09-07', division: 'site', important: true,
@@ -565,9 +565,9 @@
           approval: '준비 중', adsTxt: '찾을 수 없음', lastUpdated: '2026-08-29', division: 'rev', note: '' },
         { id: uid(), domain: 'noluga.com', platform: 'Tistory에 연결됨', parentDomain: '',
           approval: '준비 중', adsTxt: '찾을 수 없음', lastUpdated: '2026-08-29', division: 'rev', note: '' },
-        { id: uid(), domain: 'hq.noluga.com', platform: 'Cloudflare Workers (커스텀 도메인)', parentDomain: 'noluga.com',
-          approval: '해당 없음 (사내)', adsTxt: '해당 없음', lastUpdated: '2026-09-06', division: 'site',
-          note: '애드블스 경영본부 상시 웹 대시보드 (PIN 보안 세션 인증 적용)' },
+        { id: uid(), domain: 'adbles-hq-dashboard.playskang.workers.dev', platform: 'Cloudflare Workers (workers.dev)', parentDomain: '',
+          approval: '해당 없음 (사내)', adsTxt: '해당 없음', lastUpdated: '2026-09-11', division: 'site',
+          note: '애드블스 경영본부 상시 웹 대시보드 (로그인 없이 바로 접속)' },
         { id: uid(), domain: 'japan.noluga.com', platform: 'Cloudflare Workers (독립 배포)', parentDomain: 'noluga.com', repoKey: 'japantravelsite',
           approval: '미확인', adsTxt: '미확인', lastUpdated: '2026-09-06', division: 'rev',
           note: '일본여행 사이트 — 제휴링크 17개(아고다·클룩) 가이드 25편 연동 배포, 모바일 375px 반응형 실측 최적화(본문폭 92px→347px 복원, OTA 버튼 겹침 해결), 도쿄 지하철 패스 24시간권 랜딩 컴포넌트 제작, RSS·IndexNow·네이버 사이트 검증 적용(9/7)' },
@@ -884,8 +884,12 @@
           migrated = true;
         }
         // 신규 사이트 및 업데이트 마이그레이션
-        const seedHq = defaultData().sites.find(s=> s.domain==='hq.noluga.com');
-        if (seedHq && !d.sites.some(s=> s.domain==='hq.noluga.com')){
+        const seedHq = defaultData().sites.find(s=> s.domain==='adbles-hq-dashboard.playskang.workers.dev');
+        const oldHq = d.sites.find(s=> s.domain==='hq.noluga.com');
+        if (oldHq && seedHq){
+          Object.assign(oldHq, seedHq, { id: oldHq.id });
+          migrated = true;
+        } else if (seedHq && !d.sites.some(s=> s.domain===seedHq.domain)){
           d.sites.push(seedHq);
           migrated = true;
         }
@@ -955,7 +959,7 @@
 
         // 신규 로그 마이그레이션
         const newLogTexts = [
-          { date: '2026-09-06', division: 'site', text: '경영본부 웹 대시보드 배포 완료 (hq.noluga.com, 보안 PIN 6323 적용)', important: true },
+          { date: '2026-09-06', division: 'site', text: '경영본부 웹 대시보드 초기 배포 완료', important: true },
           { date: '2026-09-06', division: 'rev', text: '제휴 스킬 구축 완료: isa-suri-site (오늘의집+숨고+쿠팡API) 신설 및 travelsite (OTA+쿠팡API) 업데이트' },
           { date: '2026-09-06', division: 'site', text: 'Connect AI 10대 에이전트 매트릭스 조직 동기화 완료 (안그래 사장 & 5대 본부장 체계 + 기존 코다리/영숙/현빈 역량 100% 통합)', important: true },
           { date: '2026-09-06', division: 'site', text: '[site 배포영] 신규 자동화 파이프라인 프로젝트 구축: keyword(키워드 발굴기) & newsiteplan(사이트 스캐폴딩 엔진) 베이스 가동' },
@@ -967,7 +971,7 @@
           { date: '2026-09-07', division: 'con', text: 'isatipsadbles — 네이버 지식iN 답변·자동 포스팅 에이전트(jisikin) 구축 및 병합(#2~#4). 지역 오탐 제거·정보 밀도 어휘 확장까지 반영.' },
           { date: '2026-09-07', division: 'rev', text: 'vpn.adbles.com — 전체 72개 URL을 sitemap.xml로 통합하고 rss.xml 추가, robots.txt에 네이버 검색로봇(Yeti) 명시적 허용.' },
           { date: '2026-09-07', division: 'site', text: 'adbles — 제휴 링크 동기화 파이프라인 3개 구성요소 커밋(11:21). 이 커밋으로 adbles 미커밋 변경이 24건에서 4건으로 줄었다.' },
-          { date: '2026-09-07', division: 'site', text: 'hq.noluga.com 검색엔진 색인 차단 적용 — 전 응답 X-Robots-Tag noindex + 로그인 페이지 meta robots. robots.txt는 크롤링 허용(차단하면 noindex를 못 읽어 URL만 노출될 수 있고, Cloudflare 관리형 robots.txt와 규칙이 충돌).' },
+          { date: '2026-09-07', division: 'site', text: '경영본부 대시보드 검색엔진 색인 차단 적용 — 전 응답 X-Robots-Tag noindex, robots.txt는 크롤링 허용.' },
           { date: '2026-09-07', division: 'rev', text: '[rev 수익환/현빈] 천안 동남구 숙소 포털(chonan-dongnamgu.noluga.com) 아고다(Agoda) 제휴 딥링크(3ha.in/r/687229) 발급 및 3대 OTA(여기어때·야놀자·아고다) 실시간 가격비교 배포 완료', important: true },
           { date: '2026-09-07', division: 'site', text: '[site 배포영/코다리] adbles.com 2026 근로장려금 반기신청 가이드 2편 및 인포그래픽 SVG 12종 머지 완료(56개 파일 3,528줄 커밋), 천안 숙박 제휴 링크 동기화', important: true },
           { date: '2026-09-07', division: 'con', text: '[con 문맥현/글단비] isatipsadbles 네이버 지식iN 자동 답변 & 포스팅 에이전트(jisikin) 구축 완료 — 질문 수집·답변 작성·문서 매칭·포스팅 파이프라인 가동', important: true },

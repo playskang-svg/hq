@@ -7,9 +7,6 @@
   "rules": [
     { "type": "Text", "globs": ["**/*.html", "**/*.md"], "fallthrough": true }
   ],
-  "routes": [
-    { "pattern": "hq.noluga.com", "custom_domain": true }
-  ],
   "workers_dev": true,
   "observability": {
     "enabled": true

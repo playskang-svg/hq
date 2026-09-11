@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 경영본부 스캔 — ~/dev 전 저장소 상태, TODO.md 진척, 에이전트 메모리를 읽어
 // status.json · STATUS.md · summary.html을 만들고 메모리 사본을 mirror/에 둔다.
-// 맥이 꺼져 있어도 GitHub(STATUS.md)와 hq.noluga.com(summary.html)에서 보이게 하려는 것.
+// 맥이 꺼져 있어도 GitHub(STATUS.md)와 workers.dev(summary.html)에서 보이게 하려는 것.
 //
 //   node scripts/scan.mjs           생성만
 //   node scripts/scan.mjs --fetch   저장소마다 git fetch 후 앞섬/뒤처짐 계산 (느림, 네트워크)
@@ -248,7 +248,7 @@ function renderMarkdown(d) {
   return L.join("\n");
 }
 
-// ── summary.html (hq.noluga.com 첫 화면) ────────────────
+// ── summary.html (workers.dev 첫 화면) ─────────────────
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
@@ -358,7 +358,7 @@ function renderHtml(d) {
   <header>
     <span class="mark">HQ</span>
     <div><h1>경영본부 요약판</h1><p class="sub">스캔 ${esc(d.scannedAt)} · 오늘 ${esc(d.today)}</p></div>
-    <nav><a class="primary" href="/dashboard">전체 대시보드 →</a><a href="/logout">로그아웃</a></nav>
+    <nav><a class="primary" href="/dashboard">전체 대시보드 →</a></nav>
   </header>
 
   <section aria-label="할일 진척">

@@ -1,10 +1,10 @@
 # 애드블스 경영본부 — 안티그래비티 연동 가이드
 
-이 폴더(`/Users/sgk/dev/hq/`, GitHub 비공개 저장소 `playskang-svg/hq`)는 애드블스 전체 사업 현황을 관리하는 "본사" 대시보드(hq.noluga.com, Claude Artifact)와 연결된 공유 공간입니다. 예전 위치 `biz/경영본부/`는 더 이상 쓰지 않습니다.
+이 폴더(`/Users/sgk/dev/hq/`, GitHub 비공개 저장소 `playskang-svg/hq`)는 애드블스 전체 사업 현황을 관리하는 "본사" 대시보드(`adbles-hq-dashboard.playskang.workers.dev`, Claude Artifact)와 연결된 공유 공간입니다. 예전 위치 `biz/경영본부/`는 더 이상 쓰지 않습니다.
 
 ## 할일 — TODO.md
 
-할일·못한 일은 이 폴더의 `TODO.md`에 한 줄씩 적습니다. 형식은 파일 머리말에 있습니다(`- [ ] 9/16 #site 내용 @담당`). 끝낸 일은 지우지 말고 `[x]`로 바꾸고, 다음으로 미룰 일은 `[>]`로 바꿉니다. `npm run scan`이 이 파일을 읽어 hq.noluga.com 첫 화면(요약판)의 진척률·이월 목록을 만듭니다.
+할일·못한 일은 이 폴더의 `TODO.md`에 한 줄씩 적습니다. 형식은 파일 머리말에 있습니다(`- [ ] 9/16 #site 내용 @담당`). 끝낸 일은 지우지 말고 `[x]`로 바꾸고, 다음으로 미룰 일은 `[>]`로 바꿉니다. `npm run scan`이 이 파일을 읽어 workers.dev 첫 화면(요약판)의 진척률·이월 목록을 만듭니다.
 
 ## 어떻게 동작하나
 
@@ -35,11 +35,11 @@
 
 ## 웹 상시 접속 대시보드 (Cloudflare Workers)
 
-- **공식 웹 주소**: https://hq.noluga.com (또는 https://adbles-hq-dashboard.playskang.workers.dev)
-- **보안 PIN**: 저장소에 두지 않는다. Worker 시크릿 `HQ_PIN`·`HQ_AUTH_TOKEN`에 있다 (로그인 시 30일간 세션 유지). 바꿀 때는 `npx wrangler secret put HQ_PIN`.
+- **공식 웹 주소**: https://adbles-hq-dashboard.playskang.workers.dev
+- **접속 방식**: 로그인이나 PIN 없이 바로 연다. 별도 커스텀 도메인은 연결하지 않는다.
 - **화면**: `/` 요약판(할일 진척·이월·저장소 상태) · `/dashboard` 전체 대시보드 · `/status.md` 원문
-- **검색엔진 색인 차단** (2026-09-07 적용): 모든 응답에 `X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex`, 로그인 페이지 `<head>`에 `<meta name="robots" content="noindex,...">`, `/robots.txt`는 `Allow: /`.
-  robots.txt로 크롤링을 막지 않는 이유가 두 가지다. (1) 크롤러가 본문을 못 읽으면 noindex를 못 봐서 결과에 URL만 남을 수 있다. (2) noluga.com 존에 Cloudflare 관리형 robots.txt가 켜져 있어 워커 응답 앞에 `User-agent: * / Allow: /`가 자동으로 붙는데, 여기에 `Disallow: /`를 더하면 같은 그룹 안에서 규칙이 충돌한다. 이 설정은 hq.noluga.com에만 적용되며 noluga.com·japan.noluga.com에는 영향이 없다.
+- **검색엔진 색인 차단**: 모든 응답에 `X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex`, `/robots.txt`는 `Allow: /`.
+  robots.txt로 크롤링을 막으면 크롤러가 본문과 `X-Robots-Tag`의 noindex 지시를 읽지 못해 주소만 검색 결과에 남을 수 있으므로 크롤링은 허용하고 색인만 차단한다.
 - **수동 재배포** (스캔 후 배포):
   ```bash
   cd /Users/sgk/dev/hq && npm run deploy

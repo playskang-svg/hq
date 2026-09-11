@@ -1,6 +1,6 @@
 #!/bin/sh
 # 스캔 → 커밋 → 푸시 → 배포. 맥에서 주기적으로 돌리면 맥이 꺼진 뒤에도
-# GitHub(STATUS.md)와 hq.noluga.com(요약판)에 마지막 스냅샷이 남는다.
+# GitHub(STATUS.md)와 workers.dev(요약판)에 마지막 스냅샷이 남는다.
 set -e
 cd "$(dirname "$0")/.."
 
