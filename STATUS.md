@@ -1,17 +1,17 @@
 # 경영본부 현황
 
-> 스캔 2026-09-11 12:08 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-11 14:58 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
-## 할일 진척 — 완료율 13%
+## 할일 진척 — 완료율 20%
 
-`███░░░░░░░░░░░░░░░░░` **2/15** 완료 · 진행 1 · 대기 8 · 이월 4
+`████░░░░░░░░░░░░░░░░` **3/15** 완료 · 진행 1 · 대기 7 · 이월 4
 
 ```mermaid
 pie showData
   title 할일 상태
-  "완료" : 2
+  "완료" : 3
   "진행" : 1
-  "대기" : 8
+  "대기" : 7
   "이월" : 4
 ```
 
@@ -20,7 +20,7 @@ pie showData
 | 본부 | 진행 | 완료 | 이월 |
 |---|---|---|---|
 | 온라인 수익화 | `░░░░░░░░░░░░` 0% | 0/2 | 1 |
-| 사이트 제작 | `█░░░░░░░░░░░` 8% | 1/12 | 3 |
+| 사이트 제작 | `██░░░░░░░░░░` 17% | 2/12 | 3 |
 | 경영본부 | `████████████` 100% | 1/1 |  |
 
 ### ↻ 이월 — 다음으로 넘길 일 (4)
@@ -30,9 +30,8 @@ pie showData
 - 09/08 크몽 랜딩페이지 서비스(P01) v2.1 등록 @수익환 _(온라인 수익화)_ — **3일 지남**
 - 09/09 모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조 @본인 _(사이트 제작)_ — **2일 지남**
 
-### 다가오는 7일 (9)
+### 다가오는 7일 (8)
 
-- 09/11 선물추천 사이트 개발 및 론칭 _(사이트 제작)_
 - 09/11 토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터 _(온라인 수익화)_
 - ◐ 09/11 수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행) _(사이트 제작)_
 - 09/13 팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결 @본인 _(사이트 제작)_
@@ -42,12 +41,12 @@ pie showData
 - 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_
 - 09/18 팁스피디아 첫 10편 색인 확인 후 다음 글 착수 (공통규칙 4절) @Claude _(사이트 제작)_
 
-## 저장소 — 8/22 정상 (fetch 없이 마지막으로 받아온 원격 기준)
+## 저장소 — 10/23 정상 (fetch 없이 마지막으로 받아온 원격 기준)
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
-| hq | main | ⚠️ 미커밋 3 | 6 | 2026-09-11 chore(status): record local track deadline |
-| tipspedia | design/korean-sentiment | ⚠️ 원격 없음, 미커밋 5 | 2 | 2026-09-11 feat(content): 첫 발행 10편 — 다섯 데스크 각 2편, 공식 출처 확인 (#1) |
+| Tipspidea/tipspedia_main | design/korean-sentiment | ⚠️ 원격 없음, 미커밋 3 | 3 | 2026-09-11 feat(design): 부제 '꿀팁 인사이트'와 한국적 디자인, 사람 사진은 한국인만 |
+| hq | main | ⚠️ 미커밋 3 | 8 | 2026-09-11 fix(hq): remove obsolete DNS records |
 | suriwiki | main | ⚠️ 미커밋 6, 뒤처짐 1 | 18 | 2026-09-10 리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20) |
 | japantravelsite | main | ⚠️ 미커밋 7 | 38 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
 | isatipsadbles | main | ⚠️ 미커밋 3 | 29 | 2026-09-10 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
@@ -57,14 +56,15 @@ pie showData
 | cheonan-noluga | main | ⚠️ 미커밋 11, 뒤처짐 1 | 13 | 2026-09-10 chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci] |
 | adbles | main | ⚠️ 미커밋 4 | 28 | 2026-09-10 chore: publish due scheduled posts |
 | batterycall | main | ⚠️ 원격 없음, 미커밋 3 | 7 | 2026-09-09 feat: add IndexNow verification key file |
-| jeakyung | main | ⚠️ 미커밋 2 | 13 | 2026-09-08 fix: remove hyphen from romanized english name & add card im |
 | newsiteplan | main | ⚠️ 원격 없음, 미커밋 15 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
 | keyword | main | ⚠️ 원격 없음, 미커밋 13 | 1 | 2026-09-06 Initial commit from Create Next App |
+| Tipspidea/sunmool | feat/affiliate-product-links | ✅ 정상 | 3 | 2026-09-11 feat: connect verified Coupang products to Gift Journal |
+| jeakyung | main | ✅ 정상 | 17 | 2026-09-11 fix(deploy): restore production Cloudflare account |
 | threads-agent | main | ✅ 정상 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | travelpromotion | main | ✅ 정상 | 22 | 2026-09-11 fix: prevent Firebase route redirect loop (#15) |
 | landingpage | main | ✅ 정상 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
 | chonan-dongnamgu | main | ✅ 정상 | 10 | 2026-09-10 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 16 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 12 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | adbles-agents | main | ✅ 정상 | 18 | 2026-09-10 chore(signals): 함대 신호 갱신 2026-09-10T23:07Z |
 | adbles-agents-registry | feat/affiliate-registry | ✅ 정상 | 14 | 2026-09-10 chore(registry): 원본 문서에 동기화 절차 기록 + 동기화 멱등화 |
 | pet.tipspidia | main | ✅ 정상 | 9 | 2026-09-10 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
@@ -73,7 +73,7 @@ pie showData
 
 | 출처 | 파일 | 마지막 수정 |
 |---|---|---|
-| [Claude 메모리](mirror/claude-memory/) | 32 | 2026-09-11 10:59 |
+| [Claude 메모리](mirror/claude-memory/) | 32 | 2026-09-11 14:47 |
 | [Codex(ChatGPT) 메모리](mirror/codex-memory/) | 2 | 2026-09-10 12:16 |
 | [안티그래비티 규칙](mirror/antigravity-rules/) | 2 | 2026-09-11 09:05 |
 

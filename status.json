@@ -1,13 +1,13 @@
 {
-  "scannedAt": "2026-09-11 12:08 KST",
+  "scannedAt": "2026-09-11 14:58 KST",
   "today": "2026-09-11",
   "todo": {
-    "done": 2,
+    "done": 3,
     "doing": 1,
-    "todo": 8,
+    "todo": 7,
     "carry": 4,
     "total": 15,
-    "rate": 13,
+    "rate": 20,
     "byDivision": [
       {
         "key": "rev",
@@ -22,12 +22,12 @@
       {
         "key": "site",
         "name": "사이트 제작",
-        "done": 1,
+        "done": 2,
         "doing": 1,
-        "todo": 7,
+        "todo": 6,
         "carry": 3,
         "total": 12,
-        "rate": 8
+        "rate": 17
       },
       {
         "key": "hq",
@@ -79,14 +79,6 @@
       }
     ],
     "upcoming": [
-      {
-        "line": 32,
-        "status": "todo",
-        "due": "2026-09-11",
-        "div": "site",
-        "text": "선물추천 사이트 개발 및 론칭",
-        "owner": null
-      },
       {
         "line": 33,
         "status": "todo",
@@ -155,9 +147,9 @@
     "doingList": []
   },
   "repos": {
-    "total": 22,
-    "ok": 8,
-    "dirty": 14,
+    "total": 23,
+    "ok": 10,
+    "dirty": 13,
     "unpushed": 0,
     "behind": 2,
     "noRemote": 4,
@@ -189,6 +181,35 @@
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 33,
         "issues": [
+          "미커밋 3"
+        ],
+        "ok": false
+      },
+      {
+        "name": "Tipspidea/sunmool",
+        "branch": "feat/affiliate-product-links",
+        "upstream": "origin/feat/affiliate-product-links",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-11T14:57:17+09:00",
+        "lastCommitMsg": "feat: connect verified Coupang products to Gift Journal",
+        "commits7d": 3,
+        "issues": [],
+        "ok": true
+      },
+      {
+        "name": "Tipspidea/tipspedia_main",
+        "branch": "design/korean-sentiment",
+        "upstream": null,
+        "dirty": 3,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-11T14:38:24+09:00",
+        "lastCommitMsg": "feat(design): 부제 '꿀팁 인사이트'와 한국적 디자인, 사람 사진은 한국인만",
+        "commits7d": 3,
+        "issues": [
+          "원격 없음",
           "미커밋 3"
         ],
         "ok": false
@@ -301,9 +322,9 @@
         "dirty": 3,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T12:06:03+09:00",
-        "lastCommitMsg": "chore(status): record local track deadline",
-        "commits7d": 6,
+        "lastCommitAt": "2026-09-11T12:10:57+09:00",
+        "lastCommitMsg": "fix(hq): remove obsolete DNS records",
+        "commits7d": 8,
         "issues": [
           "미커밋 3"
         ],
@@ -343,16 +364,14 @@
         "name": "jeakyung",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 2,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-08T21:37:26+09:00",
-        "lastCommitMsg": "fix: remove hyphen from romanized english name & add card image capture and sharing via html2canvas",
-        "commits7d": 13,
-        "issues": [
-          "미커밋 2"
-        ],
-        "ok": false
+        "lastCommitAt": "2026-09-11T13:47:53+09:00",
+        "lastCommitMsg": "fix(deploy): restore production Cloudflare account",
+        "commits7d": 17,
+        "issues": [],
+        "ok": true
       },
       {
         "name": "keyword",
@@ -442,22 +461,6 @@
         "ok": true
       },
       {
-        "name": "tipspedia",
-        "branch": "design/korean-sentiment",
-        "upstream": null,
-        "dirty": 5,
-        "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-11T10:38:16+09:00",
-        "lastCommitMsg": "feat(content): 첫 발행 10편 — 다섯 데스크 각 2편, 공식 출처 확인 (#1)",
-        "commits7d": 2,
-        "issues": [
-          "원격 없음",
-          "미커밋 5"
-        ],
-        "ok": false
-      },
-      {
         "name": "travelpromotion",
         "branch": "main",
         "upstream": "origin/main",
@@ -479,7 +482,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-10T23:22:57Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 16,
+        "commits7d": 12,
         "issues": [],
         "ok": true
       }
@@ -490,7 +493,7 @@
       "name": "claude-memory",
       "label": "Claude 메모리",
       "files": 32,
-      "latest": "2026-09-11 10:59"
+      "latest": "2026-09-11 14:47"
     },
     {
       "name": "codex-memory",
