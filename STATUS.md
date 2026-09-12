@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-12 01:40 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-12 09:00 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -41,39 +41,40 @@ pie showData
 - 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_
 - 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_
 
-## 저장소 — 7/23 정상
+## 저장소 — 7/24 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
 | Tipspidea/sunmool | main | ⚠️ 미커밋 9 | 5 | 2026-09-11 fix: link header travel CTA to travel promotion (#4) |
-| hq | main | ⚠️ 미커밋 4 | 13 | 2026-09-11 feat(hq): 경영보드 9/11 현시점 갱신 + 작업 전 pull 규칙 |
 | Tipspidea/tipspedia_main | main | ⚠️ 뒤처짐 5 | 3 | 2026-09-11 feat: 꿀팁 인사이트 부제·한국적 디자인, 애드센스 심사용 황금키워드 10편 (#2) |
-| adbles-agents | main | ⚠️ 뒤처짐 2 | 20 | 2026-09-11 chore(fleet): 함대 상태 롤업 2026-09-11 |
+| adbles-agents | main | ⚠️ 뒤처짐 4 | 20 | 2026-09-11 chore(fleet): 함대 상태 롤업 2026-09-11 |
 | suriwiki | main | ⚠️ 미커밋 6, 뒤처짐 3 | 18 | 2026-09-10 리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20) |
-| japantravelsite | main | ⚠️ 미커밋 7 | 29 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ⚠️ 미커밋 3, 뒤처짐 1 | 29 | 2026-09-10 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| japantravelsite | main | ⚠️ 미커밋 7, 뒤처짐 3 | 29 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
+| chonan-dongnamgu | main | ⚠️ 뒤처짐 4 | 10 | 2026-09-10 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ⚠️ 미커밋 3, 뒤처짐 4 | 29 | 2026-09-10 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ⚠️ 뒤처짐 3 | 12 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | funnytest | main | ⚠️ 미커밋 3, 뒤처짐 1 | 4 | 2026-09-10 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
-| pet.tipspidia | main | ⚠️ 뒤처짐 1 | 9 | 2026-09-10 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
-| Gajun | main | ⚠️ 미커밋 3, 뒤처짐 3 | 24 | 2026-09-10 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| Nutrifit | main | ⚠️ 미커밋 3, 뒤처짐 2 | 33 | 2026-09-10 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| cheonan-noluga | main | ⚠️ 미커밋 11, 뒤처짐 1 | 13 | 2026-09-10 chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci] |
-| adbles | main | ⚠️ 미커밋 4, 뒤처짐 1 | 26 | 2026-09-10 chore: publish due scheduled posts |
+| pet.tipspidia | main | ⚠️ 뒤처짐 3 | 9 | 2026-09-10 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
+| Gajun | main | ⚠️ 미커밋 3, 뒤처짐 5 | 24 | 2026-09-10 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| Nutrifit | main | ⚠️ 미커밋 3, 뒤처짐 4 | 33 | 2026-09-10 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| cheonan-noluga | main | ⚠️ 미커밋 11, 뒤처짐 3 | 13 | 2026-09-10 chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci] |
+| adbles | main | ⚠️ 미커밋 4, 뒤처짐 2 | 26 | 2026-09-10 chore: publish due scheduled posts |
 | batterycall | main | ⚠️ 원격 없음, 미커밋 3 | 7 | 2026-09-09 feat: add IndexNow verification key file |
 | newsiteplan | main | ⚠️ 원격 없음, 미커밋 15 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
 | keyword | main | ⚠️ 원격 없음, 미커밋 13 | 1 | 2026-09-06 Initial commit from Create Next App |
-| jeakyung | main | ✅ 정상 | 17 | 2026-09-11 fix(deploy): restore production Cloudflare account |
+| bizhelp | main | ✅ 정상 | 7 | 2026-09-12 feat: 카테고리별 5편 추가(총 40개 글), RSS 피드, 애드센스 연결 (#6) |
+| hq | main | ✅ 정상 | 14 | 2026-09-12 chore(status): 스캔 2026-09-12 01:41 |
+| jeakyung | main | ✅ 정상 | 16 | 2026-09-11 fix(deploy): restore production Cloudflare account |
 | threads-agent | main | ✅ 정상 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | travelpromotion | main | ✅ 정상 | 22 | 2026-09-11 fix: prevent Firebase route redirect loop (#15) |
 | landingpage | main | ✅ 정상 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| chonan-dongnamgu | main | ✅ 정상 | 10 | 2026-09-10 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 12 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | adbles-agents-registry | feat/affiliate-registry | ✅ 정상 | 14 | 2026-09-10 chore(registry): 원본 문서에 동기화 절차 기록 + 동기화 멱등화 |
 
 ## 에이전트 메모리 사본
 
 | 출처 | 파일 | 마지막 수정 |
 |---|---|---|
-| [Claude 메모리](mirror/claude-memory/) | 33 | 2026-09-11 15:27 |
+| [Claude 메모리](mirror/claude-memory/) | 33 | 2026-09-12 03:03 |
 | [Codex(ChatGPT) 메모리](mirror/codex-memory/) | 2 | 2026-09-10 12:16 |
 | [안티그래비티 규칙](mirror/antigravity-rules/) | 2 | 2026-09-11 09:05 |
 

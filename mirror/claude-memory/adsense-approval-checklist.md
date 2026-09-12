@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 5c3ff3ec-29bf-4f07-9c3b-828623a8acfd
-  modified: 2026-09-11T06:27:34.342Z
+  modified: 2026-09-11T17:58:04.081Z
 ---
 
 **게시자 ID: `ca-pub-4030620718116834`** (playskang@gmail.com 계정)
@@ -45,7 +45,7 @@ google.com, pub-4030620718116834, DIRECT, f08c47fec0942fa0
 - **noluga.com** — 루트가 404(티스토리 커스텀 도메인 끊김). japan·cheonan·chonan-dongnamgu·funny가 여기에 매여 있어 루트 복구가 먼저다
 - **batterycall.kr · suriwiki.com** — 연결 코드 없음, 준비 전
 - **nutrifit.kr · gajun.kr · atttrip.com · spekers.co.kr** — 연결 코드는 라이브인데 신청 여부 기록이 없다. 콘솔에서 확인 필요
-- 비즈헬프·재경은 대상에서 뺀다
+- **비즈헬프(bizhelp.kr)** — 2026-09-12부로 대상 제외 철회, `google-adsense-account` 메타태그(ca-pub-4030620718116834, 사용자 확인) 연결 완료·라이브. 글 40개로 확장, 이용약관·robots Mediapartners-Google 허용 등 승인 사전점검도 함께 반영함. 재경은 여전히 대상에서 뺀다
 
 ⚠️ 이 파일은 게시자 ID를 playskang 계정 것으로 적었지만 [[google-account-psaksg]]는 애드센스 계정을 psaksg라고 한다. 둘 중 하나는 틀렸다 — 신청 전에 콘솔에서 확인한다.
 
