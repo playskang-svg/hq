@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-12 09:00 KST",
+  "scannedAt": "2026-09-12 21:00 KST",
   "today": "2026-09-12",
   "todo": {
     "done": 4,
@@ -171,13 +171,13 @@
         "upstream": "origin/main",
         "dirty": 3,
         "ahead": 0,
-        "behind": 5,
+        "behind": 9,
         "lastCommitAt": "2026-09-10T22:42:39Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 24,
         "issues": [
           "미커밋 3",
-          "뒤처짐 5"
+          "뒤처짐 9"
         ],
         "ok": false
       },
@@ -187,13 +187,13 @@
         "upstream": "origin/main",
         "dirty": 3,
         "ahead": 0,
-        "behind": 4,
+        "behind": 6,
         "lastCommitAt": "2026-09-10T22:03:01Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 33,
         "issues": [
           "미커밋 3",
-          "뒤처짐 4"
+          "뒤처짐 6"
         ],
         "ok": false
       },
@@ -201,14 +201,14 @@
         "name": "Tipspidea/sunmool",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 9,
+        "dirty": 3,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T16:54:10+09:00",
-        "lastCommitMsg": "fix: link header travel CTA to travel promotion (#4)",
-        "commits7d": 5,
+        "lastCommitAt": "2026-09-12T20:17:05+09:00",
+        "lastCommitMsg": "feat: IndexNow 키 파일 추가 (신규 색인 등록용)",
+        "commits7d": 10,
         "issues": [
-          "미커밋 9"
+          "미커밋 3"
         ],
         "ok": false
       },
@@ -233,13 +233,13 @@
         "upstream": "origin/main",
         "dirty": 4,
         "ahead": 0,
-        "behind": 2,
+        "behind": 3,
         "lastCommitAt": "2026-09-10T21:09:58Z",
         "lastCommitMsg": "chore: publish due scheduled posts",
-        "commits7d": 26,
+        "commits7d": 23,
         "issues": [
           "미커밋 4",
-          "뒤처짐 2"
+          "뒤처짐 3"
         ],
         "ok": false
       },
@@ -249,12 +249,12 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 4,
+        "behind": 8,
         "lastCommitAt": "2026-09-11T05:31:37Z",
         "lastCommitMsg": "chore(fleet): 함대 상태 롤업 2026-09-11",
         "commits7d": 20,
         "issues": [
-          "뒤처짐 4"
+          "뒤처짐 8"
         ],
         "ok": false
       },
@@ -294,9 +294,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-12T02:56:14+09:00",
-        "lastCommitMsg": "feat: 카테고리별 5편 추가(총 40개 글), RSS 피드, 애드센스 연결 (#6)",
-        "commits7d": 7,
+        "lastCommitAt": "2026-09-12T19:15:11+09:00",
+        "lastCommitMsg": "feat: 글 문맥에 맞는 유튜브 영상 임베드 (34/41개 글) (#11)",
+        "commits7d": 12,
         "issues": [],
         "ok": true
       },
@@ -306,13 +306,13 @@
         "upstream": "origin/main",
         "dirty": 11,
         "ahead": 0,
-        "behind": 3,
+        "behind": 5,
         "lastCommitAt": "2026-09-10T21:44:00Z",
         "lastCommitMsg": "chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci]",
         "commits7d": 13,
         "issues": [
           "미커밋 11",
-          "뒤처짐 3"
+          "뒤처짐 5"
         ],
         "ok": false
       },
@@ -337,13 +337,13 @@
         "upstream": "origin/main",
         "dirty": 3,
         "ahead": 0,
-        "behind": 1,
+        "behind": 2,
         "lastCommitAt": "2026-09-10T23:03:32+09:00",
         "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
         "commits7d": 4,
         "issues": [
           "미커밋 3",
-          "뒤처짐 1"
+          "뒤처짐 2"
         ],
         "ok": false
       },
@@ -354,9 +354,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-12T01:41:08+09:00",
-        "lastCommitMsg": "chore(status): 스캔 2026-09-12 01:41",
-        "commits7d": 14,
+        "lastCommitAt": "2026-09-12T09:01:24+09:00",
+        "lastCommitMsg": "chore(status): 스캔 2026-09-12 09:01",
+        "commits7d": 15,
         "issues": [],
         "ok": true
       },
@@ -366,13 +366,13 @@
         "upstream": "origin/main",
         "dirty": 3,
         "ahead": 0,
-        "behind": 4,
-        "lastCommitAt": "2026-09-10T23:23:04Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "behind": 1,
+        "lastCommitAt": "2026-09-12T18:53:20+09:00",
+        "lastCommitMsg": "feat(content): 커튼·블라인드 맞춤 설치 비용 글 발행 (#11)",
+        "commits7d": 28,
         "issues": [
           "미커밋 3",
-          "뒤처짐 4"
+          "뒤처짐 1"
         ],
         "ok": false
       },
@@ -456,12 +456,12 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 3,
+        "behind": 15,
         "lastCommitAt": "2026-09-10T22:48:42Z",
         "lastCommitMsg": "chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci]",
         "commits7d": 9,
         "issues": [
-          "뒤처짐 3"
+          "뒤처짐 15"
         ],
         "ok": false
       },
@@ -471,13 +471,13 @@
         "upstream": "origin/main",
         "dirty": 6,
         "ahead": 0,
-        "behind": 3,
+        "behind": 4,
         "lastCommitAt": "2026-09-10T23:43:10+09:00",
         "lastCommitMsg": "리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20)",
         "commits7d": 18,
         "issues": [
           "미커밋 6",
-          "뒤처짐 3"
+          "뒤처짐 4"
         ],
         "ok": false
       },
@@ -513,12 +513,12 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 3,
+        "behind": 4,
         "lastCommitAt": "2026-09-10T23:22:57Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 12,
         "issues": [
-          "뒤처짐 3"
+          "뒤처짐 4"
         ],
         "ok": false
       }
@@ -529,7 +529,7 @@
       "name": "claude-memory",
       "label": "Claude 메모리",
       "files": 33,
-      "latest": "2026-09-12 03:03"
+      "latest": "2026-09-12 18:04"
     },
     {
       "name": "codex-memory",
