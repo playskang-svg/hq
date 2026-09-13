@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 5c3ff3ec-29bf-4f07-9c3b-828623a8acfd
-  modified: 2026-09-11T17:58:04.081Z
+  modified: 2026-09-12T22:46:19.411Z
 ---
 
 **게시자 ID: `ca-pub-4030620718116834`** (playskang@gmail.com 계정)
@@ -41,8 +41,8 @@ google.com, pub-4030620718116834, DIRECT, f08c47fec0942fa0
 애드센스는 루트 도메인 단위로 심사한다. 서브도메인 사이트는 따로 신청하지 않고 루트를 따라간다.
 
 - **adbles.com** — 신청 후 반려, 9/16부터 재요청 가능. isatips·vpn·myreceipt·proshot이 여기에 딸려 있다
-- **tipspedia.kr** — 연결 코드 라이브, 9/14 신청 예정. pet·present·travelcoupon·travelpromotion이 딸려 있다
-- **noluga.com** — 루트가 404(티스토리 커스텀 도메인 끊김). japan·cheonan·chonan-dongnamgu·funny가 여기에 매여 있어 루트 복구가 먼저다
+- **tipspedia.kr** — 연결 코드 라이브, 9/14 신청 예정. pet·present·travelcoupon·travelpromotion이 딸려 있다. travelcoupon은 2026-09-13에 빈 셸(61자)·출처 없는 쿠폰 코드 문제를 정리했다 — [[travelcoupon-site]]
+- **noluga.com** — 2026-09-12 실측으로 복구 확인: 루트 200, 티스토리 SSL(Let's Encrypt) 9/11 발급, `/sitemap.xml` 200. 티스토리 도메인 설정 화면의 "사이트맵을 찾을 수 없습니다"는 연결 직후 재검사 지연이었다. japan·cheonan·chonan-dongnamgu·funny가 여기에 매여 있다
 - **batterycall.kr · suriwiki.com** — 연결 코드 없음, 준비 전
 - **nutrifit.kr · gajun.kr · atttrip.com · spekers.co.kr** — 연결 코드는 라이브인데 신청 여부 기록이 없다. 콘솔에서 확인 필요
 - **비즈헬프(bizhelp.kr)** — 2026-09-12부로 대상 제외 철회, `google-adsense-account` 메타태그(ca-pub-4030620718116834, 사용자 확인) 연결 완료·라이브. 글 40개로 확장, 이용약관·robots Mediapartners-Google 허용 등 승인 사전점검도 함께 반영함. 재경은 여전히 대상에서 뺀다

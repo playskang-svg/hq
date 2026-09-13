@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 4ce5d403-02f5-481d-8b9c-07f942dbf32d
-  modified: 2026-09-11T01:18:29.312Z
+  modified: 2026-09-12T16:25:15.800Z
 ---
 
 2026-09-11 착수. 사용자가 AXIS BRIEF형 인사이트 뉴스룸 디자인을 첨부하고 "팁스피디아 컨셉 — 생활 속 이슈 및 숨은팁"으로 지시했다.
@@ -22,3 +22,10 @@ metadata:
 - 문의 주소 `contact@tipspedia.kr`은 MX가 없어 메일이 오지 않는다(nutrifit·gajun도 같은 상태). 키체인 `cloudflare-dns-token`에는 Email Routing 권한이 없어(403) API로 못 연다 — 대시보드에서 사용자가 켜야 한다.
 
 **How to apply:** 팁스피디아 글을 쓸 때는 저장소의 `CONTENT_GUIDE.md` 경계·사실확인 규칙을 따른다. 배포는 [[firebase-autodeploy-autopub-f]]. 약칭은 [[site-nicknames]], 경계 근거는 [[salimlab-hub-plan]].
+
+**2026-09-13 추가 지시 — 신규 카테고리 계획 (9/18 색인 확인 후 착수, 상세는 프로젝트 `CLAUDE.md`에 기록):**
+- 주식정보·도서리뷰·운세: 데스크당 15편, [[keyword-volume-floor-rule]] 그대로 적용(월 300 이상). 주식정보는 종목 추천·목표가 금지(자본시장법 유사투자자문업 리스크) — 교육형 콘텐츠만.
+- 건강정보: `~/dev/Nutrifit`(nutrifit.kr) 정보성 글을 각색해 새로 쓰고 두 사이트 상호 링크.
+- 사이트모음: 새 데스크지만 15편이 아니라 허브 페이지 1개 — 소유 사이트 전체 이름·링크.
+- 기존 `news`(생활정보) 데스크: pet.tipspedia.kr 키워드 타깃으로 **하루 2편 이상 상시 발행**(1회성 아님), 매 편 펫피디아 상호 링크 기본 포함.
+- 문의 이메일은 `cosmos0302@kakao.com`으로 변경 완료(2026-09-13, PR #4 배포 확인).

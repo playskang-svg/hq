@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: ca54d62f-a5a4-404e-86b4-50bdc8476ef4
-  modified: 2026-09-11T06:22:03.339Z
+  modified: 2026-09-12T22:46:44.687Z
 ---
 
 사용자는 사이트를 도메인이 아니라 한국어 약칭으로 부른다. 2026-09-07에 "이사팁스=isatips.adbles.com, 일본여행=japan.noluga.com 이런식"이라고 직접 알려준 규칙.
@@ -23,6 +23,9 @@ metadata:
 | 가전 (가전비교연구소) | gajun.kr | `~/dev/Gajun` |
 | 펫피디아 | pet.tipspedia.kr | `~/dev/pet.tipspidia` |
 | 팁스피디아 | tipspedia.kr (루트) | `~/dev/Tipspidea/tipspedia_main` (Firebase `tipspedia-kr`, 저장소 playskang-svg/tipspedia) — [[tipspedia-site]] |
+| 쿠폰팁스피디아 (트래블쿠폰) | travelcoupon.tipspedia.kr | `~/dev/Tipspidea/travelcoupon` (git 저장소 아님, `npx wrangler deploy` 직접 배포) — [[travelcoupon-site]] |
+| 여행할인백과 | travelpromotion.tipspedia.kr | `~/dev/travelpromotion` (저장소 playskang-svg/travelpromotion, PR 머지 → autopub_f Firebase) |
+| 놀러가 | noluga.com (루트) | 로컬 코드 없음 — 티스토리 블로그(커스텀 도메인). 운영은 noluga-content-operator 스킬. `~/dev/Noluga`는 빈 폴더 |
 | 배터리콜 | batterycall.kr | `~/dev/batterycall` (Workers `batterycall`, 원격 playskang-svg/baro-battery와 이력 분기 — [[batterycall-history-split]]) |
 | 수리위키 | suriwiki.com | `~/dev/suriwiki` (앱은 `web/`, 저장소 playskang-svg/rsuri. main 머지 → deploy.yml이 Workers 배포) |
 

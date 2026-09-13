@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-09-12 21:00 KST",
-  "today": "2026-09-12",
+  "scannedAt": "2026-09-13 09:00 KST",
+  "today": "2026-09-13",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 4
+        "overdue": 5
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 4
+        "overdue": 5
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 4
+        "overdue": 5
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 3
+        "overdue": 4
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 1
+        "overdue": 2
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 1
+        "overdue": 2
       }
     ],
     "upcoming": [
@@ -158,10 +158,10 @@
   },
   "repos": {
     "total": 24,
-    "ok": 7,
-    "dirty": 12,
+    "ok": 9,
+    "dirty": 11,
     "unpushed": 0,
-    "behind": 13,
+    "behind": 10,
     "noRemote": 3,
     "fetched": true,
     "list": [
@@ -169,17 +169,14 @@
         "name": "Gajun",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 3,
+        "dirty": 0,
         "ahead": 0,
-        "behind": 9,
-        "lastCommitAt": "2026-09-10T22:42:39Z",
+        "behind": 0,
+        "lastCommitAt": "2026-09-12T22:25:47Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 24,
-        "issues": [
-          "미커밋 3",
-          "뒤처짐 9"
-        ],
-        "ok": false
+        "commits7d": 35,
+        "issues": [],
+        "ok": true
       },
       {
         "name": "Nutrifit",
@@ -187,13 +184,12 @@
         "upstream": "origin/main",
         "dirty": 3,
         "ahead": 0,
-        "behind": 6,
-        "lastCommitAt": "2026-09-10T22:03:01Z",
-        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 33,
+        "behind": 0,
+        "lastCommitAt": "2026-09-13T08:05:56+09:00",
+        "lastCommitMsg": "fix(health): 건강블로그 상단에 제휴·수익 고지 추가 (#13)",
+        "commits7d": 45,
         "issues": [
-          "미커밋 3",
-          "뒤처짐 6"
+          "미커밋 3"
         ],
         "ok": false
       },
@@ -204,9 +200,9 @@
         "dirty": 3,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-12T20:17:05+09:00",
-        "lastCommitMsg": "feat: IndexNow 키 파일 추가 (신규 색인 등록용)",
-        "commits7d": 10,
+        "lastCommitAt": "2026-09-13T08:11:05+09:00",
+        "lastCommitMsg": "feat: 대상×상품 조합 실측 기반 추석 선물 11편 발행",
+        "commits7d": 14,
         "issues": [
           "미커밋 3"
         ],
@@ -214,18 +210,16 @@
       },
       {
         "name": "Tipspidea/tipspedia_main",
-        "branch": "main",
-        "upstream": "origin/main",
+        "branch": "news-pet-lifeinfo-cross-link",
+        "upstream": "origin/news-pet-lifeinfo-cross-link",
         "dirty": 0,
         "ahead": 0,
-        "behind": 5,
-        "lastCommitAt": "2026-09-11T15:14:55+09:00",
-        "lastCommitMsg": "feat: 꿀팁 인사이트 부제·한국적 디자인, 애드센스 심사용 황금키워드 10편 (#2)",
-        "commits7d": 3,
-        "issues": [
-          "뒤처짐 5"
-        ],
-        "ok": false
+        "behind": 0,
+        "lastCommitAt": "2026-09-13T08:40:57+09:00",
+        "lastCommitMsg": "feat(content): 생활정보 데스크에 펫피디아 연계 2편 추가",
+        "commits7d": 12,
+        "issues": [],
+        "ok": true
       },
       {
         "name": "adbles",
@@ -233,13 +227,13 @@
         "upstream": "origin/main",
         "dirty": 4,
         "ahead": 0,
-        "behind": 3,
+        "behind": 4,
         "lastCommitAt": "2026-09-10T21:09:58Z",
         "lastCommitMsg": "chore: publish due scheduled posts",
         "commits7d": 23,
         "issues": [
           "미커밋 4",
-          "뒤처짐 3"
+          "뒤처짐 4"
         ],
         "ok": false
       },
@@ -249,12 +243,12 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 8,
-        "lastCommitAt": "2026-09-11T05:31:37Z",
-        "lastCommitMsg": "chore(fleet): 함대 상태 롤업 2026-09-11",
-        "commits7d": 20,
+        "behind": 3,
+        "lastCommitAt": "2026-09-12T10:41:16Z",
+        "lastCommitMsg": "chore(signals): 함대 신호 갱신 2026-09-12T10:41Z",
+        "commits7d": 28,
         "issues": [
-          "뒤처짐 8"
+          "뒤처짐 3"
         ],
         "ok": false
       },
@@ -306,13 +300,13 @@
         "upstream": "origin/main",
         "dirty": 11,
         "ahead": 0,
-        "behind": 5,
+        "behind": 7,
         "lastCommitAt": "2026-09-10T21:44:00Z",
         "lastCommitMsg": "chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci]",
         "commits7d": 13,
         "issues": [
           "미커밋 11",
-          "뒤처짐 5"
+          "뒤처짐 7"
         ],
         "ok": false
       },
@@ -322,12 +316,12 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 4,
+        "behind": 8,
         "lastCommitAt": "2026-09-10T23:30:58Z",
         "lastCommitMsg": "chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci]",
         "commits7d": 10,
         "issues": [
-          "뒤처짐 4"
+          "뒤처짐 8"
         ],
         "ok": false
       },
@@ -354,9 +348,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-12T09:01:24+09:00",
-        "lastCommitMsg": "chore(status): 스캔 2026-09-12 09:01",
-        "commits7d": 15,
+        "lastCommitAt": "2026-09-12T21:03:13+09:00",
+        "lastCommitMsg": "chore(status): 스캔 2026-09-12 21:03",
+        "commits7d": 16,
         "issues": [],
         "ok": true
       },
@@ -366,13 +360,13 @@
         "upstream": "origin/main",
         "dirty": 3,
         "ahead": 0,
-        "behind": 1,
+        "behind": 4,
         "lastCommitAt": "2026-09-12T18:53:20+09:00",
         "lastCommitMsg": "feat(content): 커튼·블라인드 맞춤 설치 비용 글 발행 (#11)",
         "commits7d": 28,
         "issues": [
           "미커밋 3",
-          "뒤처짐 1"
+          "뒤처짐 4"
         ],
         "ok": false
       },
@@ -382,13 +376,13 @@
         "upstream": "origin/main",
         "dirty": 7,
         "ahead": 0,
-        "behind": 3,
+        "behind": 6,
         "lastCommitAt": "2026-09-10T23:32:43Z",
         "lastCommitMsg": "chore(agents): 일본여행 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [
           "미커밋 7",
-          "뒤처짐 3"
+          "뒤처짐 6"
         ],
         "ok": false
       },
@@ -456,12 +450,12 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 15,
+        "behind": 17,
         "lastCommitAt": "2026-09-10T22:48:42Z",
         "lastCommitMsg": "chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci]",
         "commits7d": 9,
         "issues": [
-          "뒤처짐 15"
+          "뒤처짐 17"
         ],
         "ok": false
       },
@@ -501,9 +495,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T11:00:25+09:00",
-        "lastCommitMsg": "fix: prevent Firebase route redirect loop (#15)",
-        "commits7d": 22,
+        "lastCommitAt": "2026-09-13T07:43:19+09:00",
+        "lastCommitMsg": "Merge pull request #16 from playskang-svg/feat/travelcoupon-tips-links",
+        "commits7d": 24,
         "issues": [],
         "ok": true
       },
@@ -513,12 +507,12 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 4,
+        "behind": 10,
         "lastCommitAt": "2026-09-10T23:22:57Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 12,
         "issues": [
-          "뒤처짐 4"
+          "뒤처짐 10"
         ],
         "ok": false
       }
@@ -528,8 +522,8 @@
     {
       "name": "claude-memory",
       "label": "Claude 메모리",
-      "files": 33,
-      "latest": "2026-09-12 18:04"
+      "files": 38,
+      "latest": "2026-09-13 07:46"
     },
     {
       "name": "codex-memory",

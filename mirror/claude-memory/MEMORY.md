@@ -7,7 +7,8 @@
 - [에이전트는 로컬 실행](agents-run-local.md) — 클라우드·샌드박스에 작업 넘기지 않기
 - [⚠️ 경영본부는 pull 먼저](hq-pull-first.md) — 사용자가 GitHub에서 직접 고친다. 로컬에서 손대기 전 반드시 git pull
 - [경영본부 대시보드는 두 곳 동시 배포](hq-dashboard-deploy-both.md) — Artifact + workers.dev, 이 건만 상시 승인
-- [팁스피디아](tipspedia-site.md) — tipspedia.kr·꿀팁 인사이트, 폴더 Tipspidea/tipspedia_main, 사람 사진은 한국인만, 새 글은 goldkey 1위가능
+- [쿠폰팁스피디아](travelcoupon-site.md) — travelcoupon.tipspedia.kr, git 아님·wrangler 직접 배포, 워커 사전렌더, 출처 없는 쿠폰은 hiddenReason으로 숨김
+- [팁스피디아](tipspedia-site.md) — tipspedia.kr·꿀팁 인사이트, 폴더 Tipspidea/tipspedia_main, 사람 사진은 한국인만, 새 글은 goldkey 1위가능. 9/18 이후 신규 카테고리 5종 착수 예정
 - [경영본부 관찰 허브](hq-observation-hub.md) — 정본 ~/dev/hq(비공개 GitHub), 할일은 TODO.md, npm run scan/sync, 첫 화면 요약판
 - [사이트 아이디어 백로그](site-ideas-backlog.md) — 미착수 주제 후보. 떠오르는 대로 여기에 쌓는다
 - [키워드 3단 구조](keyword-tier-architecture.md) — 사이트=대표·메뉴=중형·본문=롱테일, 라벨은 검색량으로 검증
@@ -30,3 +31,7 @@
 - [함대 자동화 정본](fleet-automation.md) — adbles-agents 저장소. 사이트 저장소의 워크플로는 사본이니 거기서 고치지 말 것
 - [배터리콜 이력 분기](batterycall-history-split.md) — 로컬과 원격이 다른 사이트. pull --rebase 금지
 - [함대에 없는 시크릿](fleet-missing-credentials.md) — ANTHROPIC·CLOUDFLARE·FLEET_READ 토큰은 직접 발급 필요
+- [포스팅 톤과 내부링크](content-tone-and-linking.md) — 중학생도 이해할 쉬운 존댓말, 식상한 표현 금지, 연관 글끼리 링크 연결
+- [⚠️ SPA는 글 주소부터 확인](spa-article-url-check.md) — 선물저널 49편이 전부 홈으로 떴다. SEO 전 직접 진입·원본 HTML 확인
+- [⚠️ 키워드 최소 기준](keyword-volume-floor-rule.md) — 월 검색량 300 이상 + 광고제외 1페이지 가능 + 메인1·연관2~3개. 쓰기 전에 API로 확인
+- [이사팁스 용인 커튼·블라인드 트리](isatips-yongin-curtain-blind-tree.md) — 43페이지는 그대로 유지(사용자 결정, 재론 안 함), 메인키워드 월 20~30건이라 다른 도시 확장은 안 함

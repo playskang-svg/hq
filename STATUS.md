@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-12 21:00 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-13 09:00 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -24,12 +24,12 @@ pie showData
 
 ### ↻ 이월 — 다음으로 넘길 일 (6)
 
-- 09/08 모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희) @본인 _(사이트 제작)_ — **4일 지남**
-- 09/08 모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인 @본인 _(사이트 제작)_ — **4일 지남**
-- 09/08 크몽 랜딩페이지 서비스(P01) v2.1 등록 @수익환 _(온라인 수익화)_ — **4일 지남**
-- 09/09 모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조 @본인 _(사이트 제작)_ — **3일 지남**
-- 09/11 토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터 _(온라인 수익화)_ — **1일 지남**
-- 09/11 수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행) _(사이트 제작)_ — **1일 지남**
+- 09/08 모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희) @본인 _(사이트 제작)_ — **5일 지남**
+- 09/08 모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인 @본인 _(사이트 제작)_ — **5일 지남**
+- 09/08 크몽 랜딩페이지 서비스(P01) v2.1 등록 @수익환 _(온라인 수익화)_ — **5일 지남**
+- 09/09 모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조 @본인 _(사이트 제작)_ — **4일 지남**
+- 09/11 토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터 _(온라인 수익화)_ — **2일 지남**
+- 09/11 수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행) _(사이트 제작)_ — **2일 지남**
 
 ### 다가오는 7일 (7)
 
@@ -41,32 +41,32 @@ pie showData
 - 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_
 - 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_
 
-## 저장소 — 7/24 정상
+## 저장소 — 9/24 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
-| Tipspidea/sunmool | main | ⚠️ 미커밋 3 | 10 | 2026-09-12 feat: IndexNow 키 파일 추가 (신규 색인 등록용) |
-| isatipsadbles | main | ⚠️ 미커밋 3, 뒤처짐 1 | 28 | 2026-09-12 feat(content): 커튼·블라인드 맞춤 설치 비용 글 발행 (#11) |
-| Tipspidea/tipspedia_main | main | ⚠️ 뒤처짐 5 | 3 | 2026-09-11 feat: 꿀팁 인사이트 부제·한국적 디자인, 애드센스 심사용 황금키워드 10편 (#2) |
-| adbles-agents | main | ⚠️ 뒤처짐 8 | 20 | 2026-09-11 chore(fleet): 함대 상태 롤업 2026-09-11 |
+| Tipspidea/sunmool | main | ⚠️ 미커밋 3 | 14 | 2026-09-13 feat: 대상×상품 조합 실측 기반 추석 선물 11편 발행 |
+| Nutrifit | main | ⚠️ 미커밋 3 | 45 | 2026-09-13 fix(health): 건강블로그 상단에 제휴·수익 고지 추가 (#13) |
+| isatipsadbles | main | ⚠️ 미커밋 3, 뒤처짐 4 | 28 | 2026-09-12 feat(content): 커튼·블라인드 맞춤 설치 비용 글 발행 (#11) |
+| adbles-agents | main | ⚠️ 뒤처짐 3 | 28 | 2026-09-12 chore(signals): 함대 신호 갱신 2026-09-12T10:41Z |
 | suriwiki | main | ⚠️ 미커밋 6, 뒤처짐 4 | 18 | 2026-09-10 리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20) |
-| japantravelsite | main | ⚠️ 미커밋 7, 뒤처짐 3 | 29 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
-| chonan-dongnamgu | main | ⚠️ 뒤처짐 4 | 10 | 2026-09-10 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ⚠️ 뒤처짐 4 | 12 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| japantravelsite | main | ⚠️ 미커밋 7, 뒤처짐 6 | 29 | 2026-09-10 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
+| chonan-dongnamgu | main | ⚠️ 뒤처짐 8 | 10 | 2026-09-10 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ⚠️ 뒤처짐 10 | 12 | 2026-09-10 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | funnytest | main | ⚠️ 미커밋 3, 뒤처짐 2 | 4 | 2026-09-10 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
-| pet.tipspidia | main | ⚠️ 뒤처짐 15 | 9 | 2026-09-10 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
-| Gajun | main | ⚠️ 미커밋 3, 뒤처짐 9 | 24 | 2026-09-10 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| Nutrifit | main | ⚠️ 미커밋 3, 뒤처짐 6 | 33 | 2026-09-10 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| cheonan-noluga | main | ⚠️ 미커밋 11, 뒤처짐 5 | 13 | 2026-09-10 chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci] |
-| adbles | main | ⚠️ 미커밋 4, 뒤처짐 3 | 23 | 2026-09-10 chore: publish due scheduled posts |
+| pet.tipspidia | main | ⚠️ 뒤처짐 17 | 9 | 2026-09-10 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
+| cheonan-noluga | main | ⚠️ 미커밋 11, 뒤처짐 7 | 13 | 2026-09-10 chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci] |
+| adbles | main | ⚠️ 미커밋 4, 뒤처짐 4 | 23 | 2026-09-10 chore: publish due scheduled posts |
 | batterycall | main | ⚠️ 원격 없음, 미커밋 3 | 7 | 2026-09-09 feat: add IndexNow verification key file |
 | newsiteplan | main | ⚠️ 원격 없음, 미커밋 15 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
 | keyword | main | ⚠️ 원격 없음, 미커밋 13 | 1 | 2026-09-06 Initial commit from Create Next App |
+| Tipspidea/tipspedia_main | news-pet-lifeinfo-cross-link | ✅ 정상 | 12 | 2026-09-13 feat(content): 생활정보 데스크에 펫피디아 연계 2편 추가 |
+| travelpromotion | main | ✅ 정상 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
+| Gajun | main | ✅ 정상 | 35 | 2026-09-12 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 16 | 2026-09-12 chore(status): 스캔 2026-09-12 21:03 |
 | bizhelp | main | ✅ 정상 | 12 | 2026-09-12 feat: 글 문맥에 맞는 유튜브 영상 임베드 (34/41개 글) (#11) |
-| hq | main | ✅ 정상 | 15 | 2026-09-12 chore(status): 스캔 2026-09-12 09:01 |
 | jeakyung | main | ✅ 정상 | 16 | 2026-09-11 fix(deploy): restore production Cloudflare account |
 | threads-agent | main | ✅ 정상 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
-| travelpromotion | main | ✅ 정상 | 22 | 2026-09-11 fix: prevent Firebase route redirect loop (#15) |
 | landingpage | main | ✅ 정상 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
 | adbles-agents-registry | feat/affiliate-registry | ✅ 정상 | 14 | 2026-09-10 chore(registry): 원본 문서에 동기화 절차 기록 + 동기화 멱등화 |
 
@@ -74,7 +74,7 @@ pie showData
 
 | 출처 | 파일 | 마지막 수정 |
 |---|---|---|
-| [Claude 메모리](mirror/claude-memory/) | 33 | 2026-09-12 18:04 |
+| [Claude 메모리](mirror/claude-memory/) | 38 | 2026-09-13 07:46 |
 | [Codex(ChatGPT) 메모리](mirror/codex-memory/) | 2 | 2026-09-10 12:16 |
 | [안티그래비티 규칙](mirror/antigravity-rules/) | 2 | 2026-09-11 09:05 |
 
