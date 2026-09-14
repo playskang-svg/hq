@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-14 17:52 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-14 17:54 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -49,6 +49,7 @@ pie showData
 | adbles | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 23 | 2026-09-10 chore: publish due scheduled posts |
 | newsiteplan | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
 | keyword | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 1 | 2026-09-06 Initial commit from Create Next App |
+| hq | main | ✅ 정상 | 18 | 2026-09-14 feat(hq): add GitHub management agent |
 | sunmool | main | ✅ 정상 | 16 | 2026-09-14 feat(nav): add Category Recommendations view mixing gajun an |
 | jeakyung-assets | main | ✅ 정상 | 24 | 2026-09-14 fix: angle business card watermark diagonally |
 | adbles-agents | main | ✅ 정상 | 55 | 2026-09-14 feat: add shared continuity and fast-track skills |
@@ -65,7 +66,6 @@ pie showData
 | pet-tipspedia | main | ✅ 정상 | 33 | 2026-09-14 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
 | blogger-auto-post | main | ✅ 정상 | 3 | 2026-09-14 ci: refresh Blogger workflow runtime |
 | teogisa | main | ✅ 정상 | 0 | 2026-09-14  |
-| hq | main | ✅ 정상 | 17 | 2026-09-13 chore(status): 스캔 2026-09-13 09:03 |
 | tipspedia | main | ✅ 정상 | 11 | 2026-09-12 feat: 생활정보 데스크에 펫피디아 연계 2편 추가 (#6) |
 | travelpromotion | main | ✅ 정상 | 24 | 2026-09-12 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | bizhelp | main | ✅ 정상 | 12 | 2026-09-12 feat: 글 문맥에 맞는 유튜브 영상 임베드 (34/41개 글) (#11) |

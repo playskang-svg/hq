@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-14 17:52 KST",
+  "scannedAt": "2026-09-14 17:54 KST",
   "today": "2026-09-14",
   "todo": {
     "done": 4,
@@ -318,9 +318,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-13T00:03:28Z",
-        "lastCommitMsg": "chore(status): 스캔 2026-09-13 09:03",
-        "commits7d": 17,
+        "lastCommitAt": "2026-09-14T08:53:48Z",
+        "lastCommitMsg": "feat(hq): add GitHub management agent",
+        "commits7d": 18,
         "issues": [],
         "ok": true,
         "source": "github"

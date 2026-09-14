@@ -145,15 +145,23 @@ async function scanGitHubRepos() {
 
   // The built-in Actions token may only see this repository. The public endpoint
   // fills in public repositories; HQ_AGENT_TOKEN unlocks every private repository.
-  for (let page = 1; page <= 10; page++) {
-    const pageItems = await githubApi(`/user/repos?affiliation=owner&sort=full_name&per_page=100&page=${page}`);
-    pageItems.filter((r) => r.owner?.login === owner).forEach((r) => visible.set(r.full_name, r));
-    if (pageItems.length < 100) break;
+  try {
+    for (let page = 1; page <= 10; page++) {
+      const pageItems = await githubApi(`/user/repos?affiliation=owner&sort=full_name&per_page=100&page=${page}`);
+      pageItems.filter((r) => r.owner?.login === owner).forEach((r) => visible.set(r.full_name, r));
+      if (pageItems.length < 100) break;
+    }
+  } catch (error) {
+    console.warn(`[scan] 전체 저장소 API 제한: ${error.message}`);
   }
   for (let page = 1; page <= 10; page++) {
     const pageItems = await githubApi(`/users/${owner}/repos?type=owner&sort=full_name&per_page=100&page=${page}`);
     pageItems.forEach((r) => visible.set(r.full_name, r));
     if (pageItems.length < 100) break;
+  }
+  if (process.env.GITHUB_REPOSITORY) {
+    const current = await githubApi(`/repos/${process.env.GITHUB_REPOSITORY}`);
+    visible.set(current.full_name, current);
   }
 
   const since = new Date(Date.now() - 7 * 86400e3).toISOString();
