@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-14 18:10 KST",
+  "scannedAt": "2026-09-14 18:11 KST",
   "today": "2026-09-14",
   "todo": {
     "done": 4,
@@ -159,7 +159,7 @@
   },
   "repos": {
     "total": 28,
-    "ok": 24,
+    "ok": 12,
     "dirty": 3,
     "unpushed": 0,
     "behind": 1,
@@ -193,9 +193,11 @@
         "lastCommitAt": "2026-09-14T09:05:20Z",
         "lastCommitMsg": "feat(rules): 중앙 공통 에이전트 룰 구조 및 러너 동적 병합 지원",
         "commits7d": 56,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "adbles-agents-registry",
@@ -237,9 +239,11 @@
         "lastCommitAt": "2026-09-12T10:15:11Z",
         "lastCommitMsg": "feat: 글 문맥에 맞는 유튜브 영상 임베드 (34/41개 글) (#11)",
         "commits7d": 12,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "blogger-auto-post",
@@ -265,9 +269,11 @@
         "lastCommitAt": "2026-09-14T04:19:03Z",
         "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
         "commits7d": 24,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "chonan-dongnamgu",
@@ -279,9 +285,11 @@
         "lastCommitAt": "2026-09-14T04:18:58Z",
         "lastCommitMsg": "chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "funnytest",
@@ -293,9 +301,11 @@
         "lastCommitAt": "2026-09-14T05:07:33Z",
         "lastCommitMsg": "chore(agents): 퍼니테스트 에이전트 상태 갱신 [skip ci]",
         "commits7d": 8,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "gajun-onesearch",
@@ -318,9 +328,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T08:55:06Z",
-        "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 20,
+        "lastCommitAt": "2026-09-14T09:11:12Z",
+        "lastCommitMsg": "feat(hq): visualize agent operations",
+        "commits7d": 21,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -349,9 +359,11 @@
         "lastCommitAt": "2026-09-14T04:39:54Z",
         "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
         "commits7d": 30,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "jeakyung-assets",
@@ -393,9 +405,11 @@
         "lastCommitAt": "2026-09-11T01:53:26Z",
         "lastCommitMsg": "feat: migrate Bizhelp hosting to Firebase with scoped GitHub OIDC (#1)",
         "commits7d": 3,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "newsiteplan",
@@ -437,9 +451,11 @@
         "lastCommitAt": "2026-09-14T09:04:49Z",
         "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
         "commits7d": 34,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "proshot",
@@ -493,9 +509,11 @@
         "lastCommitAt": "2026-09-14T08:49:31Z",
         "lastCommitMsg": "feat(nav): add Category Recommendations view mixing gajun and nutrifit content",
         "commits7d": 16,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "teogisa",
@@ -521,9 +539,11 @@
         "lastCommitAt": "2026-09-11T02:09:08Z",
         "lastCommitMsg": "fix: remove dashboard login screen (#3)",
         "commits7d": 4,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "tipspedia",
@@ -535,9 +555,11 @@
         "lastCommitAt": "2026-09-12T23:41:39Z",
         "lastCommitMsg": "feat: 생활정보 데스크에 펫피디아 연계 2편 추가 (#6)",
         "commits7d": 11,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "travelpromotion",
@@ -549,9 +571,11 @@
         "lastCommitAt": "2026-09-12T22:43:19Z",
         "lastCommitMsg": "Merge pull request #16 from playskang-svg/feat/travelcoupon-tips-links",
         "commits7d": 24,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "vpn",
@@ -570,7 +594,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-14 18:10 KST",
+    "updatedAt": "2026-09-14 18:11 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -595,9 +619,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 24/28개 저장소 직접 확인",
+          "GitHub API로 12/28개 저장소 직접 확인",
           "할일 17건과 이월 7건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-14 18:10 KST"
+          "마지막 자동 현황 생성 2026-09-14 18:11 KST"
         ]
       },
       {
