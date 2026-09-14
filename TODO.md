@@ -1,6 +1,6 @@
 # 경영본부 할일
 
-한 줄에 한 건. `npm run scan`이 읽어 요약판(hq.noluga.com 첫 화면)과 STATUS.md를 만든다.
+한 줄에 한 건. `npm run scan`이 읽어 요약판(경영현황판 대시보드)과 STATUS.md를 만든다.
 
 ```
 - [ ] 9/16 #site 할 일 내용 @담당
