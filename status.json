@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-15 03:05 KST",
+  "scannedAt": "2026-09-15 06:52 KST",
   "today": "2026-09-15",
   "todo": {
     "done": 4,
@@ -298,9 +298,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T09:19:00Z",
+        "lastCommitAt": "2026-09-14T18:05:45Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 24,
+        "commits7d": 25,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -312,9 +312,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T04:43:29Z",
-        "lastCommitMsg": "chore(inventory): 이사팁스 되돌린 글 1건 막음 표시",
-        "commits7d": 33,
+        "lastCommitAt": "2026-09-14T21:24:06Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 35,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -532,7 +532,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-15 03:05 KST",
+    "updatedAt": "2026-09-15 06:52 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -559,7 +559,7 @@
         "achievements": [
           "GitHub API로 12/24개 저장소 직접 확인",
           "할일 17건과 이월 9건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-15 03:05 KST"
+          "마지막 자동 현황 생성 2026-09-15 06:52 KST"
         ]
       },
       {
