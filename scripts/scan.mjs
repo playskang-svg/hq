@@ -16,6 +16,28 @@ const HQ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEV = path.resolve(HQ, "..");
 const HOME = os.homedir();
 const FETCH = process.argv.includes("--fetch");
+const GITHUB_MODE = process.argv.includes("--github");
+
+function readPreviousData() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(HQ, "status.json"), "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+const previousData = readPreviousData();
+
+const GITHUB_REPO_ALIASES = {
+  batterycall: "baro-battery",
+  gajun: "gajun-onesearch",
+  jeakyung: "jeakyung-assets",
+  landingpage: "landing.bizhelp",
+  "pet.tipspidia": "pet-tipspedia",
+  suriwiki: "rsuri",
+  "tipspidea/sunmool": "sunmool",
+  "tipspidea/tipspedia_main": "tipspedia",
+};
 
 const DIVISIONS = {
   rev: "온라인 수익화",
@@ -102,6 +124,82 @@ function scanRepo(dir) {
   };
 }
 
+async function githubApi(pathname) {
+  const token = process.env.HQ_AGENT_TOKEN || process.env.GITHUB_TOKEN;
+  if (!token) throw new Error("GitHub API token missing (HQ_AGENT_TOKEN or GITHUB_TOKEN)");
+  const response = await fetch(`https://api.github.com${pathname}`, {
+    headers: {
+      Accept: "application/vnd.github+json",
+      Authorization: `Bearer ${token}`,
+      "User-Agent": "adbles-hq-agent",
+      "X-GitHub-Api-Version": "2022-11-28",
+    },
+  });
+  if (!response.ok) throw new Error(`GitHub API ${response.status}: ${pathname}`);
+  return response.json();
+}
+
+async function scanGitHubRepos() {
+  const owner = process.env.HQ_GITHUB_OWNER || process.env.GITHUB_REPOSITORY_OWNER || "playskang-svg";
+  const visible = new Map();
+
+  // The built-in Actions token may only see this repository. The public endpoint
+  // fills in public repositories; HQ_AGENT_TOKEN unlocks every private repository.
+  for (let page = 1; page <= 10; page++) {
+    const pageItems = await githubApi(`/user/repos?affiliation=owner&sort=full_name&per_page=100&page=${page}`);
+    pageItems.filter((r) => r.owner?.login === owner).forEach((r) => visible.set(r.full_name, r));
+    if (pageItems.length < 100) break;
+  }
+  for (let page = 1; page <= 10; page++) {
+    const pageItems = await githubApi(`/users/${owner}/repos?type=owner&sort=full_name&per_page=100&page=${page}`);
+    pageItems.forEach((r) => visible.set(r.full_name, r));
+    if (pageItems.length < 100) break;
+  }
+
+  const since = new Date(Date.now() - 7 * 86400e3).toISOString();
+  const scanned = await Promise.all([...visible.values()].map(async (repo) => {
+    const issues = [];
+    if (repo.archived) issues.push("보관됨");
+    if (repo.disabled) issues.push("비활성");
+    let commits = [];
+    try {
+      commits = await githubApi(`/repos/${repo.full_name}/commits?sha=${encodeURIComponent(repo.default_branch)}&since=${encodeURIComponent(since)}&per_page=100`);
+    } catch {
+      issues.push("커밋 조회 실패");
+    }
+    const latest = commits[0];
+    return {
+      name: repo.name,
+      branch: repo.default_branch || "?",
+      upstream: repo.default_branch ? `origin/${repo.default_branch}` : null,
+      dirty: 0,
+      ahead: 0,
+      behind: 0,
+      lastCommitAt: latest?.commit?.committer?.date || repo.pushed_at || null,
+      lastCommitMsg: latest?.commit?.message?.split("\n", 1)[0] || null,
+      commits7d: commits.length,
+      issues,
+      ok: issues.length === 0,
+      source: "github",
+    };
+  }));
+
+  // Never erase private/local-only projects just because a restricted Actions
+  // token cannot see them. Keep their last snapshot and make the limitation clear.
+  const knownNames = new Set(scanned.map((r) => r.name.toLowerCase()));
+  for (const old of previousData?.repos?.list || []) {
+    const oldName = old.name.toLowerCase();
+    if (knownNames.has(oldName) || knownNames.has(GITHUB_REPO_ALIASES[oldName])) continue;
+    scanned.push({
+      ...old,
+      issues: ["GitHub API 접근 없음 · 이전 스냅샷"],
+      ok: false,
+      source: "snapshot",
+    });
+  }
+  return scanned.sort((a, b) => a.name.localeCompare(b.name));
+}
+
 // ── TODO.md ─────────────────────────────────────────────
 function parseDue(s) {
   if (!s) return null;
@@ -142,6 +240,7 @@ const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400e3);
 
 // ── 메모리 사본 ─────────────────────────────────────────
 function mirror() {
+  if (GITHUB_MODE) return previousData?.mirrors || [];
   const root = path.join(HQ, "mirror");
   fs.rmSync(root, { recursive: true, force: true });
   return MIRRORS.map((m) => {
@@ -170,7 +269,7 @@ function pendingReports() {
 }
 
 // ── 조립 ────────────────────────────────────────────────
-const repos = findRepos().map(scanRepo);
+const repos = GITHUB_MODE ? await scanGitHubRepos() : findRepos().map(scanRepo);
 const todos = parseTodo();
 const active = todos.filter((t) => t.status !== "cancel");
 const byDiv = Object.keys(DIVISIONS)
@@ -198,7 +297,8 @@ const data = {
     unpushed: repos.filter((r) => r.ahead).length,
     behind: repos.filter((r) => r.behind).length,
     noRemote: repos.filter((r) => !r.upstream).length,
-    fetched: FETCH,
+    fetched: FETCH || GITHUB_MODE,
+    source: GITHUB_MODE ? "github" : "local",
     list: repos,
   },
   mirrors,

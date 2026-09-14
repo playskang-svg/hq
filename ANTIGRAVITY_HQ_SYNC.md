@@ -38,6 +38,7 @@
 - **공식 웹 주소**: https://adbles-hq-dashboard.playskang.workers.dev
 - **접속 방식**: 로그인이나 PIN 없이 바로 연다. 별도 커스텀 도메인은 연결하지 않는다.
 - **화면**: `/` 요약판(할일 진척·이월·저장소 상태) · `/dashboard` 전체 대시보드 · `/status.md` 원문
+- **GitHub 상시 에이전트**: `.github/workflows/hq-agent.yml`이 6시간마다 GitHub API로 현황을 스캔해 생성물을 커밋한다. Cloudflare 시크릿이 등록되어 있으면 Worker도 바로 재배포한다.
 - **검색엔진 색인 차단**: 모든 응답에 `X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex`, `/robots.txt`는 `Allow: /`.
   robots.txt로 크롤링을 막으면 크롤러가 본문과 `X-Robots-Tag`의 noindex 지시를 읽지 못해 주소만 검색 결과에 남을 수 있으므로 크롤링은 허용하고 색인만 차단한다.
 - **수동 재배포** (스캔 후 배포):

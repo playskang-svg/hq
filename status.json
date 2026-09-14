@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-09-13 09:00 KST",
-  "today": "2026-09-13",
+  "scannedAt": "2026-09-14 17:52 KST",
+  "today": "2026-09-14",
   "todo": {
     "done": 4,
     "doing": 0,
-    "todo": 7,
-    "carry": 6,
+    "todo": 6,
+    "carry": 7,
     "total": 17,
     "rate": 24,
     "byDivision": [
@@ -24,8 +24,8 @@
         "name": "사이트 제작",
         "done": 3,
         "doing": 0,
-        "todo": 6,
-        "carry": 4,
+        "todo": 5,
+        "carry": 5,
         "total": 13,
         "rate": 23
       },
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 5
+        "overdue": 6
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 5
+        "overdue": 6
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 5
+        "overdue": 6
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 4
+        "overdue": 5
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 2
+        "overdue": 3
       },
       {
         "line": 34,
@@ -93,18 +93,19 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 2
-      }
-    ],
-    "upcoming": [
+        "overdue": 3
+      },
       {
         "line": 38,
-        "status": "todo",
+        "status": "carry",
         "due": "2026-09-13",
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
-        "owner": "본인"
-      },
+        "owner": "본인",
+        "overdue": 1
+      }
+    ],
+    "upcoming": [
       {
         "line": 26,
         "status": "todo",
@@ -157,70 +158,15 @@
     "doingList": []
   },
   "repos": {
-    "total": 24,
-    "ok": 9,
-    "dirty": 11,
+    "total": 28,
+    "ok": 24,
+    "dirty": 3,
     "unpushed": 0,
-    "behind": 10,
-    "noRemote": 3,
+    "behind": 1,
+    "noRemote": 2,
     "fetched": true,
+    "source": "github",
     "list": [
-      {
-        "name": "Gajun",
-        "branch": "main",
-        "upstream": "origin/main",
-        "dirty": 0,
-        "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-12T22:25:47Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 35,
-        "issues": [],
-        "ok": true
-      },
-      {
-        "name": "Nutrifit",
-        "branch": "main",
-        "upstream": "origin/main",
-        "dirty": 3,
-        "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-13T08:05:56+09:00",
-        "lastCommitMsg": "fix(health): 건강블로그 상단에 제휴·수익 고지 추가 (#13)",
-        "commits7d": 45,
-        "issues": [
-          "미커밋 3"
-        ],
-        "ok": false
-      },
-      {
-        "name": "Tipspidea/sunmool",
-        "branch": "main",
-        "upstream": "origin/main",
-        "dirty": 3,
-        "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-13T08:11:05+09:00",
-        "lastCommitMsg": "feat: 대상×상품 조합 실측 기반 추석 선물 11편 발행",
-        "commits7d": 14,
-        "issues": [
-          "미커밋 3"
-        ],
-        "ok": false
-      },
-      {
-        "name": "Tipspidea/tipspedia_main",
-        "branch": "news-pet-lifeinfo-cross-link",
-        "upstream": "origin/news-pet-lifeinfo-cross-link",
-        "dirty": 0,
-        "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-13T08:40:57+09:00",
-        "lastCommitMsg": "feat(content): 생활정보 데스크에 펫피디아 연계 2편 추가",
-        "commits7d": 12,
-        "issues": [],
-        "ok": true
-      },
       {
         "name": "adbles",
         "branch": "main",
@@ -232,10 +178,10 @@
         "lastCommitMsg": "chore: publish due scheduled posts",
         "commits7d": 23,
         "issues": [
-          "미커밋 4",
-          "뒤처짐 4"
+          "GitHub API 접근 없음 · 이전 스냅샷"
         ],
-        "ok": false
+        "ok": false,
+        "source": "snapshot"
       },
       {
         "name": "adbles-agents",
@@ -243,14 +189,13 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 3,
-        "lastCommitAt": "2026-09-12T10:41:16Z",
-        "lastCommitMsg": "chore(signals): 함대 신호 갱신 2026-09-12T10:41Z",
-        "commits7d": 28,
-        "issues": [
-          "뒤처짐 3"
-        ],
-        "ok": false
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T06:56:41Z",
+        "lastCommitMsg": "feat: add shared continuity and fast-track skills",
+        "commits7d": 55,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "adbles-agents-registry",
@@ -262,24 +207,25 @@
         "lastCommitAt": "2026-09-10T23:05:24+09:00",
         "lastCommitMsg": "chore(registry): 원본 문서에 동기화 절차 기록 + 동기화 멱등화",
         "commits7d": 14,
-        "issues": [],
-        "ok": true
+        "issues": [
+          "GitHub API 접근 없음 · 이전 스냅샷"
+        ],
+        "ok": false,
+        "source": "snapshot"
       },
       {
-        "name": "batterycall",
+        "name": "baro-battery",
         "branch": "main",
-        "upstream": null,
-        "dirty": 3,
+        "upstream": "origin/main",
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-09T13:43:32+09:00",
-        "lastCommitMsg": "feat: add IndexNow verification key file",
-        "commits7d": 7,
-        "issues": [
-          "원격 없음",
-          "미커밋 3"
-        ],
-        "ok": false
+        "lastCommitAt": "2026-09-14T06:06:09Z",
+        "lastCommitMsg": "fix(navigation): 홈 배터리 정보 카드명 수정",
+        "commits7d": 12,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "bizhelp",
@@ -288,27 +234,40 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-12T19:15:11+09:00",
+        "lastCommitAt": "2026-09-12T10:15:11Z",
         "lastCommitMsg": "feat: 글 문맥에 맞는 유튜브 영상 임베드 (34/41개 글) (#11)",
         "commits7d": 12,
         "issues": [],
-        "ok": true
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "blogger-auto-post",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:14:41Z",
+        "lastCommitMsg": "ci: refresh Blogger workflow runtime",
+        "commits7d": 3,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "cheonan-noluga",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 11,
+        "dirty": 0,
         "ahead": 0,
-        "behind": 7,
-        "lastCommitAt": "2026-09-10T21:44:00Z",
-        "lastCommitMsg": "chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 13,
-        "issues": [
-          "미커밋 11",
-          "뒤처짐 7"
-        ],
-        "ok": false
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:19:03Z",
+        "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
+        "commits7d": 24,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "chonan-dongnamgu",
@@ -316,30 +275,41 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 8,
-        "lastCommitAt": "2026-09-10T23:30:58Z",
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:18:58Z",
         "lastCommitMsg": "chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 10,
-        "issues": [
-          "뒤처짐 8"
-        ],
-        "ok": false
+        "commits7d": 25,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "funnytest",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 3,
+        "dirty": 0,
         "ahead": 0,
-        "behind": 2,
-        "lastCommitAt": "2026-09-10T23:03:32+09:00",
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T05:07:33Z",
+        "lastCommitMsg": "chore(agents): 퍼니테스트 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 8,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "gajun-onesearch",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:19:29Z",
         "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
-        "commits7d": 4,
-        "issues": [
-          "미커밋 3",
-          "뒤처짐 2"
-        ],
-        "ok": false
+        "commits7d": 44,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "hq",
@@ -348,56 +318,54 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-12T21:03:13+09:00",
-        "lastCommitMsg": "chore(status): 스캔 2026-09-12 21:03",
-        "commits7d": 16,
+        "lastCommitAt": "2026-09-13T00:03:28Z",
+        "lastCommitMsg": "chore(status): 스캔 2026-09-13 09:03",
+        "commits7d": 17,
         "issues": [],
-        "ok": true
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "isatipsadbles",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 3,
+        "dirty": 0,
         "ahead": 0,
-        "behind": 4,
-        "lastCommitAt": "2026-09-12T18:53:20+09:00",
-        "lastCommitMsg": "feat(content): 커튼·블라인드 맞춤 설치 비용 글 발행 (#11)",
-        "commits7d": 28,
-        "issues": [
-          "미커밋 3",
-          "뒤처짐 4"
-        ],
-        "ok": false
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:43:29Z",
+        "lastCommitMsg": "chore(inventory): 이사팁스 되돌린 글 1건 막음 표시",
+        "commits7d": 36,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "japantravelsite",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 7,
+        "dirty": 0,
         "ahead": 0,
-        "behind": 6,
-        "lastCommitAt": "2026-09-10T23:32:43Z",
-        "lastCommitMsg": "chore(agents): 일본여행 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
-        "issues": [
-          "미커밋 7",
-          "뒤처짐 6"
-        ],
-        "ok": false
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:39:54Z",
+        "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
+        "commits7d": 30,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
-        "name": "jeakyung",
+        "name": "jeakyung-assets",
         "branch": "main",
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T13:47:53+09:00",
-        "lastCommitMsg": "fix(deploy): restore production Cloudflare account",
-        "commits7d": 16,
+        "lastCommitAt": "2026-09-14T08:20:29Z",
+        "lastCommitMsg": "fix: angle business card watermark diagonally",
+        "commits7d": 24,
         "issues": [],
-        "ok": true
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "keyword",
@@ -410,23 +378,24 @@
         "lastCommitMsg": "Initial commit from Create Next App",
         "commits7d": 1,
         "issues": [
-          "원격 없음",
-          "미커밋 13"
+          "GitHub API 접근 없음 · 이전 스냅샷"
         ],
-        "ok": false
+        "ok": false,
+        "source": "snapshot"
       },
       {
-        "name": "landingpage",
+        "name": "landing.bizhelp",
         "branch": "main",
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T10:53:26+09:00",
+        "lastCommitAt": "2026-09-11T01:53:26Z",
         "lastCommitMsg": "feat: migrate Bizhelp hosting to Firebase with scoped GitHub OIDC (#1)",
         "commits7d": 3,
         "issues": [],
-        "ok": true
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "newsiteplan",
@@ -439,41 +408,108 @@
         "lastCommitMsg": "docs: 사이트 개발 계획 문서 추가",
         "commits7d": 2,
         "issues": [
-          "원격 없음",
-          "미커밋 15"
+          "GitHub API 접근 없음 · 이전 스냅샷"
         ],
-        "ok": false
+        "ok": false,
+        "source": "snapshot"
       },
       {
-        "name": "pet.tipspidia",
+        "name": "nutrifit",
         "branch": "main",
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 17,
-        "lastCommitAt": "2026-09-10T22:48:42Z",
-        "lastCommitMsg": "chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 9,
-        "issues": [
-          "뒤처짐 17"
-        ],
-        "ok": false
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:19:54Z",
+        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 54,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
-        "name": "suriwiki",
+        "name": "pet-tipspedia",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 6,
+        "dirty": 0,
         "ahead": 0,
-        "behind": 4,
-        "lastCommitAt": "2026-09-10T23:43:10+09:00",
-        "lastCommitMsg": "리뉴얼 2~3단계: 네이비+골드 전환 · DB 없는 빌드 경로 · 모바일 탭 타깃 (#20)",
-        "commits7d": 18,
-        "issues": [
-          "미커밋 6",
-          "뒤처짐 4"
-        ],
-        "ok": false
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:18:37Z",
+        "lastCommitMsg": "chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 33,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "proshot",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-08-14T12:58:58Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "receipt",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-08-04T09:53:31Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "rsuri",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T05:33:56Z",
+        "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 24,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "sunmool",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T08:49:31Z",
+        "lastCommitMsg": "feat(nav): add Category Recommendations view mixing gajun and nutrifit content",
+        "commits7d": 16,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "teogisa",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T03:58:56Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "threads-agent",
@@ -482,11 +518,26 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T11:09:08+09:00",
+        "lastCommitAt": "2026-09-11T02:09:08Z",
         "lastCommitMsg": "fix: remove dashboard login screen (#3)",
         "commits7d": 4,
         "issues": [],
-        "ok": true
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "tipspedia",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-12T23:41:39Z",
+        "lastCommitMsg": "feat: 생활정보 데스크에 펫피디아 연계 2편 추가 (#6)",
+        "commits7d": 11,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "travelpromotion",
@@ -495,11 +546,12 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-13T07:43:19+09:00",
+        "lastCommitAt": "2026-09-12T22:43:19Z",
         "lastCommitMsg": "Merge pull request #16 from playskang-svg/feat/travelcoupon-tips-links",
         "commits7d": 24,
         "issues": [],
-        "ok": true
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "vpn",
@@ -507,14 +559,13 @@
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
-        "behind": 10,
-        "lastCommitAt": "2026-09-10T23:22:57Z",
+        "behind": 0,
+        "lastCommitAt": "2026-09-14T04:50:41Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 12,
-        "issues": [
-          "뒤처짐 10"
-        ],
-        "ok": false
+        "commits7d": 40,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       }
     ]
   },
