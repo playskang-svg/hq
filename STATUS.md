@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-14 17:55 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-14 18:10 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -41,38 +41,48 @@ pie showData
 - 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_
 - 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_
 
-## 저장소 — 12/28 정상
+## 저장소 — 24/28 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
-| sunmool | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 16 | 2026-09-14 feat(nav): add Category Recommendations view mixing gajun an |
-| adbles-agents | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 55 | 2026-09-14 feat: add shared continuity and fast-track skills |
-| funnytest | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 8 | 2026-09-14 chore(agents): 퍼니테스트 에이전트 상태 갱신 [skip ci] |
-| japantravelsite | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 30 | 2026-09-14 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
-| cheonan-noluga | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-14 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
-| chonan-dongnamgu | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 25 | 2026-09-14 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
-| pet-tipspedia | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 33 | 2026-09-14 chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci] |
-| tipspedia | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 11 | 2026-09-12 feat: 생활정보 데스크에 펫피디아 연계 2편 추가 (#6) |
-| travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-12 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
-| bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 12 | 2026-09-12 feat: 글 문맥에 맞는 유튜브 영상 임베드 (34/41개 글) (#11) |
-| threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
-| landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
 | adbles-agents-registry | feat/affiliate-registry | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 14 | 2026-09-10 chore(registry): 원본 문서에 동기화 절차 기록 + 동기화 멱등화 |
 | adbles | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 23 | 2026-09-10 chore: publish due scheduled posts |
 | newsiteplan | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 2 | 2026-09-08 docs: 사이트 개발 계획 문서 추가 |
 | keyword | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 1 | 2026-09-06 Initial commit from Create Next App |
-| hq | main | ✅ 정상 | 19 | 2026-09-14 fix(hq): support restricted Actions token |
+| adbles-agents | main | ✅ 정상 | 56 | 2026-09-14 feat(rules): 중앙 공통 에이전트 룰 구조 및 러너 동적 병합 지원 |
+| pet-tipspedia | main | ✅ 정상 | 34 | 2026-09-14 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
+| hq | main | ✅ 정상 | 20 | 2026-09-14 chore(status): GitHub 에이전트 자동 갱신 |
+| sunmool | main | ✅ 정상 | 16 | 2026-09-14 feat(nav): add Category Recommendations view mixing gajun an |
 | jeakyung-assets | main | ✅ 정상 | 24 | 2026-09-14 fix: angle business card watermark diagonally |
 | baro-battery | main | ✅ 정상 | 12 | 2026-09-14 fix(navigation): 홈 배터리 정보 카드명 수정 |
 | rsuri | main | ✅ 정상 | 24 | 2026-09-14 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| funnytest | main | ✅ 정상 | 8 | 2026-09-14 chore(agents): 퍼니테스트 에이전트 상태 갱신 [skip ci] |
 | vpn | main | ✅ 정상 | 40 | 2026-09-14 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | isatipsadbles | main | ✅ 정상 | 36 | 2026-09-14 chore(inventory): 이사팁스 되돌린 글 1건 막음 표시 |
+| japantravelsite | main | ✅ 정상 | 30 | 2026-09-14 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
 | nutrifit | main | ✅ 정상 | 54 | 2026-09-14 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
 | gajun-onesearch | main | ✅ 정상 | 44 | 2026-09-14 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
+| cheonan-noluga | main | ✅ 정상 | 24 | 2026-09-14 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
+| chonan-dongnamgu | main | ✅ 정상 | 25 | 2026-09-14 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
 | blogger-auto-post | main | ✅ 정상 | 3 | 2026-09-14 ci: refresh Blogger workflow runtime |
 | teogisa | main | ✅ 정상 | 0 | 2026-09-14  |
+| tipspedia | main | ✅ 정상 | 11 | 2026-09-12 feat: 생활정보 데스크에 펫피디아 연계 2편 추가 (#6) |
+| travelpromotion | main | ✅ 정상 | 24 | 2026-09-12 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
+| bizhelp | main | ✅ 정상 | 12 | 2026-09-12 feat: 글 문맥에 맞는 유튜브 영상 임베드 (34/41개 글) (#11) |
+| threads-agent | main | ✅ 정상 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
+| landing.bizhelp | main | ✅ 정상 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
 | proshot | main | ✅ 정상 | 0 | 2026-08-14  |
 | receipt | main | ✅ 정상 | 0 | 2026-08-04  |
+
+## 에이전트 매칭 및 동작 현황
+
+| 에이전트 | 플랫폼 | 상태 | 매칭 업무 |
+|---|---|---|---|
+| HQ 자동갱신 | GitHub Actions | 가동 | 저장소 스캔 · 현황 생성 · 자동 커밋 · Worker 배포 |
+| 애드블스 경영비서 | GitHub Copilot | 호출 대기 | 경영 질의 · TODO 관리 · 현황 해석 · PR 작성 |
+| Claude · Cowork | 경영·전략 | 기록 연결 | 사업 전략 · 경영보드 · 의사결정 · 조직 운영 |
+| Codex | 개발·배포 | 기록 연결 | 코드 구현 · 오류 진단 · 검증 · 프로덕션 배포 |
+| Antigravity | 로컬 실행·보고 | 동기화 | 로컬 작업 · 프로젝트 보고 · 상태 변경 · 보고 큐 |
 
 ## 에이전트 메모리 사본
 
