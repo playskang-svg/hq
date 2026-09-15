@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-15 06:52 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-15 13:59 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,14 +57,14 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 35 | 2026-09-14 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 25 | 2026-09-14 chore(status): GitHub 에이전트 자동 갱신 |
-| vpn | main | ✅ 정상 | 41 | 2026-09-14 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| rsuri | main | ✅ 정상 | 26 | 2026-09-14 Merge pull request #29 from playskang-svg/codex/ct-mod-v06 |
+| rsuri | main | ✅ 정상 | 31 | 2026-09-15 fix: add referrerPolicy='no-referrer' to img tags to fix Nav |
+| nutrifit | main | ✅ 정상 | 58 | 2026-09-15 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 17 | 2026-09-15 feat(blog): 그랜저·쏘나타 세대별 변천사 파노라마 포스팅 및 이미지·하이라이트 뷰어 추가 |
+| gajun-onesearch | main | ✅ 정상 | 47 | 2026-09-15 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 45 | 2026-09-14 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 36 | 2026-09-14 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 26 | 2026-09-14 chore(status): GitHub 에이전트 자동 갱신 |
 | jeakyung-assets | main | ✅ 정상 | 24 | 2026-09-14 fix: angle business card watermark diagonally |
-| baro-battery | main | ✅ 정상 | 12 | 2026-09-14 fix(navigation): 홈 배터리 정보 카드명 수정 |
-| nutrifit | main | ✅ 정상 | 54 | 2026-09-14 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 44 | 2026-09-14 ci(agents): 함대 워크플로·Codespace 운영관 배치 |
 | blogger-auto-post | main | ✅ 정상 | 3 | 2026-09-14 ci: refresh Blogger workflow runtime |
 | teogisa | main | ✅ 정상 | 0 | 2026-09-14  |
 | proshot | main | ✅ 정상 | 0 | 2026-08-14  |

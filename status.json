@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-15 06:52 KST",
+  "scannedAt": "2026-09-15 13:59 KST",
   "today": "2026-09-15",
   "todo": {
     "done": 4,
@@ -192,9 +192,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T06:06:09Z",
-        "lastCommitMsg": "fix(navigation): 홈 배터리 정보 카드명 수정",
-        "commits7d": 12,
+        "lastCommitAt": "2026-09-15T01:40:12Z",
+        "lastCommitMsg": "feat(blog): 그랜저·쏘나타 세대별 변천사 파노라마 포스팅 및 이미지·하이라이트 뷰어 추가",
+        "commits7d": 17,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -284,9 +284,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T04:19:29Z",
-        "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
-        "commits7d": 44,
+        "lastCommitAt": "2026-09-15T01:34:57Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 47,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -298,9 +298,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T18:05:45Z",
+        "lastCommitAt": "2026-09-14T21:52:46Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 25,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -312,9 +312,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T21:24:06Z",
+        "lastCommitAt": "2026-09-14T23:50:07Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 35,
+        "commits7d": 36,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -372,9 +372,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T04:19:54Z",
+        "lastCommitAt": "2026-09-15T01:52:55Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 54,
+        "commits7d": 58,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -430,9 +430,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T15:07:18Z",
-        "lastCommitMsg": "Merge pull request #29 from playskang-svg/codex/ct-mod-v06",
-        "commits7d": 26,
+        "lastCommitAt": "2026-09-15T02:10:12Z",
+        "lastCommitMsg": "fix: add referrerPolicy='no-referrer' to img tags to fix Naver hotlink protection",
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -522,9 +522,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T16:23:03Z",
+        "lastCommitAt": "2026-09-14T23:59:21Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 41,
+        "commits7d": 45,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -532,7 +532,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-15 06:52 KST",
+    "updatedAt": "2026-09-15 13:59 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -559,7 +559,7 @@
         "achievements": [
           "GitHub API로 12/24개 저장소 직접 확인",
           "할일 17건과 이월 9건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-15 06:52 KST"
+          "마지막 자동 현황 생성 2026-09-15 13:59 KST"
         ]
       },
       {
