@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-15 13:59 KST",
+  "scannedAt": "2026-09-15 18:01 KST",
   "today": "2026-09-15",
   "todo": {
     "done": 4,
@@ -160,14 +160,14 @@
     "doingList": []
   },
   "repos": {
-    "total": 24,
-    "ok": 12,
-    "dirty": 2,
-    "unpushed": 0,
-    "behind": 0,
+    "total": 25,
+    "ok": 0,
+    "dirty": 24,
+    "unpushed": 3,
+    "behind": 5,
     "noRemote": 0,
-    "fetched": true,
-    "source": "github",
+    "fetched": false,
+    "source": "local",
     "list": [
       {
         "name": "adbles-agents",
@@ -176,364 +176,386 @@
         "dirty": 1,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T09:05:20Z",
-        "lastCommitMsg": "feat(rules): 중앙 공통 에이전트 룰 구조 및 러너 동적 병합 지원",
-        "commits7d": 56,
+        "lastCommitAt": "2026-09-15T08:58:38Z",
+        "lastCommitMsg": "fix(ci): seo-auto-publish 권한 키를 statuses 로 정정",
+        "commits7d": 65,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
+      },
+      {
+        "name": "admin-autoposting",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 2,
+        "behind": 0,
+        "lastCommitAt": "2026-09-15T08:57:43Z",
+        "lastCommitMsg": "refactor(ui): 상태 용어를 types.ts 사전 하나로 통일",
+        "commits7d": 9,
+        "issues": [
+          "미푸시 2"
+        ],
+        "ok": false
       },
       {
         "name": "baro-battery",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
-        "ahead": 0,
+        "dirty": 1,
+        "ahead": 5,
         "behind": 0,
         "lastCommitAt": "2026-09-15T01:40:12Z",
         "lastCommitMsg": "feat(blog): 그랜저·쏘나타 세대별 변천사 파노라마 포스팅 및 이미지·하이라이트 뷰어 추가",
         "commits7d": 17,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "미커밋 1",
+          "미푸시 5"
+        ],
+        "ok": false
       },
       {
         "name": "bizhelp",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-14T09:11:18Z",
         "lastCommitMsg": "feat: 사업소개페이지 제작 링크 추가",
         "commits7d": 13,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "blogger-auto-post",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 4,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-14T04:14:41Z",
         "lastCommitMsg": "ci: refresh Blogger workflow runtime",
         "commits7d": 3,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "미커밋 4"
+        ],
+        "ok": false
       },
       {
         "name": "cheonan-noluga",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-14T04:19:03Z",
         "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
         "commits7d": 24,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "chonan-dongnamgu",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-14T04:18:58Z",
         "lastCommitMsg": "chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "funnytest",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-14T05:07:33Z",
         "lastCommitMsg": "chore(agents): 퍼니테스트 에이전트 상태 갱신 [skip ci]",
         "commits7d": 8,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "gajun-onesearch",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 3,
         "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-15T01:34:57Z",
+        "behind": 6,
+        "lastCommitAt": "2026-09-13T01:10:36Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 47,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "commits7d": 38,
+        "issues": [
+          "미커밋 3",
+          "뒤처짐 6"
+        ],
+        "ok": false
       },
       {
         "name": "hq",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 11,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T21:52:46Z",
-        "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 26,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "lastCommitAt": "2026-09-14T09:18:49Z",
+        "lastCommitMsg": "chore(docs): 공식 대시보드 URL workers.dev로 동기화",
+        "commits7d": 23,
+        "issues": [
+          "미커밋 11"
+        ],
+        "ok": false
       },
       {
         "name": "isatipsadbles",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 3,
         "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-14T23:50:07Z",
+        "behind": 11,
+        "lastCommitAt": "2026-09-13T00:30:23Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 36,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "commits7d": 22,
+        "issues": [
+          "미커밋 3",
+          "뒤처짐 11"
+        ],
+        "ok": false
       },
       {
         "name": "japantravelsite",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 11,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T04:39:54Z",
-        "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
-        "commits7d": 30,
+        "lastCommitAt": "2026-09-15T05:39:49Z",
+        "lastCommitMsg": "ci: fix statuses permission in seo-auto-publish workflow",
+        "commits7d": 35,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 11"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "jeakyung-assets",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 3,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-14T08:20:29Z",
         "lastCommitMsg": "fix: angle business card watermark diagonally",
-        "commits7d": 24,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "commits7d": 14,
+        "issues": [
+          "미커밋 3"
+        ],
+        "ok": false
       },
       {
         "name": "landing.bizhelp",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-11T10:53:26+09:00",
         "lastCommitMsg": "feat: migrate Bizhelp hosting to Firebase with scoped GitHub OIDC (#1)",
         "commits7d": 3,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "nutrifit",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 7,
         "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-15T01:52:55Z",
+        "behind": 7,
+        "lastCommitAt": "2026-09-13T01:23:32Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 58,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "commits7d": 47,
+        "issues": [
+          "미커밋 7",
+          "뒤처짐 7"
+        ],
+        "ok": false
       },
       {
         "name": "pet-tipspedia",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-14T04:18:37Z",
         "lastCommitMsg": "chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci]",
         "commits7d": 33,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "proshot",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 3,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-08-14T12:58:58Z",
-        "lastCommitMsg": null,
+        "lastCommitAt": "2026-08-14T21:58:33+09:00",
+        "lastCommitMsg": "feat: Remove payment feature, make downloads free",
         "commits7d": 0,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "미커밋 3"
+        ],
+        "ok": false
       },
       {
         "name": "receipt",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 3,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-08-04T09:53:31Z",
-        "lastCommitMsg": null,
+        "lastCommitAt": "2026-08-04T18:53:26+09:00",
+        "lastCommitMsg": "사이트 제목을 \"영수증 정리 도우미\"로 변경",
         "commits7d": 0,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "미커밋 3"
+        ],
+        "ok": false
       },
       {
         "name": "rsuri",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 2,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-15T02:10:12Z",
         "lastCommitMsg": "fix: add referrerPolicy='no-referrer' to img tags to fix Naver hotlink protection",
         "commits7d": 31,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "issues": [
+          "미커밋 2"
+        ],
+        "ok": false
       },
       {
         "name": "sunmool",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 2,
+        "dirty": 4,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-14T08:49:31Z",
         "lastCommitMsg": "feat(nav): add Category Recommendations view mixing gajun and nutrifit content",
         "commits7d": 16,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 4"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "teogisa",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
-        "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-14T03:58:56Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "dirty": 3,
+        "ahead": 122,
+        "behind": 13,
+        "lastCommitAt": "2026-09-14T15:43:20Z",
+        "lastCommitMsg": "fix: mobile UI/UX optimization for AdSense compliance",
+        "commits7d": 30,
+        "issues": [
+          "미커밋 3",
+          "미푸시 122",
+          "뒤처짐 13"
+        ],
+        "ok": false
       },
       {
         "name": "threads-agent",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-11T11:09:08+09:00",
         "lastCommitMsg": "fix: remove dashboard login screen (#3)",
         "commits7d": 4,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "tipspedia",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 1,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-13T08:41:39+09:00",
         "lastCommitMsg": "feat: 생활정보 데스크에 펫피디아 연계 2편 추가 (#6)",
         "commits7d": 11,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 1"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "travelpromotion",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 2,
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-13T07:43:19+09:00",
         "lastCommitMsg": "Merge pull request #16 from playskang-svg/feat/travelcoupon-tips-links",
         "commits7d": 24,
         "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
+          "미커밋 2"
         ],
-        "ok": false,
-        "source": "snapshot"
+        "ok": false
       },
       {
         "name": "vpn",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 0,
+        "dirty": 3,
         "ahead": 0,
-        "behind": 0,
-        "lastCommitAt": "2026-09-14T23:59:21Z",
-        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 45,
-        "issues": [],
-        "ok": true,
-        "source": "github"
+        "behind": 18,
+        "lastCommitAt": "2026-09-13T04:41:52Z",
+        "lastCommitMsg": "chore(inventory): VPN 되돌린 글 1건 막음 표시",
+        "commits7d": 22,
+        "issues": [
+          "미커밋 3",
+          "뒤처짐 18"
+        ],
+        "ok": false
       }
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-15 13:59 KST",
-    "active": 1,
+    "updatedAt": "2026-09-15 18:01 KST",
+    "active": 0,
     "callable": 1,
     "connected": 3,
     "list": [
@@ -541,8 +563,8 @@
         "id": "github-actions",
         "name": "HQ 자동갱신",
         "platform": "GitHub Actions",
-        "status": "active",
-        "statusLabel": "가동",
+        "status": "ready",
+        "statusLabel": "실행 대기",
         "summary": "경영 데이터를 주기적으로 스캔하고 GitHub와 라이브 보드를 같은 상태로 맞춥니다.",
         "matches": [
           "저장소 스캔",
@@ -557,9 +579,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 12/24개 저장소 직접 확인",
+          "GitHub API로 0/25개 저장소 직접 확인",
           "할일 17건과 이월 9건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-15 13:59 KST"
+          "마지막 자동 현황 생성 2026-09-15 18:01 KST"
         ]
       },
       {
@@ -684,5 +706,811 @@
       "latest": null
     }
   ],
-  "pendingReports": 0
+  "pendingReports": 0,
+  "business": {
+    "divisions": [
+      {
+        "id": "rev",
+        "code": "REV-01",
+        "name": "온라인 수익화",
+        "head": "수익환 (전략고문: 현빈)",
+        "revenue": 0,
+        "teams": [
+          {
+            "name": "이삿팁스팀",
+            "head": "수익환 (온라인수익본부장)",
+            "scope": "이사준비백서(isatips), 이삿팁스 5일 첫수익"
+          },
+          {
+            "name": "제휴사이트팀",
+            "head": "현빈 (전략고문·제휴전략가)",
+            "scope": "일본여행 제휴, VPN 제휴, 천안 숙소 3대 OTA 제휴"
+          },
+          {
+            "name": "크몽수익팀",
+            "head": "수익환 (온라인수익본부장)",
+            "scope": "크몽 랜딩페이지(P01), 디지털 상품/서비스 판매"
+          }
+        ],
+        "projects": [
+          {
+            "name": "천안 동남구 숙소·여행 포털",
+            "status": "진행",
+            "note": "소노벨 천안 아고다 딥링크 및 3대 OTA 가격비교 배포"
+          },
+          {
+            "name": "이사준비백서 (isatips)",
+            "status": "진행",
+            "note": "콘텐츠 사이트 운영 및 지식iN 자동 연동"
+          },
+          {
+            "name": "이삿팁스 5일 첫수익",
+            "status": "진행",
+            "note": ""
+          },
+          {
+            "name": "일본여행 제휴",
+            "status": "진행",
+            "note": "japan.noluga.com 17개 OTA 제휴링크 라이브"
+          },
+          {
+            "name": "VPN 제휴 사이트",
+            "status": "진행",
+            "note": "지식인 롱테일 콘텐츠 확장 중 — 총 72개 글·72페이지 라이브"
+          },
+          {
+            "name": "크몽 랜딩페이지 (P01)",
+            "status": "진행",
+            "note": "v2.1 등록 진행 중 — 오픈특가 선착순 20명, STANDARD 69k, 간편결제 옵션 반영"
+          }
+        ],
+        "byState": {
+          "진행": 6
+        },
+        "total": 6
+      },
+      {
+        "id": "site",
+        "code": "SITE-02",
+        "name": "사이트 제작 (adbles)",
+        "head": "배포영 (기술고문: 코다리)",
+        "revenue": 0,
+        "teams": [
+          {
+            "name": "허브운영팀",
+            "head": "배포영 (사이트제작본부장)",
+            "scope": "adbles.com 메인 허브 운영, Cloudflare/Vercel Edge 인프라"
+          },
+          {
+            "name": "웹구축사업팀",
+            "head": "코다리 (시니어 풀스택 엔지니어)",
+            "scope": "소상공인 AI 웹 구축, 로컬브릿지 AI(모두의창업)"
+          },
+          {
+            "name": "신사업개발팀",
+            "head": "코다리 (시니어 풀스택 엔지니어)",
+            "scope": "수리위키(battery), 천안 동남구 포털, newsiteplan 스캐폴딩"
+          }
+        ],
+        "projects": [
+          {
+            "name": "adbles.com 허브",
+            "status": "진행",
+            "note": "Vercel Edge 배포, EITC 반기신청 2편·SVG 12종 및 제휴링크 동기화"
+          },
+          {
+            "name": "천안 동남구 포털 (chonan-dongnamgu)",
+            "status": "진행",
+            "note": "Cloudflare Workers 배포 및 3대 OTA 가격비교"
+          },
+          {
+            "name": "소상공인 AI 웹 구축",
+            "status": "진행",
+            "note": ""
+          },
+          {
+            "name": "수리위키 (suriwiki.com)",
+            "status": "진행",
+            "note": "집수리 플랫폼 — Cloudflare Workers 프로덕션 배포 완료 (419개 pSEO 페이지 라이브)"
+          },
+          {
+            "name": "로컬브릿지 AI",
+            "status": "보류",
+            "note": "지원사업"
+          },
+          {
+            "name": "AI 자동화 에이전시",
+            "status": "보류",
+            "note": ""
+          },
+          {
+            "name": "테스트 콘텐츠 사이트",
+            "status": "보류",
+            "note": ""
+          }
+        ],
+        "byState": {
+          "진행": 4,
+          "보류": 3
+        },
+        "total": 7
+      },
+      {
+        "id": "con",
+        "code": "CON-03",
+        "name": "콘텐츠개발",
+        "head": "문맥현 (수석작가: 글단비)",
+        "revenue": 0,
+        "teams": [
+          {
+            "name": "이삿팁스콘텐츠팀",
+            "head": "글단비 (수석 카피라이터/작가)",
+            "scope": "이삿팁스 pSEO 롱테일 콘텐츠 제작, 지식iN 답변 연계"
+          },
+          {
+            "name": "신규콘텐츠팀",
+            "head": "문맥현 (콘텐츠개발본부장)",
+            "scope": "일본여행 숙소 가이드 큐, 천안 숙소 가이드, 아토 인스타 연재"
+          },
+          {
+            "name": "품질감수·미디어팀",
+            "head": "루나 (수석 에디터 & 사운드/미디어)",
+            "scope": "콘텐츠 품질 감수, 팩트체크, 미디어/BGM 에셋"
+          }
+        ],
+        "projects": [
+          {
+            "name": "이삿팁스 롱테일 콘텐츠 제작",
+            "status": "진행",
+            "note": "포장이사·견적비교·입주청소 등 지식iN 연동"
+          },
+          {
+            "name": "일본여행 콘텐츠 반자동화",
+            "status": "진행",
+            "note": "25편 가이드 라이브 및 신규 숙소 큐 확장"
+          },
+          {
+            "name": "아토 인스타 연재 콘텐츠",
+            "status": "보류",
+            "note": "반려견 아토 기반 연재 아이디어"
+          }
+        ],
+        "byState": {
+          "진행": 2,
+          "보류": 1
+        },
+        "total": 3
+      },
+      {
+        "id": "mkt",
+        "code": "MKT-04",
+        "name": "마케팅",
+        "head": "상위권 (트래픽팀장: 유입진)",
+        "revenue": 0,
+        "teams": [
+          {
+            "name": "트래픽·영상팀",
+            "head": "유입진 / 레오 (Head of YouTube)",
+            "scope": "유튜브 채널 영상 기획·제작, 트래픽 유입 견인"
+          },
+          {
+            "name": "SNS바이럴팀",
+            "head": "인스타 (Head of Instagram/Threads)",
+            "scope": "인스타그램 릴스/피드, 스레드 자동 포스팅"
+          },
+          {
+            "name": "비주얼디자인팀",
+            "head": "디자이너 (Lead Designer)",
+            "scope": "UI/UX 디자인 시스템, 브랜드 비주얼, 썸네일/카드뉴스"
+          },
+          {
+            "name": "검색성장팀",
+            "head": "상위권 (수석 리서처 Researcher)",
+            "scope": "구글/네이버 SEO 1위 노출, 키워드 발굴 엔진(keyword), 애드센스"
+          }
+        ],
+        "projects": [
+          {
+            "name": "스레드 자동 포스팅",
+            "status": "진행",
+            "note": "차박·반려견 주제, 반말톤, 하루 3~5건"
+          },
+          {
+            "name": "검색엔진 색인 자동화 (IndexNow)",
+            "status": "진행",
+            "note": "네이버 서치어드바이저·빙·구글 전 사이트 제출"
+          },
+          {
+            "name": "티스토리·블로그스팟 애드센스",
+            "status": "진행",
+            "note": ""
+          },
+          {
+            "name": "제휴 링크 관리",
+            "status": "진행",
+            "note": "A-factory 단일 소스 55개+ 제휴 링크 중앙 동기화"
+          }
+        ],
+        "byState": {
+          "진행": 4
+        },
+        "total": 4
+      },
+      {
+        "id": "log",
+        "code": "LOG-05",
+        "name": "재경물류",
+        "head": "재경지원팀장",
+        "revenue": 0,
+        "teams": [
+          {
+            "name": "재경지원팀",
+            "head": "재경팀",
+            "scope": "재경물류 사이트 운영, 안전보건 관리 대행, 재경닷컴/그룹웨어"
+          }
+        ],
+        "projects": [
+          {
+            "name": "재경물류 사이트 운영",
+            "status": "진행",
+            "note": "사이트 운영 + 안전·법률 업무 관리"
+          },
+          {
+            "name": "재경닷컴 / 그룹웨어",
+            "status": "진행",
+            "note": ""
+          }
+        ],
+        "byState": {
+          "진행": 2
+        },
+        "total": 2
+      }
+    ],
+    "projectTotal": 22,
+    "projectByState": {
+      "진행": 18,
+      "보류": 4
+    },
+    "teamTotal": 14,
+    "sites": [
+      {
+        "domain": "adbles.com",
+        "platform": "직접 호스팅 (Vercel)",
+        "division": "site",
+        "approval": "주의 필요",
+        "adsTxt": "승인됨",
+        "lastUpdated": "2026-09-07",
+        "note": "프로덕션 배포 완료 (Vercel Edge / Next.js 16, 30개 라우트 최적화, www 308 리다이렉트). 2026 근로장려금 반기신청 가이드 2편 및 인포그래픽 SVG 12종 머지 완료(56개 파일 3,528줄 커밋), 천안 숙박 제휴 링크 최신 동기화(12:02). 커스텀 도메인 Alias 연결·브랜드명 퇴직생활연구소 전환 실서비스 반영 확인(9/7). 애드센스는 \"정책 위반이 발견되었습니다\" 반려(구체 항목 미명시), 소유권 확인 통과, 검토 요청 횟수 소진 — 2026-09-16부터 재요청 가능"
+      },
+      {
+        "domain": "chonan-dongnamgu.noluga.com",
+        "platform": "Cloudflare Workers (커스텀 도메인)",
+        "division": "rev",
+        "approval": "승인됨",
+        "adsTxt": "해당 없음",
+        "lastUpdated": "2026-09-07",
+        "note": "천안 동남구 숙소·여행 포털 — 소노벨 천안 아고다 제휴 딥링크(3ha.in/r/687229) 연동, 여기어때·야놀자·아고다 3대 OTA 실시간 가격비교 및 카테고리 허브(stay.html) 구축 배포 완료"
+      },
+      {
+        "domain": "www.adbles.com",
+        "platform": "직접 호스팅 (Vercel)",
+        "division": "site",
+        "approval": "미확인",
+        "adsTxt": "미확인",
+        "lastUpdated": "2026-09-06",
+        "note": "adbles.com www 별칭"
+      },
+      {
+        "domain": "isatips.adbles.com",
+        "platform": "직접 호스팅 (Vercel)",
+        "division": "rev",
+        "approval": "미확인",
+        "adsTxt": "미확인",
+        "lastUpdated": "2026-09-07",
+        "note": "이사준비백서(isatips) — 콘텐츠 사이트. 네이버 지식iN 답변·자동 포스팅 에이전트 연동, IndexNow 색인 제출(네이버·빙) 적용"
+      },
+      {
+        "domain": "vpn.adbles.com",
+        "platform": "직접 호스팅 (Vercel)",
+        "division": "rev",
+        "approval": "미확인",
+        "adsTxt": "미확인",
+        "lastUpdated": "2026-09-07",
+        "note": "VPN 제휴 사이트 — 총 72개 URL sitemap.xml 통합·rss.xml 추가, robots.txt 네이버 Yeti 허용 및 IndexNow 제출 적용"
+      },
+      {
+        "domain": "myreceipt.adbles.com",
+        "platform": "직접 호스팅 (Vercel)",
+        "division": "site",
+        "approval": "미확인",
+        "adsTxt": "미확인",
+        "lastUpdated": "2026-09-06",
+        "note": "dev/adbles 코드베이스에서 확인 — 용도 확인 필요"
+      },
+      {
+        "domain": "proshot.adbles.com",
+        "platform": "직접 호스팅 (Vercel)",
+        "division": "site",
+        "approval": "미확인",
+        "adsTxt": "미확인",
+        "lastUpdated": "2026-09-06",
+        "note": "dev/adbles 코드베이스에서 확인 — 용도 확인 필요"
+      },
+      {
+        "domain": "spekers.co.kr",
+        "platform": "Tistory에 연결됨",
+        "division": "rev",
+        "approval": "준비 중",
+        "adsTxt": "찾을 수 없음",
+        "lastUpdated": "2026-08-29",
+        "note": ""
+      },
+      {
+        "domain": "noluga.com",
+        "platform": "Tistory에 연결됨",
+        "division": "rev",
+        "approval": "준비 중",
+        "adsTxt": "찾을 수 없음",
+        "lastUpdated": "2026-08-29",
+        "note": ""
+      },
+      {
+        "domain": "adbles-hq-dashboard.playskang.workers.dev",
+        "platform": "Cloudflare Workers (workers.dev)",
+        "division": "site",
+        "approval": "해당 없음 (사내)",
+        "adsTxt": "해당 없음",
+        "lastUpdated": "2026-09-11",
+        "note": "애드블스 경영본부 상시 웹 대시보드 (로그인 없이 바로 접속)"
+      },
+      {
+        "domain": "japan.noluga.com",
+        "platform": "Cloudflare Workers (독립 배포)",
+        "division": "rev",
+        "approval": "미확인",
+        "adsTxt": "미확인",
+        "lastUpdated": "2026-09-06",
+        "note": "일본여행 사이트 — 제휴링크 17개(아고다·클룩) 가이드 25편 연동 배포, 모바일 375px 반응형 실측 최적화(본문폭 92px→347px 복원, OTA 버튼 겹침 해결), 도쿄 지하철 패스 24시간권 랜딩 컴포넌트 제작, RSS·IndexNow·네이버 사이트 검증 적용(9/7)"
+      },
+      {
+        "domain": "atttrip.com",
+        "platform": "Blogger에 연결됨",
+        "division": "rev",
+        "approval": "준비 중",
+        "adsTxt": "승인됨",
+        "lastUpdated": "2026-08-29",
+        "note": ""
+      },
+      {
+        "domain": "jeakyung.com",
+        "platform": "직접 호스팅",
+        "division": "log",
+        "approval": "미확인",
+        "adsTxt": "미확인",
+        "lastUpdated": "2026-09-06",
+        "note": "재경물류/재경닷컴 그룹웨어 — dev 폴더에는 현재 없어 메모리 기록 기준으로 등록. 실제 배포 상태 재확인 필요"
+      },
+      {
+        "domain": "suriwiki.com",
+        "platform": "Cloudflare Workers (커스텀 도메인)",
+        "division": "site",
+        "approval": "승인됨",
+        "adsTxt": "해당 없음",
+        "lastUpdated": "2026-09-08",
+        "note": "수리위키(우리 동네 집수리) — Cloudflare Workers Static Assets 프로덕션 배포 완료 (200 OK), 419개 지역×키워드 pSEO 페이지 및 사이트 모음(/site) 라이브 운영 중"
+      },
+      {
+        "domain": "present.tipspedia.kr",
+        "platform": "Firebase Hosting (tipspedia-present)",
+        "division": "site",
+        "approval": "미신청 (tipspedia.kr 하위)",
+        "adsTxt": "해당 없음",
+        "lastUpdated": "2026-09-11",
+        "note": "선물저널(Gift Journal) — 관계·연령·예산·상황별 선물 추천 큐레이션. React+Vite, main 머지 → GitHub Actions가 Firebase Hosting 배포 후 도메인·커밋 검증. 라이브 200 확인(9/11)"
+      },
+      {
+        "domain": "bizhelp.kr",
+        "platform": "미개통 (DNS 없음)",
+        "division": "rev",
+        "approval": "준비 중",
+        "adsTxt": "해당 없음",
+        "lastUpdated": "2026-09-11",
+        "note": "루트 도메인은 DNS 미연결로 현재 접속 불가 — 실제 서비스는 하위 도메인 landing.bizhelp.kr에서 운영 중"
+      },
+      {
+        "domain": "landing.bizhelp.kr",
+        "platform": "Firebase Hosting (landing-bizhelp) · Cloudflare DNS",
+        "division": "rev",
+        "approval": "미확인",
+        "adsTxt": "해당 없음",
+        "lastUpdated": "2026-09-11",
+        "note": "비즈헬프 — 소상공인 랜딩페이지 제작 서비스(69,000/249,000/490,000원 패키지, 체크리스트→문자 문의). GitHub Actions → Firebase Hosting(landing-bizhelp) 자동 배포로 전환(GitHub OIDC), 배포 후 커밋 SHA 대조 검증(verify:live) 적용. 라이브 200 확인"
+      }
+    ],
+    "sitesByApproval": {
+      "주의 필요": 1,
+      "승인됨": 2,
+      "미확인": 8,
+      "준비 중": 4,
+      "해당 없음 (사내)": 1,
+      "미신청 (tipspedia.kr 하위)": 1
+    },
+    "sitesByDivision": {
+      "사이트 제작": 7,
+      "온라인 수익화": 9,
+      "재경물류": 1
+    },
+    "affiliates": [
+      {
+        "name": "텐핑",
+        "priority": "main",
+        "watchClosely": false,
+        "checkMethod": "브라우저 자동조회 시도",
+        "lastChecked": "",
+        "memo": ""
+      },
+      {
+        "name": "쿠팡파트너스",
+        "priority": "main",
+        "watchClosely": true,
+        "checkMethod": "수동 확인 필요 (자동조회 차단됨)",
+        "lastChecked": "",
+        "memo": "집중 모니터링 대상"
+      },
+      {
+        "name": "LinkPrice Affiliate Center (링크프라이스)",
+        "priority": "main",
+        "watchClosely": false,
+        "checkMethod": "브라우저 자동조회 시도",
+        "lastChecked": "",
+        "memo": ""
+      },
+      {
+        "name": "애드릭스 (CPA·CPS·CPC 제휴마케팅)",
+        "priority": "main",
+        "watchClosely": false,
+        "checkMethod": "브라우저 자동조회 시도",
+        "lastChecked": "",
+        "memo": ""
+      },
+      {
+        "name": "디비센스",
+        "priority": "main",
+        "watchClosely": false,
+        "checkMethod": "브라우저 자동조회 시도",
+        "lastChecked": "",
+        "memo": ""
+      },
+      {
+        "name": "디비디비딥",
+        "priority": "main",
+        "watchClosely": false,
+        "checkMethod": "브라우저 자동조회 시도",
+        "lastChecked": "",
+        "memo": "가입 목록에 2건 표시됨 — 계정 통합 여부 확인 필요"
+      },
+      {
+        "name": "GamsGo",
+        "priority": "sub",
+        "watchClosely": false,
+        "checkMethod": "수동 확인",
+        "lastChecked": "",
+        "memo": ""
+      },
+      {
+        "name": "NordVPN affiliates",
+        "priority": "sub",
+        "watchClosely": false,
+        "checkMethod": "수동 확인",
+        "lastChecked": "",
+        "memo": "VPN 제휴 사이트(vpn-affiliate-site)와 연결"
+      },
+      {
+        "name": "세시간전",
+        "priority": "sub",
+        "watchClosely": false,
+        "checkMethod": "수동 확인",
+        "lastChecked": "",
+        "memo": ""
+      },
+      {
+        "name": "디비팩토리",
+        "priority": "sub",
+        "watchClosely": false,
+        "checkMethod": "수동 확인",
+        "lastChecked": "",
+        "memo": ""
+      },
+      {
+        "name": "뉴스픽 파트너스",
+        "priority": "sub",
+        "watchClosely": false,
+        "checkMethod": "수동 확인",
+        "lastChecked": "",
+        "memo": ""
+      },
+      {
+        "name": "트립닷컴 파트너스 플랫폼",
+        "priority": "sub",
+        "watchClosely": false,
+        "checkMethod": "수동 확인",
+        "lastChecked": "",
+        "memo": "카카오계정으로 가입 · 일본여행 제휴(japan-travel-affiliate)와 연결"
+      },
+      {
+        "name": "Awin (부킹닷컴 제휴)",
+        "priority": "sub",
+        "watchClosely": false,
+        "checkMethod": "수동 확인",
+        "lastChecked": "",
+        "memo": "가입 계정 정보는 별도 보관"
+      }
+    ],
+    "devProjects": [
+      {
+        "folder": "수리위키 개발",
+        "division": "site",
+        "note": "수리위키 플랫폼 개발/운영"
+      },
+      {
+        "folder": "재경사이트 개발/운영",
+        "division": "log",
+        "note": "재경물류/그룹웨어 사이트 개발·운영"
+      },
+      {
+        "folder": "애드블스 개발",
+        "division": "site",
+        "note": "adbles.com 허브 — Vercel 프로덕션 배포 완료(200 OK). TypeScript 타입 에러(slug_prefix_map) 수정, 커스텀 도메인 Alias 연결, 브랜드명 퇴직생활연구소 전환 반영, IndexNow 자동 제출 스크립트 추가"
+      },
+      {
+        "folder": "12.keyword tree vpn (pSEO 이사업체)",
+        "division": "con",
+        "note": "이사업체 pSEO 키워드트리 콘텐츠"
+      },
+      {
+        "folder": "isatipsadbles",
+        "division": "con",
+        "note": "이사준비백서 — 네이버 지식iN 답변·자동 포스팅 에이전트(jisikin) 구축 및 병합(#2~#4), IndexNow 색인 제출 적용"
+      },
+      {
+        "folder": "jeakyung-assets",
+        "division": "log",
+        "note": "HL홀딩스 안전보건 평가자료"
+      },
+      {
+        "folder": "vpn",
+        "division": "rev",
+        "note": "VPN 제휴사이트 — 지식인 롱테일 리서치 20개 포스팅 배포(PR #51~54), 총 72개 URL sitemap.xml 통합·rss.xml 추가, 네이버 Yeti 허용 및 IndexNow 제출 스크립트 적용"
+      },
+      {
+        "folder": "teogisa",
+        "division": "",
+        "note": "용도 확인 필요"
+      },
+      {
+        "folder": "battery",
+        "division": "site",
+        "note": "배터리 정보 사이트 — battery.suriwiki.com (수리위키 연계), Cloudflare Workers 배포"
+      },
+      {
+        "folder": "japantravelsite",
+        "division": "rev",
+        "note": "일본여행 사이트 — 제휴링크 17개 통합 배포, 모바일 375px 실측 최적화, 도쿄 지하철 패스 24시간권 랜딩 컴포넌트(TokyoPassLanding.tsx) 제작(tsc 통과), RSS·IndexNow·네이버 사이트 검증 적용"
+      },
+      {
+        "folder": "keyword",
+        "division": "con",
+        "note": "키워드 발굴 엔진 — 네이버/구글 롱테일 키워드 자동 발굴, 일본여행 100선 및 롱테일 키워드 추출 파이프라인 가동"
+      },
+      {
+        "folder": "newsiteplan",
+        "division": "site",
+        "note": "신규 사이트 스캐폴딩 플랫폼 — 기획 PRD 생성 및 보일러플레이트 자동 생성 엔진"
+      },
+      {
+        "folder": "chonan-dongnamgu",
+        "division": "rev",
+        "note": "천안 동남구 포털 — Cloudflare Workers 배포(chonan-dongnamgu.noluga.com), 소노벨 천안 아고다 제휴 딥링크 및 3대 OTA 가격비교 연동, sitemap.xml 색인 대응"
+      },
+      {
+        "folder": "landingpage",
+        "division": "rev",
+        "note": "비즈헬프 랜딩페이지(landing.bizhelp.kr) — 체크리스트→문자 문의 자동 생성, 320~1440px 반응형 검증. 호스팅을 Cloudflare Workers에서 Firebase Hosting(landing-bizhelp)으로 이전, GitHub Actions·OIDC 자동 배포 및 커밋 대조 검증(verify:live) 적용"
+      }
+    ],
+    "logs": [
+      {
+        "id": "s66",
+        "date": "2026-09-11",
+        "division": "site",
+        "important": true,
+        "text": "[site] 선물저널(present.tipspedia.kr) 론칭 — Firebase Hosting 전용 사이트 tipspedia-present, main 머지 → GitHub Actions 자동 배포·도메인 검증 (저장소 playskang-svg/sunmool)"
+      },
+      {
+        "id": "s74",
+        "date": "2026-09-11",
+        "division": "con",
+        "important": true,
+        "text": "[개발현황 스캔] 팁스피디아(tipspedia.kr) 초기 구성 — 정적 뉴스룸 엔진·정책 페이지, 첫 발행 10편(다섯 데스크 각 2편) + 꿀팁 인사이트 부제·애드센스 심사용 황금키워드 10편 (#1·#2)"
+      },
+      {
+        "id": "s75",
+        "date": "2026-09-11",
+        "division": "site",
+        "text": "[개발현황 스캔] 경영본부 관찰 허브 가동 — ~/dev/hq 비공개 저장소(playskang-svg/hq) 연동, 전 저장소·메모리 스캔 요약판, workers.dev에서 로그인 없이 열람"
+      },
+      {
+        "id": "s76",
+        "date": "2026-09-11",
+        "division": "site",
+        "text": "[개발현황 스캔] 수리위키 — 참고 스킨(차곡길) 레이아웃 전면 전환, 키워드 그룹으로 사이트 구조 교체, 실제 현장 사진 적용 (#22·#23)"
+      },
+      {
+        "id": "s77",
+        "date": "2026-09-11",
+        "division": "rev",
+        "text": "[개발현황 스캔] 선물저널 — 검증된 쿠팡 상품 연결, Firebase 배포 후 운영 도메인 검증 (#1·#2)"
+      },
+      {
+        "id": "s78",
+        "date": "2026-09-11",
+        "division": "rev",
+        "text": "[개발현황 스캔] travelpromotion — 사이트명 변경·여행 주제 메뉴·국가/도시 디렉터리 허브·트래블쿠폰 메뉴, 여행 백과 SEO/GEO 최적화 (#9~#15)"
+      },
+      {
+        "id": "s79",
+        "date": "2026-09-11",
+        "division": "mkt",
+        "text": "[개발현황 스캔] threads-agent — Firebase 스레드 자동화 대시보드·가드 큐 구축, 로그인 화면 제거 (#1~#3)"
+      },
+      {
+        "id": "s80",
+        "date": "2026-09-11",
+        "division": "site",
+        "text": "[개발현황 스캔] landingpage — Bizhelp 랜딩 호스팅을 Firebase로 이전(GitHub OIDC), Actions 배포·커밋 검증"
+      },
+      {
+        "id": "s71",
+        "date": "2026-09-10",
+        "division": "site",
+        "text": "[개발현황 스캔] 함대 자동화(adbles-agents) — 11개 사이트 저장소에 함대 워크플로·Codespace 운영관 배치, affkey·crosslink 배선. 제휴링크 중앙 레지스트리 구축, API 없이 요금제로 발행하는 대기열·재고 구조로 전환"
+      },
+      {
+        "id": "s72",
+        "date": "2026-09-10",
+        "division": "site",
+        "text": "[개발현황 스캔] 수리위키 리뉴얼 1~3단계 — 관리자 페이지 제거(콘텐츠는 저장소 파일로), 네이비+골드 디자인 토큰, DB 없는 빌드 경로, 모바일 탭 타깃 44px (#19·#20)"
+      },
+      {
+        "id": "s73",
+        "date": "2026-09-10",
+        "division": "site",
+        "text": "[개발현황 스캔] 뉴트리핏 — Cloudflare Workers 자동 배포, RSS 자동탐지·robots 피드 등록, 서치콘솔·서치어드바이저 소유 확인 (#5·#6)"
+      },
+      {
+        "id": "s67",
+        "date": "2026-09-09",
+        "division": "site",
+        "text": "[개발현황 스캔] 가전비교연구소(gajun.kr) — 가전 상식 22편(평균 1,180→2,259자)·가이드 31편·정책 페이지·ads.txt로 애드센스 승인 요건 작업"
+      },
+      {
+        "id": "s68",
+        "date": "2026-09-09",
+        "division": "site",
+        "text": "[개발현황 스캔] 뉴트리핏 — 애드센스 승인 요건(정책 페이지·홈 사전렌더·글 12편), 소유 확인 메타·ads.txt 연결"
+      },
+      {
+        "id": "s69",
+        "date": "2026-09-09",
+        "division": "site",
+        "text": "[개발현황 스캔] 배터리콜(batterycall.kr) — 제조사/차종 2단 선택·대구 지역 모듈화·차량 제원 출처 연결, RSS·IndexNow·네이버/구글 사이트 검증 추가"
+      },
+      {
+        "id": "s70",
+        "date": "2026-09-09",
+        "division": "site",
+        "text": "[개발현황 스캔] adbles.com — 바이브 코딩 1인 창업 부트캠프 시리즈 15편 추가, 예약 발행 뒤 프로덕션 배포 단계 추가"
+      },
+      {
+        "id": "s64",
+        "date": "2026-09-08",
+        "division": "rev",
+        "important": true,
+        "text": "[rev 수익환] 크몽 랜딩페이지 서비스(P01) v2.1 등록 진행 중 — 오픈특가 선착순 20명, STANDARD 69k, 간편결제 옵션 추가"
+      },
+      {
+        "id": "s65",
+        "date": "2026-09-08",
+        "division": "site",
+        "important": true,
+        "text": "[site 배포영/코다리] suriwiki.com(수리위키) rsuri 최신 main 기반 dev/suriwiki 환경 구축 및 Cloudflare Workers 프로덕션 배포 완료 (419개 pSEO 페이지, 405개 사이트맵 URL 정상 서빙)"
+      },
+      {
+        "id": "s54",
+        "date": "2026-09-07",
+        "division": "site",
+        "important": true,
+        "text": "adbles.com 커스텀 도메인 Vercel 검증·Alias 연결 완료. 브랜드명 퇴직생활연구소 전환이 실서비스에 반영된 것을 확인."
+      },
+      {
+        "id": "s55",
+        "date": "2026-09-07",
+        "division": "site",
+        "important": true,
+        "text": "[개발현황 스캔] 색인 확대 작업 일괄 확인 — isatipsadbles·vpn·japantravelsite·adbles 4개 저장소에 IndexNow 자동 제출 스크립트, RSS 피드, 네이버 서치어드바이저 사이트 검증을 추가한 커밋 확인."
+      },
+      {
+        "id": "s56",
+        "date": "2026-09-07",
+        "division": "con",
+        "text": "isatipsadbles — 네이버 지식iN 답변·자동 포스팅 에이전트(jisikin) 구축 및 병합(#2~#4). 지역 오탐 제거·정보 밀도 어휘 확장까지 반영."
+      },
+      {
+        "id": "s57",
+        "date": "2026-09-07",
+        "division": "rev",
+        "text": "vpn.adbles.com — 전체 72개 URL을 sitemap.xml로 통합하고 rss.xml 추가, robots.txt에 네이버 검색로봇(Yeti) 명시적 허용."
+      },
+      {
+        "id": "s58",
+        "date": "2026-09-07",
+        "division": "site",
+        "text": "adbles — 제휴 링크 동기화 파이프라인 3개 구성요소 커밋(11:21). 이 커밋으로 adbles 미커밋 변경이 24건에서 4건으로 줄었다."
+      },
+      {
+        "id": "s59",
+        "date": "2026-09-07",
+        "division": "site",
+        "text": "경영본부 대시보드 검색엔진 색인 차단 적용 — 전 응답 X-Robots-Tag noindex, robots.txt는 크롤링 허용."
+      },
+      {
+        "id": "s60",
+        "date": "2026-09-07",
+        "division": "rev",
+        "important": true,
+        "text": "[rev 수익환/현빈] 천안 동남구 숙소 포털(chonan-dongnamgu.noluga.com) 아고다(Agoda) 제휴 딥링크(3ha.in/r/687229) 발급 및 3대 OTA(여기어때·야놀자·아고다) 실시간 가격비교 배포 완료"
+      },
+      {
+        "id": "s61",
+        "date": "2026-09-07",
+        "division": "site",
+        "important": true,
+        "text": "[site 배포영/코다리] adbles.com 2026 근로장려금 반기신청 가이드 2편 및 인포그래픽 SVG 12종 머지 완료(56개 파일 3,528줄 커밋), 천안 숙박 제휴 링크 동기화"
+      },
+      {
+        "id": "s62",
+        "date": "2026-09-07",
+        "division": "con",
+        "important": true,
+        "text": "[con 문맥현/글단비] isatipsadbles 네이버 지식iN 자동 답변 & 포스팅 에이전트(jisikin) 구축 완료 — 질문 수집·답변 작성·문서 매칭·포스팅 파이프라인 가동"
+      },
+      {
+        "id": "s63",
+        "date": "2026-09-07",
+        "division": "site",
+        "important": true,
+        "text": "[조직도 개편] 10대 AI 에이전트 매트릭스 조직도 동기화 — 5대 본부 산하 팀별 담당 에이전트(수익환, 현빈, 배포영, 코다리, 문맥현, 글단비, 루나, 상위권, 레오, 인스타, 디자이너) 배치 완료"
+      },
+      {
+        "id": "s44",
+        "date": "2026-09-06",
+        "division": "rev",
+        "text": "이삿팁스 5일 첫수익 목표 마감일 (Day 5)."
+      },
+      {
+        "id": "s45",
+        "date": "2026-09-06",
+        "division": "site",
+        "text": "로컬브릿지 AI(모두의창업 로컬트랙) 제출자료 v3 개정 완료 — 이삿팁스에 이미 배포된 천안 34개 페이지를 준비도·지역가치 핵심 증거로 전면 배치."
+      },
+      {
+        "id": "s46",
+        "date": "2026-09-06",
+        "division": "site",
+        "text": "isatips.adbles.com 사이트맵 1,081개 URL 확인. 천안 페이지 34개(시·구 3 / 동남구 17 / 서북구 14). GSC·네이버 서치어드바이저 색인 등록 완료 확인."
+      }
+    ],
+    "logTotal": 41
+  }
 }

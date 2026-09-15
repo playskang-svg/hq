@@ -6,3 +6,4 @@ node_modules/
 .agents/
 .DS_Store
 dist/
+hq-seed.json

@@ -11,6 +11,8 @@ import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { extractSeed } from "./extract-seed.mjs";
+import { renderHtml } from "./render-summary.mjs";
 
 const HQ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEV = path.resolve(HQ, "..");
@@ -409,6 +411,91 @@ const mirrors = mirror();
 const reports = pendingReports();
 const agents = buildAgentStatus(repos, mirrors, reports);
 
+// ── 사업 데이터 집계 ───────────────────────────────────
+// 사업부·사이트·제휴·개발 목록의 정본은 hq-dashboard.html의 defaultData()다.
+// 대표페이지가 차트로 그릴 수 있도록 여기서 세어 둔다.
+const PROJ_STATES = ["진행", "대기", "완료", "보류"];
+
+function business() {
+  let seed;
+  try {
+    seed = extractSeed();
+  } catch (err) {
+    console.warn(`[scan] 사업 데이터를 읽지 못해 대표페이지에서 생략합니다 — ${err.message}`);
+    return null;
+  }
+
+  const norm = (v) => (PROJ_STATES.includes(v) ? v : "기타");
+
+  const divisions = seed.divisions.map((dv) => {
+    const byState = {};
+    dv.projects.forEach((p) => {
+      const k = norm(p.status);
+      byState[k] = (byState[k] || 0) + 1;
+    });
+    return {
+      id: dv.id,
+      code: dv.code,
+      name: dv.name,
+      head: dv.head,
+      revenue: dv.revenue || 0,
+      teams: dv.teams.map((tm) => ({ name: tm.name, head: tm.head, scope: tm.scope })),
+      projects: dv.projects.map((p) => ({ name: p.name, status: norm(p.status), note: p.note || "" })),
+      byState,
+      total: dv.projects.length,
+    };
+  });
+
+  const countBy = (list, pick) =>
+    list.reduce((acc, x) => {
+      const k = pick(x) || "미확인";
+      acc[k] = (acc[k] || 0) + 1;
+      return acc;
+    }, {});
+
+  const sites = seed.sites.map((st) => ({
+    domain: st.domain,
+    platform: st.platform,
+    division: st.division || "",
+    approval: st.approval || "미확인",
+    adsTxt: st.adsTxt || "미확인",
+    lastUpdated: st.lastUpdated || "",
+    note: st.note || "",
+  }));
+
+  const logs = [...seed.logs]
+    .filter((l) => l.date)
+    .sort((a, b) => b.date.localeCompare(a.date));
+
+  return {
+    divisions,
+    projectTotal: divisions.reduce((n, dv) => n + dv.total, 0),
+    projectByState: divisions.reduce((acc, dv) => {
+      Object.entries(dv.byState).forEach(([k, v]) => (acc[k] = (acc[k] || 0) + v));
+      return acc;
+    }, {}),
+    teamTotal: divisions.reduce((n, dv) => n + dv.teams.length, 0),
+    sites,
+    sitesByApproval: countBy(sites, (x) => x.approval),
+    sitesByDivision: countBy(sites, (x) => DIVISIONS[x.division] || "미분류"),
+    affiliates: seed.affiliates.map((a) => ({
+      name: a.name,
+      priority: a.priority || "",
+      watchClosely: !!a.watchClosely,
+      checkMethod: a.checkMethod || "",
+      lastChecked: a.lastChecked || "",
+      memo: a.memo || a.revenueNote || "",
+    })),
+    devProjects: seed.devProjects.map((p) => ({
+      folder: p.folder,
+      division: p.division || "",
+      note: p.note || "",
+    })),
+    logs: logs.slice(0, 30),
+    logTotal: logs.length,
+  };
+}
+
 const data = {
   scannedAt: stamp + " KST",
   today: todayISO,
@@ -427,11 +514,12 @@ const data = {
   agents,
   mirrors,
   pendingReports: reports,
+  business: business(),
 };
 
 fs.writeFileSync(path.join(HQ, "status.json"), JSON.stringify(data, null, 2) + "\n");
 fs.writeFileSync(path.join(HQ, "STATUS.md"), renderMarkdown(data));
-fs.writeFileSync(path.join(HQ, "summary.html"), renderHtml(data));
+fs.writeFileSync(path.join(HQ, "summary.html"), renderHtml(data, DIVISIONS));
 
 const t = data.todo;
 console.log(`[scan] ${data.scannedAt} · 할일 ${t.total}건 완료율 ${t.rate}% (이월 ${t.carry}) · 저장소 ${data.repos.ok}/${data.repos.total} 정상 · 메모리 ${mirrors.map((m) => `${m.label} ${m.files}`).join(", ")}`);
@@ -472,293 +560,4 @@ function renderMarkdown(d) {
   L.push("", "ChatGPT 앱의 저장된 메모리는 OpenAI 서버에만 있어 여기 들어오지 않는다.", "");
   if (d.pendingReports) L.push(`안티그래비티 미처리 보고 ${d.pendingReports}건 — \`antigravity-hq-updates.json\``, "");
   return L.join("\n");
-}
-
-// ── summary.html (workers.dev 첫 화면) ─────────────────
-function esc(s) {
-  return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-}
-
-function renderHtml(d) {
-  const t = d.todo;
-  const S = [
-    ["done", "완료", "✓"],
-    ["doing", "진행", "◐"],
-    ["todo", "대기", "○"],
-    ["carry", "이월", "↻"],
-  ];
-  const pct = (n, tot) => (tot ? Math.round((n / tot) * 100) : 0);
-  const seg = (x, tot) =>
-    S.filter(([k]) => x[k])
-      .map(([k, label]) => `<span class="seg s-${k}" style="flex:${x[k]}" data-tip="${label} ${x[k]}건 · ${pct(x[k], tot)}%"></span>`)
-      .join("");
-  const R = 54;
-  const C = 2 * Math.PI * R;
-  const ring = t.total ? (t.done / t.total) * C : 0;
-  const dd = (iso) => (iso ? `${Number(iso.slice(5, 7))}/${Number(iso.slice(8, 10))}` : "");
-  const item = (x, extra = "") => `<li><span class="ico i-${x.status}" aria-hidden="true">${S.find(([k]) => k === x.status)[2]}</span><span class="due">${dd(x.due)}</span><span class="txt">${esc(x.text)}${x.owner ? ` <em>@${esc(x.owner)}</em>` : ""}</span><span class="tag">${esc(DIVISIONS[x.div])}</span>${extra}</li>`;
-  const badRepos = d.repos.list.filter((r) => !r.ok).sort((a, b) => b.issues.length - a.issues.length);
-  const agentDetailsJson = JSON.stringify(d.agents.list).replace(/</g, "\\u003c");
-
-  return `<!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-<title>경영본부 요약판</title>
-<style>
-  :root {
-    --bg: #14171c; --panel: #1b1f26; --line: #2a2f38; --text: #e9eaec; --dim: #8b93a1; --amber: #e8a33d;
-    --done: #0ca30c; --doing: #3987e5; --todo: #6b7280; --carry: #d03b3b;
-    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --sans: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif;
-    color-scheme: dark;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 var(--sans); padding-inline: 16px; }
-  .wrap { max-width: 760px; margin: 0 auto; padding-block: 20px 64px; }
-  header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
-  .mark { font: 700 12px var(--mono); color: var(--amber); border: 1px solid var(--amber); border-radius: 4px; padding: 3px 6px; }
-  h1 { font-size: 18px; margin: 0; }
-  .sub { color: var(--dim); font-size: 12px; margin: 2px 0 0; }
-  header nav { margin-left: auto; display: flex; gap: 8px; }
-  header nav a { color: var(--dim); font-size: 12px; text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
-  header nav a.primary { color: var(--amber); border-color: var(--amber); }
-  section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
-  h2 { font-size: 14px; margin: 0 0 12px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-  h2 small { color: var(--dim); font-weight: 400; font-size: 12px; }
-  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
-  .ring { position: relative; width: 132px; height: 132px; flex-shrink: 0; }
-  .ring svg { transform: rotate(-90deg); }
-  .ring .val { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-  .ring .val b { font: 700 30px var(--sans); font-variant-numeric: tabular-nums; }
-  .ring .val span { color: var(--dim); font-size: 11.5px; }
-  .tiles { flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; min-width: 240px; }
-  .tile { border: 1px solid var(--line); border-radius: 10px; padding: 10px 8px; text-align: center; }
-  .tile b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
-  .tile span { color: var(--dim); font-size: 11.5px; }
-  .tile .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; vertical-align: 1px; }
-  .stack { display: flex; gap: 2px; height: 14px; border-radius: 4px; overflow: hidden; background: var(--line); }
-  .stack.big { height: 18px; margin-top: 16px; }
-  .seg { min-width: 4px; cursor: default; }
-  .seg:first-child { border-radius: 4px 0 0 4px; } .seg:last-child { border-radius: 0 4px 4px 0; } .seg:only-child { border-radius: 4px; }
-  .s-done { background: var(--done); } .s-doing { background: var(--doing); } .s-todo { background: var(--todo); } .s-carry { background: var(--carry); }
-  .legend { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 8px; color: var(--dim); font-size: 12px; }
-  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
-  .div-row { display: grid; grid-template-columns: 92px 1fr 88px; gap: 10px; align-items: center; padding: 7px 0; border-top: 1px solid var(--line); }
-  .div-row:first-of-type { border-top: 0; }
-  .div-row .n { font-size: 13px; font-weight: 600; }
-  .div-row .c { text-align: right; font: 12px var(--mono); color: var(--dim); font-variant-numeric: tabular-nums; }
-  .div-row .c b { color: var(--text); font-weight: 600; }
-  ul.list { list-style: none; margin: 0; padding: 0; }
-  ul.list li { display: flex; gap: 8px; align-items: baseline; padding: 8px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
-  ul.list li:first-child { border-top: 0; }
-  .ico { width: 16px; text-align: center; flex-shrink: 0; font-weight: 700; }
-  .i-done { color: var(--done); } .i-doing { color: var(--doing); } .i-todo { color: var(--dim); } .i-carry { color: var(--carry); }
-  .due { font: 12px var(--mono); color: var(--dim); width: 38px; flex-shrink: 0; font-variant-numeric: tabular-nums; }
-  .txt { flex: 1; min-width: 0; } .txt em { color: var(--dim); font-style: normal; font-size: 12px; }
-  .tag { font: 10.5px var(--mono); color: var(--dim); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; flex-shrink: 0; white-space: nowrap; }
-  .late { font: 11px var(--mono); color: var(--text); border: 1px solid var(--carry); border-radius: 4px; padding: 1px 6px; flex-shrink: 0; white-space: nowrap; }
-  .empty { color: var(--dim); font-size: 13px; }
-  .repo-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 10px; }
-  .repo-list li .txt { font-family: var(--mono); font-size: 12.5px; }
-  .agent-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
-  .agent-metric { border: 1px solid var(--line); border-radius: 9px; padding: 9px 10px; background: var(--bg); }
-  .agent-metric b { display: block; font: 700 18px var(--mono); }
-  .agent-metric span { color: var(--dim); font-size: 11px; }
-  .agent-flow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; align-items: center; gap: 6px; margin-bottom: 14px; }
-  .flow-node { min-width: 0; text-align: center; background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 7px 5px; font-size: 11px; color: var(--dim); }
-  .flow-node b { display: block; color: var(--text); font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .flow-arrow { color: var(--amber); font: 700 13px var(--mono); }
-  .agent-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .agent-card { appearance: none; width: 100%; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 11px; text-align: left; cursor: pointer; font: inherit; transition: border-color .15s, transform .15s, background .15s; }
-  .agent-card:hover { border-color: var(--amber); background: #171b21; transform: translateY(-1px); }
-  .agent-card:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
-  .agent-card-head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
-  .agent-name { display: block; font-weight: 700; font-size: 13px; }
-  .agent-platform { display: block; color: var(--dim); font: 10.5px var(--mono); margin-top: 1px; }
-  .agent-status { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); border-radius: 999px; padding: 2px 7px; color: var(--dim); font-size: 10.5px; white-space: nowrap; }
-  .agent-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--todo); }
-  .agent-status[data-status="active"]::before { background: var(--done); box-shadow: 0 0 0 3px rgba(12,163,12,.12); }
-  .agent-status[data-status="ready"]::before { background: var(--doing); }
-  .agent-status[data-status="connected"]::before { background: var(--amber); }
-  .agent-status[data-status="busy"]::before { background: var(--carry); }
-  .agent-match { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 9px; }
-  .agent-match span, .modal-chip { color: var(--dim); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; font-size: 10px; }
-  .agent-more { color: var(--amber); font-size: 10.5px; margin-top: 8px; display: block; }
-  dialog.agent-modal { width: min(560px, calc(100vw - 24px)); max-height: calc(100vh - 32px); color: var(--text); background: var(--panel); border: 1px solid #3a414d; border-radius: 14px; padding: 0; box-shadow: 0 24px 80px rgba(0,0,0,.55); }
-  dialog.agent-modal::backdrop { background: rgba(5,7,10,.76); backdrop-filter: blur(3px); }
-  .modal-inner { padding: 18px; }
-  .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; padding-bottom: 13px; border-bottom: 1px solid var(--line); }
-  .modal-title { margin: 0; font-size: 17px; }
-  .modal-sub { color: var(--dim); font: 11px var(--mono); margin-top: 3px; }
-  .modal-close { color: var(--dim); background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 5px 9px; cursor: pointer; }
-  .modal-summary { color: var(--dim); margin: 13px 0; }
-  .modal-chips { display: flex; flex-wrap: wrap; gap: 5px; }
-  .modal-block { margin-top: 16px; }
-  .modal-block h3 { margin: 0 0 7px; font-size: 12px; color: var(--amber); }
-  .modal-block ul { margin: 0; padding-left: 18px; }
-  .modal-block li { margin: 5px 0; color: var(--text); font-size: 12.5px; }
-  .foot { color: var(--dim); font-size: 12px; line-height: 1.7; }
-  .foot code { font-family: var(--mono); color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; }
-  #tip { position: fixed; pointer-events: none; background: #0e1014; border: 1px solid var(--line); color: var(--text); font-size: 12px; padding: 5px 9px; border-radius: 6px; opacity: 0; transition: opacity .1s; z-index: 10; }
-  @media (max-width: 520px) {
-    .tiles, .repo-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .agent-grid { grid-template-columns: 1fr; }
-    .agent-flow { grid-template-columns: 1fr; }
-    .flow-arrow { transform: rotate(90deg); justify-self: center; }
-    .ring { margin: 0 auto; }
-    .div-row { grid-template-columns: 76px 1fr 72px; }
-    ul.list li { flex-wrap: wrap; row-gap: 4px; }
-    ul.list li .txt { flex-basis: calc(100% - 70px); }
-    ul.list li .txt + .tag { margin-left: 62px; }
-    ul.repo-list li { flex-wrap: nowrap; }
-    ul.repo-list li .txt { flex-basis: auto; }
-    ul.repo-list li .txt + .tag { margin-left: 0; }
-  }
-  .txt em { white-space: nowrap; }
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <span class="mark">HQ</span>
-    <div><h1>경영본부 요약판</h1><p class="sub">스캔 ${esc(d.scannedAt)} · 오늘 ${esc(d.today)}</p></div>
-    <nav><a class="primary" href="/dashboard">전체 대시보드 →</a><a href="/links">사이트 바로가기</a></nav>
-  </header>
-
-  <section aria-label="할일 진척">
-    <h2>할일 진척 <small>TODO.md · ${t.total}건</small></h2>
-    <div class="hero">
-      <div class="ring" role="img" aria-label="완료율 ${t.rate}%">
-        <svg width="132" height="132" viewBox="0 0 132 132">
-          <circle cx="66" cy="66" r="${R}" fill="none" stroke="var(--line)" stroke-width="12"/>
-          ${ring ? `<circle cx="66" cy="66" r="${R}" fill="none" stroke="var(--done)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${ring.toFixed(1)} ${C.toFixed(1)}"/>` : ""}
-        </svg>
-        <div class="val"><b>${t.rate}%</b><span>완료 ${t.done}/${t.total}</span></div>
-      </div>
-      <div class="tiles">
-        ${S.map(([k, label]) => `<div class="tile"><b>${t[k]}</b><span><i class="dot s-${k}"></i>${label}</span></div>`).join("")}
-      </div>
-    </div>
-    ${t.total ? `<div class="stack big" role="img" aria-label="${S.map(([k, l]) => `${l} ${t[k]}건`).join(", ")}">${seg(t, t.total)}</div>` : ""}
-    <div class="legend">${S.map(([k, label]) => `<span><i class="s-${k}"></i>${label} ${pct(t[k], t.total)}%</span>`).join("")}</div>
-  </section>
-
-  <section aria-label="본부별 진행">
-    <h2>본부별 진행 <small>완료 / 전체</small></h2>
-    ${t.byDivision.length ? t.byDivision.map((x) => `<div class="div-row"><span class="n">${esc(x.name)}</span><div class="stack" role="img" aria-label="${esc(x.name)} 완료 ${x.done}/${x.total}">${seg(x, x.total)}</div><span class="c"><b>${x.rate}%</b> ${x.done}/${x.total}</span></div>`).join("") : `<p class="empty">TODO.md에 할일이 없습니다.</p>`}
-  </section>
-
-  <section aria-label="이월">
-    <h2><span><span class="i-carry">↻</span> 이월 — 다음으로 넘길 일</span><small>${t.carryList.length}건</small></h2>
-    ${t.carryList.length ? `<ul class="list">${t.carryList.map((x) => item(x, x.overdue ? `<span class="late">${x.overdue}일 지남</span>` : `<span class="late">넘김</span>`)).join("")}</ul>` : `<p class="empty">밀린 일이 없습니다.</p>`}
-  </section>
-
-  <section aria-label="저장소 상태">
-    <h2>저장소 상태 <small>${d.repos.source === "github" ? "GitHub" : "~/dev"} ${d.repos.total}개${d.repos.fetched ? "" : " · fetch 없이 계산"}</small></h2>
-    <div class="repo-tiles">
-      <div class="tile"><b>${d.repos.ok}</b><span><span class="i-done">✓</span> 정상</span></div>
-      <div class="tile"><b>${d.repos.dirty}</b><span>미커밋</span></div>
-      <div class="tile"><b>${d.repos.unpushed}</b><span>미푸시</span></div>
-      <div class="tile"><b>${d.repos.noRemote}</b><span>원격 없음</span></div>
-    </div>
-    ${badRepos.length ? `<ul class="list repo-list">${badRepos.map((r) => `<li><span class="ico i-carry" aria-hidden="true">!</span><span class="txt">${esc(r.name)}</span><span class="tag">${esc(r.issues.join(" · "))}</span></li>`).join("")}</ul>` : `<p class="empty">모든 저장소가 커밋·푸시돼 있습니다.</p>`}
-  </section>
-
-  <section aria-label="에이전트 매칭과 동작 현황">
-    <h2>에이전트 매칭과 동작 현황 <small>${d.agents.list.length}개 주체 · ${esc(d.agents.updatedAt)}</small></h2>
-    <div class="agent-overview">
-      <div class="agent-metric"><b>${d.agents.active}</b><span>자동 가동</span></div>
-      <div class="agent-metric"><b>${d.agents.callable}</b><span>웹 호출형</span></div>
-      <div class="agent-metric"><b>${d.agents.connected}</b><span>기록 연결</span></div>
-    </div>
-    <div class="agent-flow" role="img" aria-label="GitHub 웹 요청에서 경영비서, 자동갱신, 라이브 경영보드로 이어지는 작업 흐름">
-      <div class="flow-node"><b>GitHub 웹</b>질문·변경 요청</div><span class="flow-arrow">→</span>
-      <div class="flow-node"><b>경영비서</b>TODO·PR 매칭</div><span class="flow-arrow">→</span>
-      <div class="flow-node"><b>자동갱신</b>스캔·검증·배포</div><span class="flow-arrow">→</span>
-      <div class="flow-node"><b>LIVE</b>경영보드 반영</div>
-    </div>
-    <div class="agent-grid">
-      ${d.agents.list.map((a) => `<button type="button" class="agent-card" data-agent-id="${esc(a.id)}" aria-label="${esc(a.name)} 규칙과 성과 보기"><span class="agent-card-head"><span><span class="agent-name">${esc(a.name)}</span><span class="agent-platform">${esc(a.platform)}</span></span><span class="agent-status" data-status="${esc(a.status)}">${esc(a.statusLabel)}</span></span><span class="agent-match">${a.matches.map((m) => `<span>${esc(m)}</span>`).join("")}</span><span class="agent-more">수행 규칙·성과 보기 →</span></button>`).join("")}
-    </div>
-  </section>
-
-  <section aria-label="다가오는 7일">
-    <h2>다가오는 7일 <small>${t.upcoming.length}건</small></h2>
-    ${t.upcoming.length ? `<ul class="list">${t.upcoming.map((x) => item(x)).join("")}</ul>` : `<p class="empty">7일 안에 기한인 일이 없습니다.</p>`}
-${t.doingList.length ? `    <h2 style="margin-top:14px">그 밖에 진행 중 <small>${t.doingList.length}건</small></h2><ul class="list">${t.doingList.map((x) => item(x)).join("")}</ul>` : ""}
-  </section>
-
-  <section aria-label="메모리 사본" class="foot">
-    <h2 style="color:var(--text)">에이전트 메모리 사본 <small>mirror/</small></h2>
-    ${d.mirrors.map((m) => `${esc(m.label)} ${m.files}개 (${esc(m.latest || "-")})`).join(" · ")}<br>
-    ChatGPT 앱의 저장된 메모리는 OpenAI 서버에만 있어 포함되지 않습니다.${d.pendingReports ? `<br>안티그래비티 미처리 보고 ${d.pendingReports}건` : ""}
-  </section>
-
-  <p class="foot">할일 추가·완료는 <code>~/dev/hq/TODO.md</code>에서 합니다 — <code>[ ]</code> 대기 · <code>[~]</code> 진행 · <code>[x]</code> 완료 · <code>[&gt;]</code> 넘김. 폰에서는 GitHub 앱으로 고치면 다음 스캔에 반영됩니다.</p>
-</div>
-<div id="tip" role="tooltip"></div>
-<dialog class="agent-modal" id="agentModal" aria-labelledby="agentModalTitle">
-  <div class="modal-inner">
-    <div class="modal-head">
-      <div><h2 class="modal-title" id="agentModalTitle">에이전트 상세</h2><div class="modal-sub" id="agentModalPlatform"></div></div>
-      <button type="button" class="modal-close" id="agentModalClose">닫기</button>
-    </div>
-    <p class="modal-summary" id="agentModalSummary"></p>
-    <div class="modal-chips" id="agentModalMatches"></div>
-    <div class="modal-block"><h3>수행 규칙</h3><ul id="agentModalRules"></ul></div>
-    <div class="modal-block"><h3>최근 성과</h3><ul id="agentModalAchievements"></ul></div>
-  </div>
-</dialog>
-<script>
-  const tip = document.getElementById("tip");
-  document.querySelectorAll("[data-tip]").forEach((el) => {
-    el.addEventListener("pointermove", (e) => {
-      tip.textContent = el.dataset.tip;
-      tip.style.left = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px";
-      tip.style.top = e.clientY - 34 + "px";
-      tip.style.opacity = 1;
-    });
-    el.addEventListener("pointerleave", () => (tip.style.opacity = 0));
-  });
-
-  const agentDetails = ${agentDetailsJson};
-  const agentModal = document.getElementById("agentModal");
-  const fillList = (id, items) => {
-    const list = document.getElementById(id);
-    list.replaceChildren(...items.map((text) => {
-      const li = document.createElement("li");
-      li.textContent = text;
-      return li;
-    }));
-  };
-  document.querySelectorAll("[data-agent-id]").forEach((card) => {
-    card.addEventListener("click", () => {
-      const agent = agentDetails.find((item) => item.id === card.dataset.agentId);
-      if (!agent) return;
-      document.getElementById("agentModalTitle").textContent = agent.name;
-      document.getElementById("agentModalPlatform").textContent = agent.platform + " · " + agent.statusLabel;
-      document.getElementById("agentModalSummary").textContent = agent.summary;
-      const matches = document.getElementById("agentModalMatches");
-      matches.replaceChildren(...agent.matches.map((text) => {
-        const chip = document.createElement("span");
-        chip.className = "modal-chip";
-        chip.textContent = text;
-        return chip;
-      }));
-      fillList("agentModalRules", agent.rules);
-      fillList("agentModalAchievements", agent.achievements);
-      agentModal.showModal();
-    });
-  });
-  document.getElementById("agentModalClose").addEventListener("click", () => agentModal.close());
-  agentModal.addEventListener("click", (event) => {
-    if (event.target === agentModal) agentModal.close();
-  });
-</script>
-</body>
-</html>
-`;
 }

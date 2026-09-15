@@ -7,7 +7,8 @@
     "sync": "sh scripts/sync.sh",
     "deploy": "git pull --rebase --autostash --quiet && node scripts/scan.mjs && wrangler deploy",
     "watch": "node watch-and-deploy.js",
-    "dev": "wrangler dev"
+    "dev": "wrangler dev",
+    "start": "node server.mjs"
   },
   "devDependencies": {
     "wrangler": "^3.114.0"

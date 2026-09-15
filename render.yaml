@@ -1,0 +1,18 @@
+# Render Blueprint — 경영본부 보드.
+# 스캔은 로컬과 GitHub Actions에서만 돌린다. Render는 저장소에 커밋된
+# summary.html·status.json을 인증 뒤에서 보여주기만 한다.
+services:
+  - type: web
+    name: adbles-hq
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.mjs
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: HQ_USER
+        sync: false
+      - key: HQ_PASS
+        sync: false
