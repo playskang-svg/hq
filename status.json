@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-16 02:04 KST",
+  "scannedAt": "2026-09-16 06:25 KST",
   "today": "2026-09-16",
   "todo": {
     "done": 4,
@@ -299,9 +299,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T15:17:51Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 52,
+        "lastCommitAt": "2026-09-15T17:26:52Z",
+        "lastCommitMsg": "feat(content): goldkey 신규 키워드 10편 추가 (가습기·정수기·청소기·식기세척기·김치냉장고·TV) (#12)",
+        "commits7d": 55,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -313,9 +313,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T11:51:00Z",
+        "lastCommitAt": "2026-09-15T17:04:37Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 31,
+        "commits7d": 32,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -327,9 +327,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T09:25:37Z",
-        "lastCommitMsg": "chore(inventory): 이사팁스 재고 추가 — 타일보수제, 깨진 타일과 들뜬 타일에 같은 걸 쓰면 안 되는 이유",
-        "commits7d": 39,
+        "lastCommitAt": "2026-09-15T20:51:32Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 41,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -547,7 +547,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-16 02:04 KST",
+    "updatedAt": "2026-09-16 06:25 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -574,7 +574,7 @@
         "achievements": [
           "GitHub API로 13/25개 저장소 직접 확인",
           "할일 17건과 이월 10건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-16 02:04 KST"
+          "마지막 자동 현황 생성 2026-09-16 06:25 KST"
         ]
       },
       {
