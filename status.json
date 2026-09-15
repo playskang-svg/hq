@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-15 18:02 KST",
+  "scannedAt": "2026-09-15 20:50 KST",
   "today": "2026-09-15",
   "todo": {
     "done": 4,
@@ -192,9 +192,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T08:41:57Z",
-        "lastCommitMsg": "feat: Hide published items from default queue, add Quick Generate/Delete to Dashboard, remove confusing Flowchart",
-        "commits7d": 7,
+        "lastCommitAt": "2026-09-15T10:44:55Z",
+        "lastCommitMsg": "chore: trigger redeploy (latest commit)",
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -206,9 +206,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T01:40:12Z",
-        "lastCommitMsg": "feat(blog): 그랜저·쏘나타 세대별 변천사 파노라마 포스팅 및 이미지·하이라이트 뷰어 추가",
-        "commits7d": 17,
+        "lastCommitAt": "2026-09-15T09:27:40Z",
+        "lastCommitMsg": "chore(inventory): 배터리콜 재고 추가 — AGM배터리가격, 일반 배터리로 바꾸면 더 드는 경우가 있습니다",
+        "commits7d": 20,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -298,9 +298,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T01:34:57Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 47,
+        "lastCommitAt": "2026-09-15T09:33:27Z",
+        "lastCommitMsg": "chore(inventory): 가전비교연구소 재고 추가 — 가정용 빔프로젝터, 거실에서 낮에도 보려면 몇 안시가 필요할까?",
+        "commits7d": 51,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -312,9 +312,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T09:02:19Z",
-        "lastCommitMsg": "chore(status): 대표페이지 재생성",
-        "commits7d": 29,
+        "lastCommitAt": "2026-09-15T09:02:31Z",
+        "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
+        "commits7d": 30,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -326,9 +326,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T23:50:07Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 36,
+        "lastCommitAt": "2026-09-15T09:25:37Z",
+        "lastCommitMsg": "chore(inventory): 이사팁스 재고 추가 — 타일보수제, 깨진 타일과 들뜬 타일에 같은 걸 쓰면 안 되는 이유",
+        "commits7d": 39,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -358,7 +358,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-14T08:20:29Z",
         "lastCommitMsg": "fix: angle business card watermark diagonally",
-        "commits7d": 14,
+        "commits7d": 13,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -386,9 +386,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T01:52:55Z",
-        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 58,
+        "lastCommitAt": "2026-09-15T09:27:09Z",
+        "lastCommitMsg": "chore(inventory): 뉴트리핏 재고 추가 — 오메가3와 비타민D, 같이 먹어도 되는지부터 확인합니다",
+        "commits7d": 59,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -536,9 +536,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T23:59:21Z",
-        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 45,
+        "lastCommitAt": "2026-09-15T09:23:03Z",
+        "lastCommitMsg": "chore(inventory): VPN 재고 추가 — 유튜브 VPN, 지역 제한·화질 저하·요금 우회는 서로 다른 문제입니다",
+        "commits7d": 48,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -546,7 +546,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-15 18:02 KST",
+    "updatedAt": "2026-09-15 20:50 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -573,7 +573,7 @@
         "achievements": [
           "GitHub API로 13/25개 저장소 직접 확인",
           "할일 17건과 이월 9건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-15 18:02 KST"
+          "마지막 자동 현황 생성 2026-09-15 20:50 KST"
         ]
       },
       {

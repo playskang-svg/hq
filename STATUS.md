@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-15 18:02 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-15 20:50 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,15 +57,15 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| hq | main | ✅ 정상 | 29 | 2026-09-15 chore(status): 대표페이지 재생성 |
-| admin-autoposting | main | ✅ 정상 | 7 | 2026-09-15 feat: Hide published items from default queue, add Quick Gen |
+| admin-autoposting | main | ✅ 정상 | 9 | 2026-09-15 chore: trigger redeploy (latest commit) |
+| gajun-onesearch | main | ✅ 정상 | 51 | 2026-09-15 chore(inventory): 가전비교연구소 재고 추가 — 가정용 빔프로젝터, 거실에서 낮에도 보려면 몇  |
+| baro-battery | main | ✅ 정상 | 20 | 2026-09-15 chore(inventory): 배터리콜 재고 추가 — AGM배터리가격, 일반 배터리로 바꾸면 더 드는 경우 |
+| nutrifit | main | ✅ 정상 | 59 | 2026-09-15 chore(inventory): 뉴트리핏 재고 추가 — 오메가3와 비타민D, 같이 먹어도 되는지부터 확인합니 |
+| isatipsadbles | main | ✅ 정상 | 39 | 2026-09-15 chore(inventory): 이사팁스 재고 추가 — 타일보수제, 깨진 타일과 들뜬 타일에 같은 걸 쓰면  |
+| vpn | main | ✅ 정상 | 48 | 2026-09-15 chore(inventory): VPN 재고 추가 — 유튜브 VPN, 지역 제한·화질 저하·요금 우회는 서로 |
+| hq | main | ✅ 정상 | 30 | 2026-09-15 chore(status): GitHub 에이전트 자동 갱신 |
 | rsuri | main | ✅ 정상 | 32 | 2026-09-15 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| nutrifit | main | ✅ 정상 | 58 | 2026-09-15 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 17 | 2026-09-15 feat(blog): 그랜저·쏘나타 세대별 변천사 파노라마 포스팅 및 이미지·하이라이트 뷰어 추가 |
-| gajun-onesearch | main | ✅ 정상 | 47 | 2026-09-15 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 45 | 2026-09-14 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 36 | 2026-09-14 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| jeakyung-assets | main | ✅ 정상 | 14 | 2026-09-14 fix: angle business card watermark diagonally |
+| jeakyung-assets | main | ✅ 정상 | 13 | 2026-09-14 fix: angle business card watermark diagonally |
 | blogger-auto-post | main | ✅ 정상 | 3 | 2026-09-14 ci: refresh Blogger workflow runtime |
 | teogisa | main | ✅ 정상 | 0 | 2026-09-14  |
 | proshot | main | ✅ 정상 | 0 | 2026-08-14  |
