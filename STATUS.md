@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-15 18:01 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-15 18:02 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -45,13 +45,13 @@ pie showData
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
+| hq | main | ⚠️ 미푸시 1 | 28 | 2026-09-15 feat(hq): 요약판을 시각화 대표페이지로 통합하고 Render 배포 추가 |
 | adbles-agents | main | ⚠️ 미커밋 1 | 65 | 2026-09-15 fix(ci): seo-auto-publish 권한 키를 statuses 로 정정 |
 | admin-autoposting | main | ⚠️ 미푸시 2 | 9 | 2026-09-15 refactor(ui): 상태 용어를 types.ts 사전 하나로 통일 |
 | japantravelsite | main | ⚠️ 미커밋 11 | 35 | 2026-09-15 ci: fix statuses permission in seo-auto-publish workflow |
 | rsuri | main | ⚠️ 미커밋 2 | 31 | 2026-09-15 fix: add referrerPolicy='no-referrer' to img tags to fix Nav |
 | baro-battery | main | ⚠️ 미커밋 1, 미푸시 5 | 17 | 2026-09-15 feat(blog): 그랜저·쏘나타 세대별 변천사 파노라마 포스팅 및 이미지·하이라이트 뷰어 추가 |
 | teogisa | main | ⚠️ 미커밋 3, 미푸시 122, 뒤처짐 13 | 30 | 2026-09-14 fix: mobile UI/UX optimization for AdSense compliance |
-| hq | main | ⚠️ 미커밋 11 | 23 | 2026-09-14 chore(docs): 공식 대시보드 URL workers.dev로 동기화 |
 | bizhelp | main | ⚠️ 미커밋 1 | 13 | 2026-09-14 feat: 사업소개페이지 제작 링크 추가 |
 | sunmool | main | ⚠️ 미커밋 4 | 16 | 2026-09-14 feat(nav): add Category Recommendations view mixing gajun an |
 | jeakyung-assets | main | ⚠️ 미커밋 3 | 14 | 2026-09-14 fix: angle business card watermark diagonally |

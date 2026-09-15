@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-15 18:01 KST",
+  "scannedAt": "2026-09-15 18:02 KST",
   "today": "2026-09-15",
   "todo": {
     "done": 4,
@@ -162,8 +162,8 @@
   "repos": {
     "total": 25,
     "ok": 0,
-    "dirty": 24,
-    "unpushed": 3,
+    "dirty": 23,
+    "unpushed": 4,
     "behind": 5,
     "noRemote": 0,
     "fetched": false,
@@ -310,14 +310,14 @@
         "name": "hq",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 11,
-        "ahead": 0,
+        "dirty": 0,
+        "ahead": 1,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T09:18:49Z",
-        "lastCommitMsg": "chore(docs): 공식 대시보드 URL workers.dev로 동기화",
-        "commits7d": 23,
+        "lastCommitAt": "2026-09-15T09:02:10Z",
+        "lastCommitMsg": "feat(hq): 요약판을 시각화 대표페이지로 통합하고 Render 배포 추가",
+        "commits7d": 28,
         "issues": [
-          "미커밋 11"
+          "미푸시 1"
         ],
         "ok": false
       },
@@ -554,7 +554,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-15 18:01 KST",
+    "updatedAt": "2026-09-15 18:02 KST",
     "active": 0,
     "callable": 1,
     "connected": 3,
@@ -581,7 +581,7 @@
         "achievements": [
           "GitHub API로 0/25개 저장소 직접 확인",
           "할일 17건과 이월 9건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-15 18:01 KST"
+          "마지막 자동 현황 생성 2026-09-15 18:02 KST"
         ]
       },
       {
