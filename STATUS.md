@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-17 02:04 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-17 06:22 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,11 +57,11 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| isatipsadbles | main | ✅ 정상 | 45 | 2026-09-16 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 36 | 2026-09-16 chore(status): GitHub 에이전트 자동 갱신 |
 | baro-battery | main | ✅ 정상 | 28 | 2026-09-16 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | vpn | main | ✅ 정상 | 65 | 2026-09-16 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | rsuri | main | ✅ 정상 | 34 | 2026-09-16 Add SEO content optimizer custom agent |
-| hq | main | ✅ 정상 | 35 | 2026-09-16 chore(status): GitHub 에이전트 자동 갱신 |
-| isatipsadbles | main | ✅ 정상 | 43 | 2026-09-16 fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#18) |
 | nutrifit | main | ✅ 정상 | 48 | 2026-09-16 fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#18) |
 | gajun-onesearch | main | ✅ 정상 | 47 | 2026-09-16 fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#17) |
 | jeakyung-assets | main | ✅ 정상 | 14 | 2026-09-16 fix: 게시글 발행 시 본문 이미지가 활성화되지 않던 진짜 원인 수정 (#108) |
