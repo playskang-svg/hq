@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-16 13:54 KST",
+  "scannedAt": "2026-09-16 20:43 KST",
   "today": "2026-09-16",
   "todo": {
     "done": 4,
@@ -207,9 +207,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T00:50:02Z",
-        "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 24,
+        "lastCommitAt": "2026-09-16T09:24:36Z",
+        "lastCommitMsg": "fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#5)",
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -299,9 +299,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T02:09:18Z",
-        "lastCommitMsg": "feat(content): goldkey 신규 키워드 2차 10편 추가 (#16)",
-        "commits7d": 61,
+        "lastCommitAt": "2026-09-16T09:24:39Z",
+        "lastCommitMsg": "fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#17)",
+        "commits7d": 47,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -313,9 +313,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T21:25:52Z",
+        "lastCommitAt": "2026-09-16T04:54:58Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 33,
+        "commits7d": 34,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -327,9 +327,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T23:38:13Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 42,
+        "lastCommitAt": "2026-09-16T09:24:47Z",
+        "lastCommitMsg": "fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#18)",
+        "commits7d": 43,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -387,9 +387,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T01:37:21Z",
-        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 57,
+        "lastCommitAt": "2026-09-16T09:24:44Z",
+        "lastCommitMsg": "fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#18)",
+        "commits7d": 48,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -445,9 +445,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T05:28:07Z",
+        "lastCommitAt": "2026-09-16T05:22:46Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 32,
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -537,9 +537,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T04:44:13Z",
-        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 62,
+        "lastCommitAt": "2026-09-16T09:24:34Z",
+        "lastCommitMsg": "fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#77)",
+        "commits7d": 63,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -547,7 +547,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-16 13:54 KST",
+    "updatedAt": "2026-09-16 20:43 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -574,7 +574,7 @@
         "achievements": [
           "GitHub API로 13/25개 저장소 직접 확인",
           "할일 17건과 이월 10건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-16 13:54 KST"
+          "마지막 자동 현황 생성 2026-09-16 20:43 KST"
         ]
       },
       {
