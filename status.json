@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-09-17 20:48 KST",
-  "today": "2026-09-17",
+  "scannedAt": "2026-09-18 02:04 KST",
+  "today": "2026-09-18",
   "todo": {
     "done": 4,
     "doing": 0,
-    "todo": 2,
-    "carry": 11,
+    "todo": 1,
+    "carry": 12,
     "total": 17,
     "rate": 24,
     "byDivision": [
@@ -24,8 +24,8 @@
         "name": "사이트 제작",
         "done": 3,
         "doing": 0,
-        "todo": 2,
-        "carry": 8,
+        "todo": 1,
+        "carry": 9,
         "total": 13,
         "rate": 23
       },
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 9
+        "overdue": 10
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 9
+        "overdue": 10
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 9
+        "overdue": 10
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 8
+        "overdue": 9
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 6
+        "overdue": 7
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 6
+        "overdue": 7
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 4
+        "overdue": 5
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 3
+        "overdue": 4
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 3
+        "overdue": 4
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 2
+        "overdue": 3
       },
       {
         "line": 28,
@@ -138,18 +138,19 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
+        "overdue": 2
+      },
+      {
+        "line": 29,
+        "status": "carry",
+        "due": "2026-09-17",
+        "div": "site",
+        "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
+        "owner": "본인",
         "overdue": 1
       }
     ],
     "upcoming": [
-      {
-        "line": 29,
-        "status": "todo",
-        "due": "2026-09-17",
-        "div": "site",
-        "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
-        "owner": "본인"
-      },
       {
         "line": 37,
         "status": "todo",
@@ -300,9 +301,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T01:33:49Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 47,
+        "lastCommitAt": "2026-09-17T12:23:28Z",
+        "lastCommitMsg": "백화점/몰 제휴 링크 수정 + HTTP→HTTPS 강제 리다이렉트 (#18)",
+        "commits7d": 45,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -314,9 +315,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T04:57:48Z",
+        "lastCommitAt": "2026-09-17T11:48:32Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 38,
+        "commits7d": 39,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -330,7 +331,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-16T23:38:41Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 40,
+        "commits7d": 38,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -390,7 +391,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-17T01:40:10Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 42,
+        "commits7d": 38,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -448,7 +449,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-17T05:29:48Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 30,
+        "commits7d": 21,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -538,7 +539,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T04:48:41Z",
+        "lastCommitAt": "2026-09-17T15:04:45Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 67,
         "issues": [],
@@ -548,7 +549,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-17 20:48 KST",
+    "updatedAt": "2026-09-18 02:04 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -574,8 +575,8 @@
         ],
         "achievements": [
           "GitHub API로 13/25개 저장소 직접 확인",
-          "할일 17건과 이월 11건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-17 20:48 KST"
+          "할일 17건과 이월 12건을 요약판에 반영",
+          "마지막 자동 현황 생성 2026-09-18 02:04 KST"
         ]
       },
       {
