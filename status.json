@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-17 06:22 KST",
+  "scannedAt": "2026-09-17 13:57 KST",
   "today": "2026-09-17",
   "todo": {
     "done": 4,
@@ -208,9 +208,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T15:09:32Z",
+        "lastCommitAt": "2026-09-17T00:54:25Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -300,9 +300,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T09:24:39Z",
-        "lastCommitMsg": "fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#17)",
-        "commits7d": 47,
+        "lastCommitAt": "2026-09-17T01:33:49Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 49,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -314,9 +314,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T17:04:37Z",
+        "lastCommitAt": "2026-09-16T21:22:28Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 36,
+        "commits7d": 37,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -328,9 +328,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T20:50:17Z",
+        "lastCommitAt": "2026-09-16T23:38:41Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 45,
+        "commits7d": 42,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -358,9 +358,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T02:25:34Z",
-        "lastCommitMsg": "fix: 게시글 발행 시 본문 이미지가 활성화되지 않던 진짜 원인 수정 (#108)",
-        "commits7d": 14,
+        "lastCommitAt": "2026-09-17T04:46:19Z",
+        "lastCommitMsg": "fix: 그룹웨어 게시글 본문의 긴 URL이 모바일에서 화면 밖으로 넘치는 문제 수정",
+        "commits7d": 15,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -388,9 +388,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T09:24:44Z",
-        "lastCommitMsg": "fix(build): agents-release 타입검사에서 _agents 백업 에이전트 제외 (#18)",
-        "commits7d": 48,
+        "lastCommitAt": "2026-09-17T01:40:10Z",
+        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 51,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -448,7 +448,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-16T14:30:57Z",
         "lastCommitMsg": "Add SEO content optimizer custom agent",
-        "commits7d": 34,
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -538,9 +538,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-16T15:01:26Z",
+        "lastCommitAt": "2026-09-17T04:48:41Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 65,
+        "commits7d": 69,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -548,7 +548,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-17 06:22 KST",
+    "updatedAt": "2026-09-17 13:57 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -575,7 +575,7 @@
         "achievements": [
           "GitHub API로 13/25개 저장소 직접 확인",
           "할일 17건과 이월 11건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-17 06:22 KST"
+          "마지막 자동 현황 생성 2026-09-17 13:57 KST"
         ]
       },
       {
