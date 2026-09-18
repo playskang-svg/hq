@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-18 13:49 KST",
+  "scannedAt": "2026-09-18 20:22 KST",
   "today": "2026-09-18",
   "todo": {
     "done": 4,
@@ -239,9 +239,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T04:14:41Z",
-        "lastCommitMsg": "ci: refresh Blogger workflow runtime",
-        "commits7d": 3,
+        "lastCommitAt": "2026-09-18T06:23:43Z",
+        "lastCommitMsg": "feat: 블로그 선택 UI를 드롭다운으로 변경 및 실시간 글 개수(발행/예약/임시) 조회 기능 추가",
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -315,9 +315,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T21:26:51Z",
+        "lastCommitAt": "2026-09-18T04:49:56Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 33,
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -447,7 +447,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T05:29:48Z",
+        "lastCommitAt": "2026-09-18T05:19:42Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 19,
         "issues": [],
@@ -549,7 +549,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-18 13:49 KST",
+    "updatedAt": "2026-09-18 20:22 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -576,7 +576,7 @@
         "achievements": [
           "GitHub API로 13/25개 저장소 직접 확인",
           "할일 17건과 이월 12건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-18 13:49 KST"
+          "마지막 자동 현황 생성 2026-09-18 20:22 KST"
         ]
       },
       {
