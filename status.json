@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-18 06:26 KST",
+  "scannedAt": "2026-09-18 13:49 KST",
   "today": "2026-09-18",
   "todo": {
     "done": 4,
@@ -209,9 +209,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T00:54:25Z",
+        "lastCommitAt": "2026-09-18T00:48:34Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 31,
+        "commits7d": 34,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -301,9 +301,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T12:23:28Z",
-        "lastCommitMsg": "백화점/몰 제휴 링크 수정 + HTTP→HTTPS 강제 리다이렉트 (#18)",
-        "commits7d": 45,
+        "lastCommitAt": "2026-09-18T01:42:58Z",
+        "lastCommitMsg": "Add Google site verification meta tag",
+        "commits7d": 47,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -315,9 +315,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T17:05:01Z",
+        "lastCommitAt": "2026-09-17T21:26:51Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 40,
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -329,9 +329,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T20:56:45Z",
+        "lastCommitAt": "2026-09-17T23:29:22Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 38,
+        "commits7d": 37,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -361,7 +361,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-17T04:46:19Z",
         "lastCommitMsg": "fix: 그룹웨어 게시글 본문의 긴 URL이 모바일에서 화면 밖으로 넘치는 문제 수정",
-        "commits7d": 15,
+        "commits7d": 11,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -389,7 +389,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T01:40:10Z",
+        "lastCommitAt": "2026-09-18T01:26:43Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 38,
         "issues": [],
@@ -449,7 +449,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-17T05:29:48Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 21,
+        "commits7d": 19,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -539,9 +539,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T15:04:45Z",
+        "lastCommitAt": "2026-09-18T04:38:11Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 65,
+        "commits7d": 70,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -549,7 +549,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-18 06:26 KST",
+    "updatedAt": "2026-09-18 13:49 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -576,7 +576,7 @@
         "achievements": [
           "GitHub API로 13/25개 저장소 직접 확인",
           "할일 17건과 이월 12건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-18 06:26 KST"
+          "마지막 자동 현황 생성 2026-09-18 13:49 KST"
         ]
       },
       {

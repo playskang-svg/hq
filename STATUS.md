@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-18 06:26 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-18 13:49 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,14 +57,14 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 38 | 2026-09-17 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 40 | 2026-09-17 chore(status): GitHub 에이전트 자동 갱신 |
-| vpn | main | ✅ 정상 | 65 | 2026-09-17 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 45 | 2026-09-17 백화점/몰 제휴 링크 수정 + HTTP→HTTPS 강제 리다이렉트 (#18) |
-| rsuri | main | ✅ 정상 | 21 | 2026-09-17 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| jeakyung-assets | main | ✅ 정상 | 15 | 2026-09-17 fix: 그룹웨어 게시글 본문의 긴 URL이 모바일에서 화면 밖으로 넘치는 문제 수정 |
-| nutrifit | main | ✅ 정상 | 38 | 2026-09-17 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 31 | 2026-09-17 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 70 | 2026-09-18 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 47 | 2026-09-18 Add Google site verification meta tag |
+| nutrifit | main | ✅ 정상 | 38 | 2026-09-18 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 34 | 2026-09-18 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 37 | 2026-09-17 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 33 | 2026-09-17 chore(status): GitHub 에이전트 자동 갱신 |
+| rsuri | main | ✅ 정상 | 19 | 2026-09-17 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| jeakyung-assets | main | ✅ 정상 | 11 | 2026-09-17 fix: 그룹웨어 게시글 본문의 긴 URL이 모바일에서 화면 밖으로 넘치는 문제 수정 |
 | admin-autoposting | main | ✅ 정상 | 9 | 2026-09-15 chore: trigger redeploy (latest commit) |
 | blogger-auto-post | main | ✅ 정상 | 3 | 2026-09-14 ci: refresh Blogger workflow runtime |
 | teogisa | main | ✅ 정상 | 0 | 2026-09-14  |
