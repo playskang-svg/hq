@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-09-19 20:06 KST",
-  "today": "2026-09-19",
+  "scannedAt": "2026-09-20 00:55 KST",
+  "today": "2026-09-20",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 11
+        "overdue": 12
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 11
+        "overdue": 12
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 11
+        "overdue": 12
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 10
+        "overdue": 11
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 8
+        "overdue": 9
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 8
+        "overdue": 9
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 6
+        "overdue": 7
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 5
+        "overdue": 6
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 5
+        "overdue": 6
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 4
+        "overdue": 5
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 3
+        "overdue": 4
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 2
+        "overdue": 3
       },
       {
         "line": 37,
@@ -156,7 +156,7 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 1
+        "overdue": 2
       }
     ],
     "upcoming": [],
@@ -239,9 +239,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T06:23:43Z",
-        "lastCommitMsg": "feat: 블로그 선택 UI를 드롭다운으로 변경 및 실시간 글 개수(발행/예약/임시) 조회 기능 추가",
-        "commits7d": 9,
+        "lastCommitAt": "2026-09-19T14:54:12Z",
+        "lastCommitMsg": "fix: Gemini 모델명을 gemini-1.5-flash(404)에서 gemini-3.6-flash로 수정 - 자동발행 파이프라인 복구",
+        "commits7d": 11,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -315,7 +315,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-19T04:42:44Z",
+        "lastCommitAt": "2026-09-19T11:06:54Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 31,
         "issues": [],
@@ -331,7 +331,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-18T23:13:29Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 35,
+        "commits7d": 34,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -359,9 +359,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-17T04:46:19Z",
-        "lastCommitMsg": "fix: 그룹웨어 게시글 본문의 긴 URL이 모바일에서 화면 밖으로 넘치는 문제 수정",
-        "commits7d": 11,
+        "lastCommitAt": "2026-09-19T12:42:47Z",
+        "lastCommitMsg": "Add Google AdSense site verification meta tag (#109)",
+        "commits7d": 12,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -391,7 +391,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-19T01:33:09Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 38,
+        "commits7d": 37,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -553,9 +553,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-19T04:33:36Z",
+        "lastCommitAt": "2026-09-19T13:57:36Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 74,
+        "commits7d": 73,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -563,7 +563,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-19 20:06 KST",
+    "updatedAt": "2026-09-20 00:55 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -590,7 +590,7 @@
         "achievements": [
           "GitHub API로 14/26개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-19 20:06 KST"
+          "마지막 자동 현황 생성 2026-09-20 00:55 KST"
         ]
       },
       {
