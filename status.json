@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-19 05:57 KST",
+  "scannedAt": "2026-09-19 13:42 KST",
   "today": "2026-09-19",
   "todo": {
     "done": 4,
@@ -163,8 +163,8 @@
     "doingList": []
   },
   "repos": {
-    "total": 25,
-    "ok": 13,
+    "total": 26,
+    "ok": 14,
     "dirty": 12,
     "unpushed": 0,
     "behind": 0,
@@ -209,9 +209,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T00:48:34Z",
+        "lastCommitAt": "2026-09-19T00:39:04Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 34,
+        "commits7d": 37,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -301,9 +301,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T01:42:58Z",
-        "lastCommitMsg": "Add Google site verification meta tag",
-        "commits7d": 45,
+        "lastCommitAt": "2026-09-19T01:18:54Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 44,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -315,7 +315,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T16:29:26Z",
+        "lastCommitAt": "2026-09-18T20:57:29Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 30,
         "issues": [],
@@ -329,9 +329,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T20:21:33Z",
+        "lastCommitAt": "2026-09-18T23:13:29Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 37,
+        "commits7d": 36,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -389,7 +389,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T01:26:43Z",
+        "lastCommitAt": "2026-09-19T01:33:09Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 38,
         "issues": [],
@@ -517,6 +517,20 @@
         "source": "snapshot"
       },
       {
+        "name": "tipspedia-hub-theme",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-19T03:49:37Z",
+        "lastCommitMsg": "v2: hamburger + search toggle, reading time",
+        "commits7d": 5,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "travelpromotion",
         "branch": "main",
         "upstream": "origin/main",
@@ -539,9 +553,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T14:34:35Z",
+        "lastCommitAt": "2026-09-19T04:33:36Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 72,
+        "commits7d": 75,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -549,7 +563,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-19 05:57 KST",
+    "updatedAt": "2026-09-19 13:42 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -574,9 +588,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 13/25개 저장소 직접 확인",
+          "GitHub API로 14/26개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-19 05:57 KST"
+          "마지막 자동 현황 생성 2026-09-19 13:42 KST"
         ]
       },
       {
