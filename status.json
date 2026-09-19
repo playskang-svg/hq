@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-19 13:42 KST",
+  "scannedAt": "2026-09-19 20:06 KST",
   "today": "2026-09-19",
   "todo": {
     "done": 4,
@@ -303,7 +303,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-19T01:18:54Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 44,
+        "commits7d": 42,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -315,9 +315,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T20:57:29Z",
+        "lastCommitAt": "2026-09-19T04:42:44Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 30,
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -331,7 +331,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-18T23:13:29Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 36,
+        "commits7d": 35,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -447,7 +447,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-18T05:19:42Z",
+        "lastCommitAt": "2026-09-19T05:10:53Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 19,
         "issues": [],
@@ -523,9 +523,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-19T03:49:37Z",
-        "lastCommitMsg": "v2: hamburger + search toggle, reading time",
-        "commits7d": 5,
+        "lastCommitAt": "2026-09-19T09:37:06Z",
+        "lastCommitMsg": "Add files via upload",
+        "commits7d": 16,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -555,7 +555,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-19T04:33:36Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 75,
+        "commits7d": 74,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -563,7 +563,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-19 13:42 KST",
+    "updatedAt": "2026-09-19 20:06 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -590,7 +590,7 @@
         "achievements": [
           "GitHub API로 14/26개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-19 13:42 KST"
+          "마지막 자동 현황 생성 2026-09-19 20:06 KST"
         ]
       },
       {
