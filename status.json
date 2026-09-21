@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-21 14:03 KST",
+  "scannedAt": "2026-09-21 21:55 KST",
   "today": "2026-09-21",
   "todo": {
     "done": 4,
@@ -209,9 +209,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-21T04:49:18Z",
-        "lastCommitMsg": "Render footer contact component in the site layout",
-        "commits7d": 44,
+        "lastCommitAt": "2026-09-21T08:28:46Z",
+        "lastCommitMsg": "docs: 배포 완료 이력 기록",
+        "commits7d": 46,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -315,9 +315,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-20T20:53:03Z",
+        "lastCommitAt": "2026-09-21T05:03:31Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 36,
+        "commits7d": 30,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -359,9 +359,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-21T05:02:12Z",
-        "lastCommitMsg": "Add files via upload",
-        "commits7d": 13,
+        "lastCommitAt": "2026-09-21T08:15:56Z",
+        "lastCommitMsg": "fix(groupware): resolve infinite redirect loop by removing redundant index.html fetch",
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -447,7 +447,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-20T05:32:08Z",
+        "lastCommitAt": "2026-09-21T05:36:33Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 17,
         "issues": [],
@@ -563,7 +563,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-21 14:03 KST",
+    "updatedAt": "2026-09-21 21:55 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -590,7 +590,7 @@
         "achievements": [
           "GitHub API로 14/26개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-21 14:03 KST"
+          "마지막 자동 현황 생성 2026-09-21 21:55 KST"
         ]
       },
       {
