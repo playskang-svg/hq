@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-21 05:53 KST",
+  "scannedAt": "2026-09-21 14:03 KST",
   "today": "2026-09-21",
   "todo": {
     "done": 4,
@@ -209,9 +209,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-20T00:24:28Z",
-        "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 40,
+        "lastCommitAt": "2026-09-21T04:49:18Z",
+        "lastCommitMsg": "Render footer contact component in the site layout",
+        "commits7d": 44,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -241,7 +241,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-19T22:25:15Z",
         "lastCommitMsg": "feat: 본문 중간에 관련 기존 글 내부링크 2-3개 자동 삽입 (SEO 내부링크 강화)",
-        "commits7d": 12,
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -301,9 +301,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-20T01:19:30Z",
+        "lastCommitAt": "2026-09-21T01:16:49Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 40,
+        "commits7d": 37,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -315,9 +315,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-20T16:12:15Z",
+        "lastCommitAt": "2026-09-20T20:53:03Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 35,
+        "commits7d": 36,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -329,9 +329,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-20T20:15:47Z",
+        "lastCommitAt": "2026-09-20T23:08:37Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 33,
+        "commits7d": 25,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -359,9 +359,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-19T12:42:47Z",
-        "lastCommitMsg": "Add Google AdSense site verification meta tag (#109)",
-        "commits7d": 12,
+        "lastCommitAt": "2026-09-21T05:02:12Z",
+        "lastCommitMsg": "Add files via upload",
+        "commits7d": 13,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -389,9 +389,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-20T01:35:07Z",
+        "lastCommitAt": "2026-09-21T01:37:26Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 34,
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -449,7 +449,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-20T05:32:08Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 19,
+        "commits7d": 17,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -553,9 +553,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-20T14:15:40Z",
+        "lastCommitAt": "2026-09-21T04:50:44Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 72,
+        "commits7d": 63,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -563,7 +563,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-21 05:53 KST",
+    "updatedAt": "2026-09-21 14:03 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -590,7 +590,7 @@
         "achievements": [
           "GitHub API로 14/26개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-21 05:53 KST"
+          "마지막 자동 현황 생성 2026-09-21 14:03 KST"
         ]
       },
       {
