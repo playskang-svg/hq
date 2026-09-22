@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-22 07:01 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-22 14:04 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,14 +57,14 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| vpn | main | ✅ 정상 | 66 | 2026-09-22 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 31 | 2026-09-22 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 37 | 2026-09-22 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 44 | 2026-09-22 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | isatipsadbles | main | ✅ 정상 | 25 | 2026-09-21 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 64 | 2026-09-21 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 29 | 2026-09-21 chore(status): GitHub 에이전트 자동 갱신 |
-| baro-battery | main | ✅ 정상 | 46 | 2026-09-21 docs: 배포 완료 이력 기록 |
 | jeakyung-assets | main | ✅ 정상 | 9 | 2026-09-21 fix(groupware): resolve infinite redirect loop by removing r |
-| rsuri | main | ✅ 정상 | 15 | 2026-09-21 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| nutrifit | main | ✅ 정상 | 31 | 2026-09-21 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 37 | 2026-09-21 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| rsuri | main | ✅ 정상 | 8 | 2026-09-21 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | blogger-auto-post | main | ✅ 정상 | 9 | 2026-09-19 feat: 본문 중간에 관련 기존 글 내부링크 2-3개 자동 삽입 (SEO 내부링크 강화) |
 | tipspedia-hub-theme | main | ✅ 정상 | 16 | 2026-09-19 Add files via upload |
 | admin-autoposting | main | ✅ 정상 | 9 | 2026-09-15 chore: trigger redeploy (latest commit) |
