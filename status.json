@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-22 14:04 KST",
+  "scannedAt": "2026-09-22 20:45 KST",
   "today": "2026-09-22",
   "todo": {
     "done": 4,
@@ -163,8 +163,8 @@
     "doingList": []
   },
   "repos": {
-    "total": 26,
-    "ok": 14,
+    "total": 27,
+    "ok": 15,
     "dirty": 12,
     "unpushed": 0,
     "behind": 0,
@@ -196,8 +196,8 @@
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-09-15T10:44:55Z",
-        "lastCommitMsg": "chore: trigger redeploy (latest commit)",
-        "commits7d": 9,
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -211,7 +211,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-22T01:10:53Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 44,
+        "commits7d": 41,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -231,6 +231,20 @@
         ],
         "ok": false,
         "source": "snapshot"
+      },
+      {
+        "name": "blog0001",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-22T07:44:01Z",
+        "lastCommitMsg": "사이트 이름 및 설정 변경",
+        "commits7d": 4,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "blogger-auto-post",
@@ -303,7 +317,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-22T01:40:50Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 37,
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -315,9 +329,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-21T22:01:18Z",
+        "lastCommitAt": "2026-09-22T05:04:55Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 29,
+        "commits7d": 27,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -331,7 +345,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-21T23:56:54Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 25,
+        "commits7d": 22,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -391,7 +405,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-22T01:49:44Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 31,
+        "commits7d": 30,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -447,7 +461,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-21T05:36:33Z",
+        "lastCommitAt": "2026-09-22T05:29:49Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 8,
         "issues": [],
@@ -555,7 +569,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-22T04:49:22Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 66,
+        "commits7d": 63,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -563,7 +577,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-22 14:04 KST",
+    "updatedAt": "2026-09-22 20:45 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -588,9 +602,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 14/26개 저장소 직접 확인",
+          "GitHub API로 15/27개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-22 14:04 KST"
+          "마지막 자동 현황 생성 2026-09-22 20:45 KST"
         ]
       },
       {
