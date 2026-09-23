@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-23 13:50 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-23 20:45 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,15 +57,15 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 24 | 2026-09-23 Add continue-on-error for Coupang secrets configuration |
-| vpn | main | ✅ 정상 | 57 | 2026-09-23 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| nutrifit | main | ✅ 정상 | 29 | 2026-09-23 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 26 | 2026-09-23 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| blog0001 | main | ✅ 정상 | 9 | 2026-09-23 admin에 글 파일 업로드 버튼 추가 (#4) |
-| baro-battery | main | ✅ 정상 | 40 | 2026-09-23 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 27 | 2026-09-22 chore(status): GitHub 에이전트 자동 갱신 |
-| rsuri | main | ✅ 정상 | 8 | 2026-09-22 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| jeakyung-assets | main | ✅ 정상 | 7 | 2026-09-21 fix(groupware): resolve infinite redirect loop by removing r |
+| blog0001 | main | ✅ 정상 | 17 | 2026-09-23 Publish all four late-arrival checklists, completing the lau |
+| isatipsadbles | main | ✅ 정상 | 25 | 2026-09-23 revert: CLOUDFLARE_API_TOKEN 기반 인증으로 복원 (Global API Key는 동일  |
+| jeakyung-assets | main | ✅ 정상 | 9 | 2026-09-23 feat(admin): 소식/정보 및 게시물 리스트 최신순 정렬 및 인라인 아코디언 편집창 구현 |
+| rsuri | main | ✅ 정상 | 8 | 2026-09-23 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 26 | 2026-09-23 chore(status): GitHub 에이전트 자동 갱신 |
+| vpn | main | ✅ 정상 | 56 | 2026-09-23 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 28 | 2026-09-23 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 24 | 2026-09-23 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 38 | 2026-09-23 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | blogger-auto-post | main | ✅ 정상 | 9 | 2026-09-19 feat: 본문 중간에 관련 기존 글 내부링크 2-3개 자동 삽입 (SEO 내부링크 강화) |
 | tipspedia-hub-theme | main | ✅ 정상 | 16 | 2026-09-19 Add files via upload |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-15  |

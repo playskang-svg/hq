@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-23 13:50 KST",
+  "scannedAt": "2026-09-23 20:45 KST",
   "today": "2026-09-23",
   "todo": {
     "done": 4,
@@ -211,7 +211,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-23T00:57:12Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 40,
+        "commits7d": 38,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -239,9 +239,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T01:31:09Z",
-        "lastCommitMsg": "admin에 글 파일 업로드 버튼 추가 (#4)",
-        "commits7d": 9,
+        "lastCommitAt": "2026-09-23T10:04:18Z",
+        "lastCommitMsg": "Publish all four late-arrival checklists, completing the launch queue (19/20)",
+        "commits7d": 17,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -317,7 +317,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-23T01:35:41Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 26,
+        "commits7d": 24,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -329,9 +329,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-22T21:23:51Z",
+        "lastCommitAt": "2026-09-23T04:50:28Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 27,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -343,9 +343,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T04:48:39Z",
-        "lastCommitMsg": "Add continue-on-error for Coupang secrets configuration",
-        "commits7d": 24,
+        "lastCommitAt": "2026-09-23T06:47:11Z",
+        "lastCommitMsg": "revert: CLOUDFLARE_API_TOKEN 기반 인증으로 복원 (Global API Key는 동일 오류로 무효 확인, 보안상 원복)",
+        "commits7d": 25,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -373,9 +373,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-21T08:15:56Z",
-        "lastCommitMsg": "fix(groupware): resolve infinite redirect loop by removing redundant index.html fetch",
-        "commits7d": 7,
+        "lastCommitAt": "2026-09-23T05:31:32Z",
+        "lastCommitMsg": "feat(admin): 소식/정보 및 게시물 리스트 최신순 정렬 및 인라인 아코디언 편집창 구현",
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -405,7 +405,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-23T01:45:00Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -461,7 +461,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-22T05:29:49Z",
+        "lastCommitAt": "2026-09-23T05:17:51Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 8,
         "issues": [],
@@ -569,7 +569,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-23T04:41:19Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 57,
+        "commits7d": 56,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -577,7 +577,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-23 13:50 KST",
+    "updatedAt": "2026-09-23 20:45 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -604,7 +604,7 @@
         "achievements": [
           "GitHub API로 15/27개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-23 13:50 KST"
+          "마지막 자동 현황 생성 2026-09-23 20:45 KST"
         ]
       },
       {
