@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-24 02:09 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-24 06:33 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,13 +57,13 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| affiliatelink | main | ✅ 정상 | 2 | 2026-09-23 feat: 네트워크 무관 통합 레지스트리로 확장 + 신규 사이트 연결 템플릿 |
+| isatipsadbles | main | ✅ 정상 | 25 | 2026-09-23 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| affiliatelink | main | ✅ 정상 | 3 | 2026-09-23 fix(templates): sync 스크립트 템플릿에 no-console eslint-disable 기본  |
+| hq | main | ✅ 정상 | 26 | 2026-09-23 chore(status): GitHub 에이전트 자동 갱신 |
 | teogisa | main | ✅ 정상 | 0 | 2026-09-23  |
 | jeakyung-assets | main | ✅ 정상 | 10 | 2026-09-23 feat(groupware): 대표님 전용 게시판을 홈 최신 게시글에서 제외 (#110) |
 | blog0001 | main | ✅ 정상 | 20 | 2026-09-23 사이트 제목을 여행팁블로그로 변경 |
 | vpn | main | ✅ 정상 | 56 | 2026-09-23 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 26 | 2026-09-23 chore(status): GitHub 에이전트 자동 갱신 |
-| isatipsadbles | main | ✅ 정상 | 25 | 2026-09-23 revert: CLOUDFLARE_API_TOKEN 기반 인증으로 복원 (Global API Key는 동일  |
 | rsuri | main | ✅ 정상 | 7 | 2026-09-23 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | nutrifit | main | ✅ 정상 | 28 | 2026-09-23 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
 | gajun-onesearch | main | ✅ 정상 | 24 | 2026-09-23 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |

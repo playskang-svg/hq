@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-24 02:09 KST",
+  "scannedAt": "2026-09-24 06:33 KST",
   "today": "2026-09-24",
   "todo": {
     "done": 4,
@@ -209,9 +209,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T17:05:19Z",
-        "lastCommitMsg": "feat: 네트워크 무관 통합 레지스트리로 확장 + 신규 사이트 연결 템플릿",
-        "commits7d": 2,
+        "lastCommitAt": "2026-09-23T17:15:28Z",
+        "lastCommitMsg": "fix(templates): sync 스크립트 템플릿에 no-console eslint-disable 기본 포함",
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -343,7 +343,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T11:45:04Z",
+        "lastCommitAt": "2026-09-23T17:09:02Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -357,8 +357,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T06:47:11Z",
-        "lastCommitMsg": "revert: CLOUDFLARE_API_TOKEN 기반 인증으로 복원 (Global API Key는 동일 오류로 무효 확인, 보안상 원복)",
+        "lastCommitAt": "2026-09-23T21:02:34Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
         "ok": true,
@@ -591,7 +591,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-24 02:09 KST",
+    "updatedAt": "2026-09-24 06:33 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -618,7 +618,7 @@
         "achievements": [
           "GitHub API로 16/28개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-24 02:09 KST"
+          "마지막 자동 현황 생성 2026-09-24 06:33 KST"
         ]
       },
       {
