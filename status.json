@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-09-23 20:45 KST",
-  "today": "2026-09-23",
+  "scannedAt": "2026-09-24 02:09 KST",
+  "today": "2026-09-24",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 15
+        "overdue": 16
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 15
+        "overdue": 16
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 15
+        "overdue": 16
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 14
+        "overdue": 15
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 12
+        "overdue": 13
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 12
+        "overdue": 13
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 10
+        "overdue": 11
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 9
+        "overdue": 10
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 9
+        "overdue": 10
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 8
+        "overdue": 9
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 7
+        "overdue": 8
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 6
+        "overdue": 7
       },
       {
         "line": 37,
@@ -156,15 +156,15 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 5
+        "overdue": 6
       }
     ],
     "upcoming": [],
     "doingList": []
   },
   "repos": {
-    "total": 27,
-    "ok": 15,
+    "total": 28,
+    "ok": 16,
     "dirty": 12,
     "unpushed": 0,
     "behind": 0,
@@ -203,6 +203,20 @@
         "source": "github"
       },
       {
+        "name": "affiliatelink",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-23T17:05:19Z",
+        "lastCommitMsg": "feat: 네트워크 무관 통합 레지스트리로 확장 + 신규 사이트 연결 템플릿",
+        "commits7d": 2,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "baro-battery",
         "branch": "main",
         "upstream": "origin/main",
@@ -211,7 +225,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-23T00:57:12Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 38,
+        "commits7d": 36,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -239,9 +253,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T10:04:18Z",
-        "lastCommitMsg": "Publish all four late-arrival checklists, completing the launch queue (19/20)",
-        "commits7d": 17,
+        "lastCommitAt": "2026-09-23T15:07:14Z",
+        "lastCommitMsg": "사이트 제목을 여행팁블로그로 변경",
+        "commits7d": 20,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -329,7 +343,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T04:50:28Z",
+        "lastCommitAt": "2026-09-23T11:45:04Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -373,9 +387,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T05:31:32Z",
-        "lastCommitMsg": "feat(admin): 소식/정보 및 게시물 리스트 최신순 정렬 및 인라인 아코디언 편집창 구현",
-        "commits7d": 9,
+        "lastCommitAt": "2026-09-23T16:35:17Z",
+        "lastCommitMsg": "feat(groupware): 대표님 전용 게시판을 홈 최신 게시글에서 제외 (#110)",
+        "commits7d": 10,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -463,7 +477,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-23T05:17:51Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 8,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -491,7 +505,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T03:58:56Z",
+        "lastCommitAt": "2026-09-23T17:01:43Z",
         "lastCommitMsg": null,
         "commits7d": 0,
         "issues": [],
@@ -567,7 +581,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T04:41:19Z",
+        "lastCommitAt": "2026-09-23T15:04:33Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 56,
         "issues": [],
@@ -577,7 +591,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-23 20:45 KST",
+    "updatedAt": "2026-09-24 02:09 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -602,9 +616,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 15/27개 저장소 직접 확인",
+          "GitHub API로 16/28개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-23 20:45 KST"
+          "마지막 자동 현황 생성 2026-09-24 02:09 KST"
         ]
       },
       {
