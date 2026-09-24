@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-24 06:33 KST",
+  "scannedAt": "2026-09-24 13:58 KST",
   "today": "2026-09-24",
   "todo": {
     "done": 4,
@@ -163,8 +163,8 @@
     "doingList": []
   },
   "repos": {
-    "total": 28,
-    "ok": 16,
+    "total": 29,
+    "ok": 17,
     "dirty": 12,
     "unpushed": 0,
     "behind": 0,
@@ -217,13 +217,27 @@
         "source": "github"
       },
       {
+        "name": "astro-theme",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2025-01-09T14:41:31Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "baro-battery",
         "branch": "main",
         "upstream": "origin/main",
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T00:57:12Z",
+        "lastCommitAt": "2026-09-24T00:54:24Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 36,
         "issues": [],
@@ -329,7 +343,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T01:35:41Z",
+        "lastCommitAt": "2026-09-24T01:31:11Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 24,
         "issues": [],
@@ -343,7 +357,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T17:09:02Z",
+        "lastCommitAt": "2026-09-23T21:33:42Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -357,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T21:02:34Z",
+        "lastCommitAt": "2026-09-23T23:33:46Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -387,9 +401,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T16:35:17Z",
-        "lastCommitMsg": "feat(groupware): 대표님 전용 게시판을 홈 최신 게시글에서 제외 (#110)",
-        "commits7d": 10,
+        "lastCommitAt": "2026-09-24T02:03:40Z",
+        "lastCommitMsg": "chore(deploy): Vercel 파이프라인 제거, worker.js에 보안/캐시/noindex 헤더 이관 (#113)",
+        "commits7d": 12,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -417,9 +431,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T01:45:00Z",
-        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "lastCommitAt": "2026-09-24T01:47:18Z",
+        "lastCommitMsg": "feat(content): 부비동염 증상 관련 글 추가 (symptom) (#20)",
+        "commits7d": 32,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -581,7 +595,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T15:04:33Z",
+        "lastCommitAt": "2026-09-24T04:42:19Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 56,
         "issues": [],
@@ -591,7 +605,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-24 06:33 KST",
+    "updatedAt": "2026-09-24 13:58 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -616,9 +630,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 16/28개 저장소 직접 확인",
+          "GitHub API로 17/29개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-24 06:33 KST"
+          "마지막 자동 현황 생성 2026-09-24 13:58 KST"
         ]
       },
       {
