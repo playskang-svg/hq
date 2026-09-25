@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-25 06:34 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-25 14:03 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,14 +57,14 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 25 | 2026-09-24 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 56 | 2026-09-25 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 32 | 2026-09-25 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 21 | 2026-09-25 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 36 | 2026-09-25 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 26 | 2026-09-24 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 26 | 2026-09-24 chore(status): GitHub 에이전트 자동 갱신 |
-| vpn | main | ✅ 정상 | 56 | 2026-09-24 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | rsuri | main | ✅ 정상 | 7 | 2026-09-24 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | jeakyung-assets | main | ✅ 정상 | 12 | 2026-09-24 chore(deploy): Vercel 파이프라인 제거, worker.js에 보안/캐시/noindex 헤더  |
-| nutrifit | main | ✅ 정상 | 32 | 2026-09-24 feat(content): 부비동염 증상 관련 글 추가 (symptom) (#20) |
-| gajun-onesearch | main | ✅ 정상 | 23 | 2026-09-24 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 36 | 2026-09-24 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | affiliatelink | main | ✅ 정상 | 3 | 2026-09-23 fix(templates): sync 스크립트 템플릿에 no-console eslint-disable 기본  |
 | teogisa | main | ✅ 정상 | 0 | 2026-09-23  |
 | blog0001 | main | ✅ 정상 | 20 | 2026-09-23 사이트 제목을 여행팁블로그로 변경 |
