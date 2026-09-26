@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-26 14:05 KST",
+  "scannedAt": "2026-09-26 20:31 KST",
   "today": "2026-09-26",
   "todo": {
     "done": 4,
@@ -163,8 +163,8 @@
     "doingList": []
   },
   "repos": {
-    "total": 29,
-    "ok": 17,
+    "total": 30,
+    "ok": 18,
     "dirty": 12,
     "unpushed": 0,
     "behind": 0,
@@ -226,6 +226,20 @@
         "lastCommitAt": "2025-01-09T14:41:31Z",
         "lastCommitMsg": null,
         "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "atttrip-assets",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-26T08:58:39Z",
+        "lastCommitMsg": "Initial commit",
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -357,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-25T21:38:35Z",
+        "lastCommitAt": "2026-09-26T05:05:43Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -401,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-24T02:03:40Z",
-        "lastCommitMsg": "chore(deploy): Vercel 파이프라인 제거, worker.js에 보안/캐시/noindex 헤더 이관 (#113)",
-        "commits7d": 12,
+        "lastCommitAt": "2026-09-26T07:23:48Z",
+        "lastCommitMsg": "chore: add ads.txt for Google AdSense",
+        "commits7d": 13,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -489,7 +503,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-25T05:31:11Z",
+        "lastCommitAt": "2026-09-26T05:35:47Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 7,
         "issues": [],
@@ -567,7 +581,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-25T23:53:56Z",
         "lastCommitMsg": "docs: hub.tipspedia.kr blog0001 이전 완료 안내 추가",
-        "commits7d": 12,
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -605,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-26 14:05 KST",
+    "updatedAt": "2026-09-26 20:31 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -630,9 +644,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 17/29개 저장소 직접 확인",
+          "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-26 14:05 KST"
+          "마지막 자동 현황 생성 2026-09-26 20:31 KST"
         ]
       },
       {
