@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-28 02:01 KST",
+  "scannedAt": "2026-09-28 06:24 KST",
   "today": "2026-09-28",
   "todo": {
     "done": 4,
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-27T12:09:10Z",
+        "lastCommitAt": "2026-09-27T17:01:34Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-26T23:30:16Z",
+        "lastCommitAt": "2026-09-27T20:48:27Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -611,7 +611,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-27T15:12:34Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 56,
+        "commits7d": 54,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-28 02:01 KST",
+    "updatedAt": "2026-09-28 06:24 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-28 02:01 KST"
+          "마지막 자동 현황 생성 2026-09-28 06:24 KST"
         ]
       },
       {
