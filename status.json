@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-27 06:14 KST",
+  "scannedAt": "2026-09-27 14:24 KST",
   "today": "2026-09-27",
   "todo": {
     "done": 4,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-26T00:54:26Z",
+        "lastCommitAt": "2026-09-27T00:53:33Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 36,
         "issues": [],
@@ -295,9 +295,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-19T22:25:15Z",
-        "lastCommitMsg": "feat: 본문 중간에 관련 기존 글 내부링크 2-3개 자동 삽입 (SEO 내부링크 강화)",
-        "commits7d": 1,
+        "lastCommitAt": "2026-09-19T22:25:18Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -357,7 +357,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-26T01:42:53Z",
+        "lastCommitAt": "2026-09-27T01:35:21Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-26T16:28:19Z",
+        "lastCommitAt": "2026-09-26T21:14:58Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-26T20:37:39Z",
+        "lastCommitAt": "2026-09-26T23:30:16Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -445,9 +445,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-26T01:56:32Z",
-        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 32,
+        "lastCommitAt": "2026-09-27T02:05:18Z",
+        "lastCommitMsg": "Create stress-cortisol-evening-health post",
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -609,9 +609,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-26T14:32:48Z",
+        "lastCommitAt": "2026-09-27T05:14:28Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 54,
+        "commits7d": 56,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-27 06:14 KST",
+    "updatedAt": "2026-09-27 14:24 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-27 06:14 KST"
+          "마지막 자동 현황 생성 2026-09-27 14:24 KST"
         ]
       },
       {
