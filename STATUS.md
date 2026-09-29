@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-09-29 08:20 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-09-29 14:49 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,18 +57,18 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 30 | 2026-09-28 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 54 | 2026-09-28 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 56 | 2026-09-29 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 33 | 2026-09-29 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| jeakyung-assets | main | ✅ 정상 | 10 | 2026-09-29 회사소개서 서비스 사진 교체 · 푸드나무 파트너 추가 · 대표 연락처 변경 (#116) |
+| gajun-onesearch | main | ✅ 정상 | 21 | 2026-09-29 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 21 | 2026-09-29 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 31 | 2026-09-29 feat(content): 에어컨 이전설치 비용 총정리 가이드 추가 |
 | hq | main | ✅ 정상 | 26 | 2026-09-28 chore(status): GitHub 에이전트 자동 갱신 |
-| jeakyung-assets | main | ✅ 정상 | 9 | 2026-09-28 feat(company-profile): 사업계획서 → 외부 홍보·영업용 회사소개서 전환 (#115) |
-| rsuri | main | ✅ 정상 | 7 | 2026-09-28 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| rsuri | main | ✅ 정상 | 6 | 2026-09-28 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |
-| nutrifit | main | ✅ 정상 | 31 | 2026-09-28 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 21 | 2026-09-28 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 19 | 2026-09-28 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | atttrip-assets | main | ✅ 정상 | 1 | 2026-09-26 Initial commit |
 | affiliatelink | main | ✅ 정상 | 4 | 2026-09-25 feat: 노트북 카테고리 제휴링크 15개 추가 (쿠팡파트너스 API) |
-| blog0001 | main | ✅ 정상 | 21 | 2026-09-25 feat: hub.tipspedia.kr 도메인 및 Cloudflare Workers 배포 설정 적용 |
+| blog0001 | main | ✅ 정상 | 19 | 2026-09-25 feat: hub.tipspedia.kr 도메인 및 Cloudflare Workers 배포 설정 적용 |
 | tipspedia-hub-theme | main | ✅ 정상 | 1 | 2026-09-25 docs: hub.tipspedia.kr blog0001 이전 완료 안내 추가 |
 | teogisa | main | ✅ 정상 | 0 | 2026-09-23  |
 | blogger-auto-post | main | ✅ 정상 | 0 | 2026-09-19  |
