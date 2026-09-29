@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-29 14:49 KST",
+  "scannedAt": "2026-09-29 22:00 KST",
   "today": "2026-09-29",
   "todo": {
     "done": 4,
@@ -283,7 +283,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-25T23:54:04Z",
         "lastCommitMsg": "feat: hub.tipspedia.kr 도메인 및 Cloudflare Workers 배포 설정 적용",
-        "commits7d": 19,
+        "commits7d": 17,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-28T23:20:03Z",
+        "lastCommitAt": "2026-09-29T05:49:18Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -503,9 +503,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-28T05:59:46Z",
+        "lastCommitAt": "2026-09-29T06:19:22Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 6,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-29 14:49 KST",
+    "updatedAt": "2026-09-29 22:00 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-29 14:49 KST"
+          "마지막 자동 현황 생성 2026-09-29 22:00 KST"
         ]
       },
       {
