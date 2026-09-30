@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-30 14:38 KST",
+  "scannedAt": "2026-09-30 21:42 KST",
   "today": "2026-09-30",
   "todo": {
     "done": 4,
@@ -283,7 +283,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-25T23:54:04Z",
         "lastCommitMsg": "feat: hub.tipspedia.kr 도메인 및 Cloudflare Workers 배포 설정 적용",
-        "commits7d": 12,
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T22:20:23Z",
+        "lastCommitAt": "2026-09-30T05:39:01Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 25,
         "issues": [],
@@ -387,7 +387,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-30T00:13:56Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "commits7d": 27,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T02:39:28Z",
-        "lastCommitMsg": "회사소개서 서비스 사진 교체 · 푸드나무 파트너 추가 · 대표 연락처 변경 (#116)",
-        "commits7d": 8,
+        "lastCommitAt": "2026-09-30T11:47:20Z",
+        "lastCommitMsg": "fix(articles): 본문 서두 대표 이미지 중복 노출 제거 및 실사 사진 썸네일 경로 연동",
+        "commits7d": 12,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -503,9 +503,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T06:19:22Z",
+        "lastCommitAt": "2026-09-30T06:05:44Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 6,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-30 14:38 KST",
+    "updatedAt": "2026-09-30 21:42 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-30 14:38 KST"
+          "마지막 자동 현황 생성 2026-09-30 21:42 KST"
         ]
       },
       {
