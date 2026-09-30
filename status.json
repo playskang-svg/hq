@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-09-30 07:20 KST",
+  "scannedAt": "2026-09-30 14:38 KST",
   "today": "2026-09-30",
   "todo": {
     "done": 4,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T02:19:32Z",
+        "lastCommitAt": "2026-09-30T01:35:03Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -283,7 +283,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-25T23:54:04Z",
         "lastCommitMsg": "feat: hub.tipspedia.kr 도메인 및 Cloudflare Workers 배포 설정 적용",
-        "commits7d": 15,
+        "commits7d": 12,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -357,7 +357,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T02:38:05Z",
+        "lastCommitAt": "2026-09-30T02:13:03Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T13:00:23Z",
+        "lastCommitAt": "2026-09-29T22:20:23Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 25,
         "issues": [],
@@ -385,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T21:50:42Z",
+        "lastCommitAt": "2026-09-30T00:13:56Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 31,
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -417,7 +417,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-29T02:39:28Z",
         "lastCommitMsg": "회사소개서 서비스 사진 교체 · 푸드나무 파트너 추가 · 대표 연락처 변경 (#116)",
-        "commits7d": 10,
+        "commits7d": 8,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -445,7 +445,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T02:42:50Z",
+        "lastCommitAt": "2026-09-30T02:20:58Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 33,
         "issues": [],
@@ -505,7 +505,7 @@
         "behind": 0,
         "lastCommitAt": "2026-09-29T06:19:22Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 7,
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -609,9 +609,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-29T16:33:28Z",
+        "lastCommitAt": "2026-09-30T05:28:01Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 54,
+        "commits7d": 56,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-09-30 07:20 KST",
+    "updatedAt": "2026-09-30 14:38 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-09-30 07:20 KST"
+          "마지막 자동 현황 생성 2026-09-30 14:38 KST"
         ]
       },
       {
