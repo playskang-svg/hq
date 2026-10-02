@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-02 07:44 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-02 14:46 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,13 +57,13 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 27 | 2026-10-01 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 54 | 2026-10-01 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 56 | 2026-10-02 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 32 | 2026-10-02 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 22 | 2026-10-02 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 28 | 2026-10-02 feat: add Meta conversion tracking to moving calculator |
+| baro-battery | main | ✅ 정상 | 21 | 2026-10-02 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 23 | 2026-10-01 chore(status): GitHub 에이전트 자동 갱신 |
-| rsuri | main | ✅ 정상 | 7 | 2026-10-01 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| nutrifit | main | ✅ 정상 | 32 | 2026-10-01 feat(seo): 홈 head에 og:image·twitter:image 기본 미리보기 메타 추가 |
-| gajun-onesearch | main | ✅ 정상 | 21 | 2026-10-01 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 21 | 2026-10-01 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| rsuri | main | ✅ 정상 | 6 | 2026-10-01 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | jeakyung-assets | main | ✅ 정상 | 8 | 2026-09-30 fix(articles): 본문 서두 대표 이미지 중복 노출 제거 및 실사 사진 썸네일 경로 연동 |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |
 | atttrip-assets | main | ✅ 정상 | 1 | 2026-09-26 Initial commit |
