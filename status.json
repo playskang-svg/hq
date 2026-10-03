@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-03 07:18 KST",
+  "scannedAt": "2026-10-03 14:24 KST",
   "today": "2026-10-03",
   "todo": {
     "done": 4,
@@ -209,9 +209,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-25T23:57:11Z",
-        "lastCommitMsg": "feat: 노트북 카테고리 제휴링크 15개 추가 (쿠팡파트너스 API)",
-        "commits7d": 1,
+        "lastCommitAt": "2026-09-25T23:57:13Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-02T01:50:38Z",
+        "lastCommitAt": "2026-10-03T01:28:13Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -281,9 +281,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-25T23:54:04Z",
-        "lastCommitMsg": "feat: hub.tipspedia.kr 도메인 및 Cloudflare Workers 배포 설정 적용",
-        "commits7d": 1,
+        "lastCommitAt": "2026-09-25T23:54:23Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -357,7 +357,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-02T02:21:02Z",
+        "lastCommitAt": "2026-10-03T02:07:30Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 22,
         "issues": [],
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-02T12:44:47Z",
+        "lastCommitAt": "2026-10-02T22:18:33Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 22,
         "issues": [],
@@ -385,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-02T21:48:27Z",
+        "lastCommitAt": "2026-10-03T00:17:12Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -445,7 +445,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-02T02:33:08Z",
+        "lastCommitAt": "2026-10-03T02:18:13Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 32,
         "issues": [],
@@ -579,9 +579,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-25T23:53:56Z",
-        "lastCommitMsg": "docs: hub.tipspedia.kr blog0001 이전 완료 안내 추가",
-        "commits7d": 1,
+        "lastCommitAt": "2026-09-25T23:54:29Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -609,9 +609,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-02T16:18:41Z",
+        "lastCommitAt": "2026-10-03T05:13:06Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 54,
+        "commits7d": 56,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-03 07:18 KST",
+    "updatedAt": "2026-10-03 14:24 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-03 07:18 KST"
+          "마지막 자동 현황 생성 2026-10-03 14:24 KST"
         ]
       },
       {
