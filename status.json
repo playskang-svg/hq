@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-04 06:22 KST",
+  "scannedAt": "2026-10-04 14:59 KST",
   "today": "2026-10-04",
   "todo": {
     "done": 4,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-03T01:28:13Z",
+        "lastCommitAt": "2026-10-04T02:01:09Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -357,7 +357,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-03T02:07:30Z",
+        "lastCommitAt": "2026-10-04T02:46:16Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 22,
         "issues": [],
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-03T16:26:46Z",
+        "lastCommitAt": "2026-10-03T21:22:55Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 22,
         "issues": [],
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-03T20:35:15Z",
+        "lastCommitAt": "2026-10-03T23:37:59Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 26,
         "issues": [],
@@ -445,9 +445,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-03T02:18:13Z",
+        "lastCommitAt": "2026-10-04T02:51:09Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 32,
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -505,7 +505,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-03T05:51:32Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 7,
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -609,7 +609,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-03T14:46:14Z",
+        "lastCommitAt": "2026-10-04T05:46:37Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 56,
         "issues": [],
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-04 06:22 KST",
+    "updatedAt": "2026-10-04 14:59 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-04 06:22 KST"
+          "마지막 자동 현황 생성 2026-10-04 14:59 KST"
         ]
       },
       {
