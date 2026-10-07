@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-07 15:07 KST",
+  "scannedAt": "2026-10-07 22:32 KST",
   "today": "2026-10-07",
   "todo": {
     "done": 4,
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-06T18:26:22Z",
+        "lastCommitAt": "2026-10-07T06:07:21Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 20,
         "issues": [],
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-30T11:47:20Z",
-        "lastCommitMsg": "fix(articles): 본문 서두 대표 이미지 중복 노출 제거 및 실사 사진 썸네일 경로 연동",
-        "commits7d": 4,
+        "lastCommitAt": "2026-09-30T11:47:33Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -503,9 +503,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-06T06:58:36Z",
+        "lastCommitAt": "2026-10-07T06:36:01Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 6,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -533,7 +533,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-23T17:01:43Z",
+        "lastCommitAt": "2026-10-07T08:16:18Z",
         "lastCommitMsg": null,
         "commits7d": 0,
         "issues": [],
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-07 15:07 KST",
+    "updatedAt": "2026-10-07 22:32 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-07 15:07 KST"
+          "마지막 자동 현황 생성 2026-10-07 22:32 KST"
         ]
       },
       {
