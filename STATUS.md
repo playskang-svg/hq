@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-09 15:16 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-09 22:28 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,14 +57,14 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| vpn | main | ✅ 정상 | 57 | 2026-10-09 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 24 | 2026-10-09 feat(content): 이사 전 인테리어 견적 비교 가이드 추가 (집닥 텐핑 CTA) |
+| teogisa | main | ✅ 정상 | 1 | 2026-10-09 Add GA4 tag G-88QZEDWBT8 (adbles.com) |
+| vpn | main | ✅ 정상 | 59 | 2026-10-09 Add GA4 tag G-YLYNJM7F28 to info pages |
+| gajun-onesearch | main | ✅ 정상 | 26 | 2026-10-09 Add GA4 tag G-EZ5BGF36SW to guide pages |
+| baro-battery | main | ✅ 정상 | 24 | 2026-10-09 robots.txt를 route handler로 바꿔 다음(Daum) 웹마스터도구 소유 확인 줄 추가 |
+| rsuri | main | ✅ 정상 | 10 | 2026-10-09 robots.txt에 다음(Daum) 웹마스터도구 소유 확인 줄 추가 |
+| hq | main | ✅ 정상 | 20 | 2026-10-09 chore(status): GitHub 에이전트 자동 갱신 |
 | nutrifit | main | ✅ 정상 | 33 | 2026-10-09 Add GA4 tag G-NMFBKTV6LS |
-| gajun-onesearch | main | ✅ 정상 | 24 | 2026-10-09 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 21 | 2026-10-09 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 21 | 2026-10-09 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 20 | 2026-10-08 chore(status): GitHub 에이전트 자동 갱신 |
-| rsuri | main | ✅ 정상 | 7 | 2026-10-08 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| teogisa | main | ✅ 정상 | 0 | 2026-10-08  |
 | jeakyung-assets | main | ✅ 정상 | 0 | 2026-09-30  |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |
 | atttrip-assets | main | ✅ 정상 | 0 | 2026-09-26  |
