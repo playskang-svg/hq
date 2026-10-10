@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-10 14:59 KST",
+  "scannedAt": "2026-10-10 21:39 KST",
   "today": "2026-10-10",
   "todo": {
     "done": 4,
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-09T22:42:40Z",
+        "lastCommitAt": "2026-10-10T05:59:18Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 20,
         "issues": [],
@@ -385,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-10T03:51:09Z",
-        "lastCommitMsg": "Move tenping disclosure above CTA box",
-        "commits7d": 29,
+        "lastCommitAt": "2026-10-10T11:54:26Z",
+        "lastCommitMsg": "Add moving truck tonnage guide (wematch tenping CTA)",
+        "commits7d": 32,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -503,9 +503,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-10T02:51:37Z",
-        "lastCommitMsg": "GA4 태그에 coorocket 측정 ID 추가 (기존 ID 유지, 두 속성으로 전송)",
-        "commits7d": 10,
+        "lastCommitAt": "2026-10-10T06:30:09Z",
+        "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 11,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-10 14:59 KST",
+    "updatedAt": "2026-10-10 21:39 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-10 14:59 KST"
+          "마지막 자동 현황 생성 2026-10-10 21:39 KST"
         ]
       },
       {
