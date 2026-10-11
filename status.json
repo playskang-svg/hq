@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-11 14:54 KST",
+  "scannedAt": "2026-10-11 21:58 KST",
   "today": "2026-10-11",
   "todo": {
     "done": 4,
@@ -371,9 +371,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-10T21:49:21Z",
+        "lastCommitAt": "2026-10-11T05:54:55Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 20,
+        "commits7d": 19,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -385,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-11T03:50:07Z",
-        "lastCommitMsg": "Exclude restricted site keywords on isabang CTA articles",
-        "commits7d": 35,
+        "lastCommitAt": "2026-10-11T08:55:48Z",
+        "lastCommitMsg": "fix: SearchBox 검색 색인 fetch 응답 타입 명시",
+        "commits7d": 38,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -503,7 +503,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-10T06:30:09Z",
+        "lastCommitAt": "2026-10-11T06:33:45Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 11,
         "issues": [],
@@ -619,7 +619,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-11 14:54 KST",
+    "updatedAt": "2026-10-11 21:58 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -646,7 +646,7 @@
         "achievements": [
           "GitHub API로 18/30개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-11 14:54 KST"
+          "마지막 자동 현황 생성 2026-10-11 21:58 KST"
         ]
       },
       {
