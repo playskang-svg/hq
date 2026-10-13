@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-13 09:46 KST",
+  "scannedAt": "2026-10-13 23:18 KST",
   "today": "2026-10-13",
   "todo": {
     "done": 4,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-12T01:48:20Z",
+        "lastCommitAt": "2026-10-13T03:12:34Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-12T02:31:13Z",
+        "lastCommitAt": "2026-10-13T03:40:31Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-12T15:36:49Z",
+        "lastCommitAt": "2026-10-13T00:46:51Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 19,
         "issues": [],
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-13T00:07:25Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 38,
+        "lastCommitAt": "2026-10-13T07:44:19Z",
+        "lastCommitMsg": "Add fridge moving preparation guide (isabang CTA)",
+        "commits7d": 40,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,7 +459,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-12T02:38:00Z",
+        "lastCommitAt": "2026-10-13T03:49:59Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 31,
         "issues": [],
@@ -517,9 +517,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-12T14:14:58Z",
-        "lastCommitMsg": "bizhelp: 대시보드 '지금 반영' 버튼 제거, 저장만 되고 다음 정기 배포(05:00 KST)에 반영된다고 안내 (#72)",
-        "commits7d": 44,
+        "lastCommitAt": "2026-10-13T09:57:40Z",
+        "lastCommitMsg": "bizhelp: make.bizhelp.kr 를 tion.kr 디자인 문법으로 재작업 — 짙은 남색·시안 테마, 사진 배경 2장 슬라이드 히어로, 업체 등록 QR 배너, QR 신청 카드, 어두운 카드형 달력, 그라데이션 트랙 카드, 아이콘 푸터, 새 히어로·OG 이미지 (#75)",
+        "commits7d": 47,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -623,7 +623,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-12T00:45:58Z",
+        "lastCommitAt": "2026-10-13T02:45:56Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 53,
         "issues": [],
@@ -633,7 +633,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-13 09:46 KST",
+    "updatedAt": "2026-10-13 23:18 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -660,7 +660,7 @@
         "achievements": [
           "GitHub API로 19/31개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-13 09:46 KST"
+          "마지막 자동 현황 생성 2026-10-13 23:18 KST"
         ]
       },
       {
