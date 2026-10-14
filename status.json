@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-14 13:59 KST",
+  "scannedAt": "2026-10-14 21:00 KST",
   "today": "2026-10-14",
   "todo": {
     "done": 4,
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-13T22:51:01Z",
+        "lastCommitAt": "2026-10-14T04:59:53Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 20,
         "issues": [],
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T03:47:07Z",
-        "lastCommitMsg": "Add newlywed moving combine-households guide (wematch CTA)",
-        "commits7d": 43,
+        "lastCommitAt": "2026-10-14T11:44:01Z",
+        "lastCommitMsg": "Add parents home moving preparation guide (wematch CTA)",
+        "commits7d": 45,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -429,9 +429,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-30T11:47:33Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-10-14T06:43:20Z",
+        "lastCommitMsg": "fix(groupware): 가입·로그인 인증 오류 원인을 안내 메시지로 표시 (메일 발송 한도 초과 등)",
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,8 +517,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-13T09:57:40Z",
-        "lastCommitMsg": "bizhelp: make.bizhelp.kr 를 tion.kr 디자인 문법으로 재작업 — 짙은 남색·시안 테마, 사진 배경 2장 슬라이드 히어로, 업체 등록 QR 배너, QR 신청 카드, 어두운 카드형 달력, 그라데이션 트랙 카드, 아이콘 푸터, 새 히어로·OG 이미지 (#75)",
+        "lastCommitAt": "2026-10-14T05:31:01Z",
+        "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 47,
         "issues": [],
         "ok": true,
@@ -639,7 +639,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-14T00:39:08Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 51,
+        "commits7d": 49,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-14 13:59 KST",
+    "updatedAt": "2026-10-14 21:00 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-14 13:59 KST"
+          "마지막 자동 현황 생성 2026-10-14 21:00 KST"
         ]
       },
       {
