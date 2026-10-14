@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-15 02:17 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-15 06:45 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,15 +57,15 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| hq | main | ✅ 정상 | 20 | 2026-10-14 chore(status): GitHub 에이전트 자동 갱신 |
-| isatipsadbles | main | ✅ 정상 | 45 | 2026-10-14 Add parents home moving preparation guide (wematch CTA) |
+| isatipsadbles | main | ✅ 정상 | 47 | 2026-10-14 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 21 | 2026-10-14 chore(status): GitHub 에이전트 자동 갱신 |
 | jeakyung-assets | main | ✅ 정상 | 1 | 2026-10-14 fix(groupware): 가입·로그인 인증 오류 원인을 안내 메시지로 표시 (메일 발송 한도 초과 등) |
 | rsuri | main | ✅ 정상 | 47 | 2026-10-14 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | nutrifit | main | ✅ 정상 | 29 | 2026-10-14 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
 | gajun-onesearch | main | ✅ 정상 | 25 | 2026-10-14 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
 | baro-battery | main | ✅ 정상 | 25 | 2026-10-14 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | threads-media | main | ✅ 정상 | 2 | 2026-10-14 Add files via upload |
-| vpn | main | ✅ 정상 | 49 | 2026-10-14 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 47 | 2026-10-14 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | clock-adbles-site | main | ✅ 정상 | 2 | 2026-10-12 fix(deploy): 커스텀 도메인 route에 zone_name 지정 (Can't infer zone 오 |
 | teogisa | main | ✅ 정상 | 1 | 2026-10-09 Add GA4 tag G-88QZEDWBT8 (adbles.com) |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |
