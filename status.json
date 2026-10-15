@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-15 13:48 KST",
+  "scannedAt": "2026-10-15 20:37 KST",
   "today": "2026-10-15",
   "todo": {
     "done": 4,
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T21:45:49Z",
+        "lastCommitAt": "2026-10-15T04:48:21Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 21,
         "issues": [],
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-15T03:43:56Z",
-        "lastCommitMsg": "Add move-out maintenance fee settlement guide (wematch CTA)",
-        "commits7d": 48,
+        "lastCommitAt": "2026-10-15T07:43:49Z",
+        "lastCommitMsg": "Add rainy day moving preparation guide (isabang CTA)",
+        "commits7d": 49,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,7 +517,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T05:31:01Z",
+        "lastCommitAt": "2026-10-15T05:18:32Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 47,
         "issues": [],
@@ -639,7 +639,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-15T00:07:57Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 47,
+        "commits7d": 45,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-15 13:48 KST",
+    "updatedAt": "2026-10-15 20:37 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-15 13:48 KST"
+          "마지막 자동 현황 생성 2026-10-15 20:37 KST"
         ]
       },
       {
