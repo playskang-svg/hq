@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-16 02:06 KST",
+  "scannedAt": "2026-10-16 06:28 KST",
   "today": "2026-10-16",
   "todo": {
     "done": 4,
@@ -385,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-15T11:37:45Z",
+        "lastCommitAt": "2026-10-15T17:06:44Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 21,
+        "commits7d": 22,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-15T07:43:49Z",
-        "lastCommitMsg": "Add rainy day moving preparation guide (isabang CTA)",
-        "commits7d": 49,
+        "lastCommitAt": "2026-10-15T20:55:33Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 51,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -639,7 +639,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-15T00:07:57Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 45,
+        "commits7d": 43,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-16 02:06 KST",
+    "updatedAt": "2026-10-16 06:28 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-16 02:06 KST"
+          "마지막 자동 현황 생성 2026-10-16 06:28 KST"
         ]
       },
       {
