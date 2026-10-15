@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-15 06:45 KST",
+  "scannedAt": "2026-10-15 13:48 KST",
   "today": "2026-10-15",
   "todo": {
     "done": 4,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T01:24:46Z",
+        "lastCommitAt": "2026-10-15T00:52:47Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -371,7 +371,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T02:01:44Z",
+        "lastCommitAt": "2026-10-15T01:35:36Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T17:17:23Z",
+        "lastCommitAt": "2026-10-14T21:45:49Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 21,
         "issues": [],
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T21:17:31Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 47,
+        "lastCommitAt": "2026-10-15T03:43:56Z",
+        "lastCommitMsg": "Add move-out maintenance fee settlement guide (wematch CTA)",
+        "commits7d": 48,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,7 +459,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T02:08:24Z",
+        "lastCommitAt": "2026-10-15T01:48:01Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
@@ -637,7 +637,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T00:39:08Z",
+        "lastCommitAt": "2026-10-15T00:07:57Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 47,
         "issues": [],
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-15 06:45 KST",
+    "updatedAt": "2026-10-15 13:48 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-15 06:45 KST"
+          "마지막 자동 현황 생성 2026-10-15 13:48 KST"
         ]
       },
       {
