@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-17 13:35 KST",
+  "scannedAt": "2026-10-17 19:51 KST",
   "today": "2026-10-17",
   "todo": {
     "done": 4,
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-16T21:17:06Z",
+        "lastCommitAt": "2026-10-17T04:35:50Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 23,
         "issues": [],
@@ -401,7 +401,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-16T23:23:25Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 41,
+        "commits7d": 39,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,8 +517,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-16T08:18:19Z",
-        "lastCommitMsg": "soft-deploy: adbles.com 용 별도 Cloudflare 시크릿(SOFT_*) 우선 사용 (#78)",
+        "lastCommitAt": "2026-10-17T05:06:55Z",
+        "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 46,
         "issues": [],
         "ok": true,
@@ -639,7 +639,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-16T23:53:46Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 36,
+        "commits7d": 34,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-17 13:35 KST",
+    "updatedAt": "2026-10-17 19:51 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-17 13:35 KST"
+          "마지막 자동 현황 생성 2026-10-17 19:51 KST"
         ]
       },
       {
