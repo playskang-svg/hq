@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-18 13:41 KST",
+  "scannedAt": "2026-10-18 20:16 KST",
   "today": "2026-10-18",
   "todo": {
     "done": 4,
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-17T20:40:33Z",
+        "lastCommitAt": "2026-10-18T04:41:08Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 24,
         "issues": [],
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-17T23:00:02Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 35,
+        "lastCommitAt": "2026-10-18T10:37:21Z",
+        "lastCommitMsg": "Footer: add related family sites (crosslink)",
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,9 +459,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T01:30:05Z",
-        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "lastCommitAt": "2026-10-18T10:36:15Z",
+        "lastCommitMsg": "Footer: add related family sites (crosslink)",
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,9 +517,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-17T05:06:55Z",
-        "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 46,
+        "lastCommitAt": "2026-10-18T10:39:36Z",
+        "lastCommitMsg": "Footer: add related family sites (crosslink)",
+        "commits7d": 47,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -637,9 +637,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-17T23:25:05Z",
-        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 32,
+        "lastCommitAt": "2026-10-18T10:37:38Z",
+        "lastCommitMsg": "Footer: add related family sites (crosslink)",
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-18 13:41 KST",
+    "updatedAt": "2026-10-18 20:16 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-18 13:41 KST"
+          "마지막 자동 현황 생성 2026-10-18 20:16 KST"
         ]
       },
       {
