@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-19 00:55 KST",
+  "scannedAt": "2026-10-19 05:50 KST",
   "today": "2026-10-19",
   "todo": {
     "done": 4,
@@ -385,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T11:16:22Z",
+        "lastCommitAt": "2026-10-18T15:55:52Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 24,
+        "commits7d": 25,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T10:37:21Z",
-        "lastCommitMsg": "Footer: add related family sites (crosslink)",
-        "commits7d": 33,
+        "lastCommitAt": "2026-10-18T20:03:28Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 35,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -639,7 +639,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-18T10:37:38Z",
         "lastCommitMsg": "Footer: add related family sites (crosslink)",
-        "commits7d": 31,
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-19 00:55 KST",
+    "updatedAt": "2026-10-19 05:50 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-19 00:55 KST"
+          "마지막 자동 현황 생성 2026-10-19 05:50 KST"
         ]
       },
       {
