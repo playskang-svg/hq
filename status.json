@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-19 05:50 KST",
+  "scannedAt": "2026-10-19 13:49 KST",
   "today": "2026-10-19",
   "todo": {
     "done": 4,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T00:19:20Z",
+        "lastCommitAt": "2026-10-19T00:30:13Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -341,9 +341,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-12T01:44:55Z",
-        "lastCommitMsg": "fix(deploy): 커스텀 도메인 route에 zone_name 지정 (Can't infer zone 오류)",
-        "commits7d": 1,
+        "lastCommitAt": "2026-10-12T01:44:58Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -371,9 +371,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T01:13:43Z",
+        "lastCommitAt": "2026-10-19T01:24:53Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 21,
+        "commits7d": 22,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T15:55:52Z",
+        "lastCommitAt": "2026-10-18T20:50:29Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 25,
         "issues": [],
@@ -399,8 +399,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T20:03:28Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
+        "lastCommitAt": "2026-10-19T03:12:21Z",
+        "lastCommitMsg": "Add winter condensation/mold prevention guide (KDCA + MOLIT + KCA sources)",
         "commits7d": 35,
         "issues": [],
         "ok": true,
@@ -459,8 +459,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T10:36:15Z",
-        "lastCommitMsg": "Footer: add related family sites (crosslink)",
+        "lastCommitAt": "2026-10-19T01:37:15Z",
+        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
         "ok": true,
@@ -637,8 +637,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T10:37:38Z",
-        "lastCommitMsg": "Footer: add related family sites (crosslink)",
+        "lastCommitAt": "2026-10-18T23:39:16Z",
+        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
         "ok": true,
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-19 05:50 KST",
+    "updatedAt": "2026-10-19 13:49 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-19 05:50 KST"
+          "마지막 자동 현황 생성 2026-10-19 13:49 KST"
         ]
       },
       {
