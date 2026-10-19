@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-19 13:49 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-19 22:28 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,22 +57,22 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 35 | 2026-10-19 Add winter condensation/mold prevention guide (KDCA + MOLIT  |
-| nutrifit | main | ✅ 정상 | 29 | 2026-10-19 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 22 | 2026-10-19 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| threads-media | main | ✅ 정상 | 3 | 2026-10-19 Add files via upload |
+| nutrifit | main | ✅ 정상 | 31 | 2026-10-19 feat: 홍삼 먹는 시간 가이드 |
+| gajun-onesearch | main | ✅ 정상 | 25 | 2026-10-19 Add guide: winter-condensation-dehumidifier (MOLIT condensat |
+| isatipsadbles | main | ✅ 정상 | 41 | 2026-10-19 fix: 중복 import 제거 (novemberSonDayArticles) - 배포 type-check 실 |
+| blog0001 | main | ✅ 정상 | 1 | 2026-10-19 chore: add IndexNow key file |
+| rsuri | main | ✅ 정상 | 15 | 2026-10-19 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 25 | 2026-10-19 chore(status): GitHub 에이전트 자동 갱신 |
 | baro-battery | main | ✅ 정상 | 21 | 2026-10-19 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | vpn | main | ✅ 정상 | 29 | 2026-10-18 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 25 | 2026-10-18 chore(status): GitHub 에이전트 자동 갱신 |
-| rsuri | main | ✅ 정상 | 47 | 2026-10-18 Footer: add related family sites (crosslink) |
 | jeakyung-assets | main | ✅ 정상 | 1 | 2026-10-14 fix(groupware): 가입·로그인 인증 오류 원인을 안내 메시지로 표시 (메일 발송 한도 초과 등) |
-| threads-media | main | ✅ 정상 | 2 | 2026-10-14 Add files via upload |
 | clock-adbles-site | main | ✅ 정상 | 0 | 2026-10-12  |
 | teogisa | main | ✅ 정상 | 0 | 2026-10-11  |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |
 | atttrip-assets | main | ✅ 정상 | 0 | 2026-09-26  |
 | affiliatelink | main | ✅ 정상 | 0 | 2026-09-25  |
 | tipspedia-hub-theme | main | ✅ 정상 | 0 | 2026-09-25  |
-| blog0001 | main | ✅ 정상 | 0 | 2026-09-25  |
 | blogger-auto-post | main | ✅ 정상 | 0 | 2026-09-19  |
 | proshot | main | ✅ 정상 | 0 | 2026-08-14  |
 | receipt | main | ✅ 정상 | 0 | 2026-08-04  |

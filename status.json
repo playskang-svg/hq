@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-19 13:49 KST",
+  "scannedAt": "2026-10-19 22:28 KST",
   "today": "2026-10-19",
   "todo": {
     "done": 4,
@@ -281,9 +281,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-25T23:54:23Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-10-19T07:02:19Z",
+        "lastCommitMsg": "chore: add IndexNow key file",
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -371,9 +371,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T01:24:53Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 22,
+        "lastCommitAt": "2026-10-19T11:37:27Z",
+        "lastCommitMsg": "Add guide: winter-condensation-dehumidifier (MOLIT condensation guide, KCA 2024 dehumidifier test)",
+        "commits7d": 25,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T20:50:29Z",
+        "lastCommitAt": "2026-10-19T04:49:18Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 25,
         "issues": [],
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T03:12:21Z",
-        "lastCommitMsg": "Add winter condensation/mold prevention guide (KDCA + MOLIT + KCA sources)",
-        "commits7d": 35,
+        "lastCommitAt": "2026-10-19T11:17:19Z",
+        "lastCommitMsg": "fix: 중복 import 제거 (novemberSonDayArticles) - 배포 type-check 실패 수정",
+        "commits7d": 41,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,9 +459,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T01:37:15Z",
-        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "lastCommitAt": "2026-10-19T12:00:01Z",
+        "lastCommitMsg": "feat: 홍삼 먹는 시간 가이드",
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,9 +517,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T10:39:36Z",
-        "lastCommitMsg": "Footer: add related family sites (crosslink)",
-        "commits7d": 47,
+        "lastCommitAt": "2026-10-19T05:26:30Z",
+        "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 15,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -577,9 +577,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T01:06:50Z",
+        "lastCommitAt": "2026-10-19T13:14:36Z",
         "lastCommitMsg": "Add files via upload",
-        "commits7d": 2,
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-19 13:49 KST",
+    "updatedAt": "2026-10-19 22:28 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-19 13:49 KST"
+          "마지막 자동 현황 생성 2026-10-19 22:28 KST"
         ]
       },
       {
