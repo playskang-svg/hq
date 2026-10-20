@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-20 07:25 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-20 13:57 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,16 +57,16 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 49 | 2026-10-19 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 29 | 2026-10-19 Add guide: home-fan-heater-electricity-cost (KEPCO tariff, F |
-| teogisa | main | ✅ 정상 | 1 | 2026-10-19 chore(seo): IndexNow 키 파일 추가 |
-| nutrifit | main | ✅ 정상 | 33 | 2026-10-19 feat: 수능 도시락 메뉴·보관 가이드 |
+| gajun-onesearch | main | ✅ 정상 | 37 | 2026-10-20 content(gajun): 차량 무선청소기·아기 세탁기·에어컨 AS(브랜드 중립)·수입 빌트인 인덕션(브랜 |
+| nutrifit | main | ✅ 정상 | 32 | 2026-10-20 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 21 | 2026-10-20 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 29 | 2026-10-20 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 46 | 2026-10-20 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 25 | 2026-10-19 chore(status): GitHub 에이전트 자동 갱신 |
+| teogisa | main | ✅ 정상 | 1 | 2026-10-19 chore(seo): IndexNow 키 파일 추가 |
 | threads-media | main | ✅ 정상 | 3 | 2026-10-19 Add files via upload |
 | blog0001 | main | ✅ 정상 | 1 | 2026-10-19 chore: add IndexNow key file |
 | rsuri | main | ✅ 정상 | 14 | 2026-10-19 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 21 | 2026-10-19 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 29 | 2026-10-18 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | jeakyung-assets | main | ✅ 정상 | 1 | 2026-10-14 fix(groupware): 가입·로그인 인증 오류 원인을 안내 메시지로 표시 (메일 발송 한도 초과 등) |
 | clock-adbles-site | main | ✅ 정상 | 0 | 2026-10-12  |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |

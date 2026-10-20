@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-20 07:25 KST",
+  "scannedAt": "2026-10-20 13:57 KST",
   "today": "2026-10-20",
   "todo": {
     "done": 4,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T00:30:13Z",
+        "lastCommitAt": "2026-10-20T01:18:08Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -371,9 +371,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T18:22:03Z",
-        "lastCommitMsg": "Add guide: home-fan-heater-electricity-cost (KEPCO tariff, FTC/KCA heater safety stats)",
-        "commits7d": 29,
+        "lastCommitAt": "2026-10-20T03:54:55Z",
+        "lastCommitMsg": "content(gajun): 차량 무선청소기·아기 세탁기·에어컨 AS(브랜드 중립)·수입 빌트인 인덕션(브랜드 중립) 4편 공식 출처 기반 보강(1,500자+, 확인일 2026-10-20) 후 index 전환",
+        "commits7d": 37,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -385,7 +385,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T13:28:13Z",
+        "lastCommitAt": "2026-10-19T22:25:19Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 25,
         "issues": [],
@@ -399,9 +399,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T22:00:20Z",
+        "lastCommitAt": "2026-10-20T00:14:41Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 49,
+        "commits7d": 46,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,9 +459,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T17:43:00Z",
-        "lastCommitMsg": "feat: 수능 도시락 메뉴·보관 가이드",
-        "commits7d": 33,
+        "lastCommitAt": "2026-10-20T02:03:23Z",
+        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 32,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -637,7 +637,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-18T23:39:16Z",
+        "lastCommitAt": "2026-10-20T00:39:47Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-20 07:25 KST",
+    "updatedAt": "2026-10-20 13:57 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-20 07:25 KST"
+          "마지막 자동 현황 생성 2026-10-20 13:57 KST"
         ]
       },
       {
