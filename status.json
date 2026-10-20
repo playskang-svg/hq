@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-20 13:57 KST",
+  "scannedAt": "2026-10-20 20:46 KST",
   "today": "2026-10-20",
   "todo": {
     "done": 4,
@@ -385,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T22:25:19Z",
+        "lastCommitAt": "2026-10-20T04:57:45Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 25,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -401,7 +401,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-20T00:14:41Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 46,
+        "commits7d": 45,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,9 +459,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-20T02:03:23Z",
+        "lastCommitAt": "2026-10-20T08:51:36Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 32,
+        "commits7d": 34,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,9 +517,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T05:26:30Z",
+        "lastCommitAt": "2026-10-20T05:24:45Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 14,
+        "commits7d": 11,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-20 13:57 KST",
+    "updatedAt": "2026-10-20 20:46 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -674,7 +674,7 @@
         "achievements": [
           "GitHub API로 20/32개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-20 13:57 KST"
+          "마지막 자동 현황 생성 2026-10-20 20:46 KST"
         ]
       },
       {
