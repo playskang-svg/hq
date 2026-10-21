@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-21 06:41 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-21 13:56 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -41,7 +41,7 @@ pie showData
 
 - 없음
 
-## 저장소 — 20/32 정상
+## 저장소 — 21/33 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
@@ -57,15 +57,16 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 46 | 2026-10-20 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 35 | 2026-10-21 feat(post): 겨울 굴 노로바이러스 예방 가이드 (식약처 기준) |
+| isatipsadbles | main | ✅ 정상 | 43 | 2026-10-21 feat(article): 가스보일러 켜기 전 5분 점검 가이드 (행안부·가스안전공사·경기도 안내) |
+| gajun-onesearch | main | ✅ 정상 | 39 | 2026-10-21 content(gajun): 공기청정기 호환필터(소비자원 2026.7 20종 시험)·겨울 세탁기 결빙 예방  |
+| hotel | main | ✅ 정상 | 2 | 2026-10-21 Move site to public/, add Cloudflare Workers assets config w |
+| baro-battery | main | ✅ 정상 | 21 | 2026-10-21 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 29 | 2026-10-21 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 27 | 2026-10-20 chore(status): GitHub 에이전트 자동 갱신 |
-| nutrifit | main | ✅ 정상 | 34 | 2026-10-20 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
 | rsuri | main | ✅ 정상 | 11 | 2026-10-20 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 37 | 2026-10-20 content(gajun): 차량 무선청소기·아기 세탁기·에어컨 AS(브랜드 중립)·수입 빌트인 인덕션(브랜 |
-| baro-battery | main | ✅ 정상 | 21 | 2026-10-20 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 29 | 2026-10-20 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | teogisa | main | ✅ 정상 | 1 | 2026-10-19 chore(seo): IndexNow 키 파일 추가 |
-| threads-media | main | ✅ 정상 | 3 | 2026-10-19 Add files via upload |
+| threads-media | main | ✅ 정상 | 1 | 2026-10-19 Add files via upload |
 | blog0001 | main | ✅ 정상 | 1 | 2026-10-19 chore: add IndexNow key file |
 | jeakyung-assets | main | ✅ 정상 | 1 | 2026-10-14 fix(groupware): 가입·로그인 인증 오류 원인을 안내 메시지로 표시 (메일 발송 한도 초과 등) |
 | clock-adbles-site | main | ✅ 정상 | 0 | 2026-10-12  |
