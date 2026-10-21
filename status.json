@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-21 13:56 KST",
+  "scannedAt": "2026-10-21 20:58 KST",
   "today": "2026-10-21",
   "todo": {
     "done": 4,
@@ -399,7 +399,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-20T21:41:24Z",
+        "lastCommitAt": "2026-10-21T04:56:47Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 27,
         "issues": [],
@@ -415,7 +415,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-21T02:31:22Z",
         "lastCommitMsg": "feat(article): 가스보일러 켜기 전 5분 점검 가이드 (행안부·가스안전공사·경기도 안내)",
-        "commits7d": 43,
+        "commits7d": 41,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -443,9 +443,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T06:43:20Z",
-        "lastCommitMsg": "fix(groupware): 가입·로그인 인증 오류 원인을 안내 메시지로 표시 (메일 발송 한도 초과 등)",
-        "commits7d": 1,
+        "lastCommitAt": "2026-10-14T06:43:23Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -531,7 +531,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-20T05:24:45Z",
+        "lastCommitAt": "2026-10-21T05:26:04Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 11,
         "issues": [],
@@ -661,7 +661,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-21 13:56 KST",
+    "updatedAt": "2026-10-21 20:58 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -688,7 +688,7 @@
         "achievements": [
           "GitHub API로 21/33개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-21 13:56 KST"
+          "마지막 자동 현황 생성 2026-10-21 20:58 KST"
         ]
       },
       {
