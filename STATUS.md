@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-22 02:17 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-22 06:47 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,10 +57,10 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| isatipsadbles | main | ✅ 정상 | 41 | 2026-10-21 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 26 | 2026-10-21 chore(status): GitHub 에이전트 자동 갱신 |
 | rsuri | main | ✅ 정상 | 11 | 2026-10-21 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | nutrifit | main | ✅ 정상 | 35 | 2026-10-21 feat(post): 겨울 굴 노로바이러스 예방 가이드 (식약처 기준) |
-| isatipsadbles | main | ✅ 정상 | 41 | 2026-10-21 feat(article): 가스보일러 켜기 전 5분 점검 가이드 (행안부·가스안전공사·경기도 안내) |
 | gajun-onesearch | main | ✅ 정상 | 39 | 2026-10-21 content(gajun): 공기청정기 호환필터(소비자원 2026.7 20종 시험)·겨울 세탁기 결빙 예방  |
 | hotel | main | ✅ 정상 | 2 | 2026-10-21 Move site to public/, add Cloudflare Workers assets config w |
 | baro-battery | main | ✅ 정상 | 21 | 2026-10-21 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
