@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-22 06:47 KST",
+  "scannedAt": "2026-10-22 13:57 KST",
   "today": "2026-10-22",
   "todo": {
     "done": 4,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-21T00:57:00Z",
+        "lastCommitAt": "2026-10-22T00:55:05Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -371,9 +371,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-21T01:52:49Z",
-        "lastCommitMsg": "content(gajun): 공기청정기 호환필터(소비자원 2026.7 20종 시험)·겨울 세탁기 결빙 예방 2편 신규 (공식 출처, 확인일 2026-10-21)",
-        "commits7d": 39,
+        "lastCommitAt": "2026-10-22T01:42:14Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 40,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -399,7 +399,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-21T17:17:42Z",
+        "lastCommitAt": "2026-10-21T21:47:16Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -415,7 +415,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-21T21:12:55Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 41,
+        "commits7d": 37,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,8 +473,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-21T02:34:15Z",
-        "lastCommitMsg": "feat(post): 겨울 굴 노로바이러스 예방 가이드 (식약처 기준)",
+        "lastCommitAt": "2026-10-22T01:48:24Z",
+        "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 35,
         "issues": [],
         "ok": true,
@@ -651,7 +651,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-21T00:09:29Z",
+        "lastCommitAt": "2026-10-22T00:12:57Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
@@ -661,7 +661,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-22 06:47 KST",
+    "updatedAt": "2026-10-22 13:57 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -688,7 +688,7 @@
         "achievements": [
           "GitHub API로 21/33개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-22 06:47 KST"
+          "마지막 자동 현황 생성 2026-10-22 13:57 KST"
         ]
       },
       {
