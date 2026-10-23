@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-23 13:58 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-23 20:46 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -57,18 +57,18 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| rsuri | main | ✅ 정상 | 13 | 2026-10-23 Merge pull request #80 from playskang-svg/claude/admin-hub-r |
+| rsuri | main | ✅ 정상 | 18 | 2026-10-23 Merge pull request #84 from playskang-svg/claude/hub-trim |
+| jeakyung-assets | main | ✅ 정상 | 4 | 2026-10-23 Lay out resource buttons in responsive grids |
+| hq | main | ✅ 정상 | 26 | 2026-10-23 chore(status): GitHub 에이전트 자동 갱신 |
 | nutrifit | main | ✅ 정상 | 35 | 2026-10-23 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
 | gajun-onesearch | main | ✅ 정상 | 41 | 2026-10-23 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
 | baro-battery | main | ✅ 정상 | 21 | 2026-10-23 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
 | vpn | main | ✅ 정상 | 29 | 2026-10-23 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | isatipsadbles | main | ✅ 정상 | 36 | 2026-10-22 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 26 | 2026-10-22 chore(status): GitHub 에이전트 자동 갱신 |
 | hotel | main | ✅ 정상 | 2 | 2026-10-21 Move site to public/, add Cloudflare Workers assets config w |
 | teogisa | main | ✅ 정상 | 1 | 2026-10-19 chore(seo): IndexNow 키 파일 추가 |
 | threads-media | main | ✅ 정상 | 1 | 2026-10-19 Add files via upload |
 | blog0001 | main | ✅ 정상 | 1 | 2026-10-19 chore: add IndexNow key file |
-| jeakyung-assets | main | ✅ 정상 | 0 | 2026-10-14  |
 | clock-adbles-site | main | ✅ 정상 | 0 | 2026-10-12  |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |
 | atttrip-assets | main | ✅ 정상 | 0 | 2026-09-26  |

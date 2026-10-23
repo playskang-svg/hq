@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-23 13:58 KST",
+  "scannedAt": "2026-10-23 20:46 KST",
   "today": "2026-10-23",
   "todo": {
     "done": 4,
@@ -399,7 +399,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-22T21:41:39Z",
+        "lastCommitAt": "2026-10-23T04:58:50Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -443,9 +443,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-14T06:43:23Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-10-23T05:52:26Z",
+        "lastCommitMsg": "Lay out resource buttons in responsive grids",
+        "commits7d": 4,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -531,9 +531,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-23T04:56:37Z",
-        "lastCommitMsg": "Merge pull request #80 from playskang-svg/claude/admin-hub-redesign",
-        "commits7d": 13,
+        "lastCommitAt": "2026-10-23T06:16:11Z",
+        "lastCommitMsg": "Merge pull request #84 from playskang-svg/claude/hub-trim",
+        "commits7d": 18,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -661,7 +661,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-23 13:58 KST",
+    "updatedAt": "2026-10-23 20:46 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -688,7 +688,7 @@
         "achievements": [
           "GitHub API로 21/33개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-23 13:58 KST"
+          "마지막 자동 현황 생성 2026-10-23 20:46 KST"
         ]
       },
       {
