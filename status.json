@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-24 13:43 KST",
+  "scannedAt": "2026-10-24 20:10 KST",
   "today": "2026-10-24",
   "todo": {
     "done": 4,
@@ -399,7 +399,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-23T21:28:39Z",
+        "lastCommitAt": "2026-10-24T04:43:46Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -531,8 +531,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-23T06:16:11Z",
-        "lastCommitMsg": "Merge pull request #84 from playskang-svg/claude/hub-trim",
+        "lastCommitAt": "2026-10-24T05:09:09Z",
+        "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 18,
         "issues": [],
         "ok": true,
@@ -661,7 +661,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-24 13:43 KST",
+    "updatedAt": "2026-10-24 20:10 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -688,7 +688,7 @@
         "achievements": [
           "GitHub API로 21/33개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-24 13:43 KST"
+          "마지막 자동 현황 생성 2026-10-24 20:10 KST"
         ]
       },
       {
