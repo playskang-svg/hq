@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-25 05:55 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-10-25 13:50 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -41,10 +41,11 @@ pie showData
 
 - 없음
 
-## 저장소 — 21/33 정상
+## 저장소 — 21/34 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
+| bizhelp-make | main | ⚠️ 커밋 조회 실패 | 0 | 2026-10-24  |
 | adbles-agents | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 65 | 2026-09-15 fix(ci): seo-auto-publish 권한 키를 statuses 로 정정 |
 | japantravelsite | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 35 | 2026-09-15 ci: fix statuses permission in seo-auto-publish workflow |
 | bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 13 | 2026-09-14 feat: 사업소개페이지 제작 링크 추가 |
@@ -57,14 +58,14 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| nutrifit | main | ✅ 정상 | 35 | 2026-10-25 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 43 | 2026-10-25 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| jeakyung-assets | main | ✅ 정상 | 24 | 2026-10-25 Merge pull request #126 from playskang-svg/fix/smart-placeme |
+| baro-battery | main | ✅ 정상 | 21 | 2026-10-25 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 29 | 2026-10-24 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | isatipsadbles | main | ✅ 정상 | 36 | 2026-10-24 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| jeakyung-assets | main | ✅ 정상 | 16 | 2026-10-24 Merge pull request #122 from playskang-svg/feat/chatbot-retr |
 | hq | main | ✅ 정상 | 26 | 2026-10-24 chore(status): GitHub 에이전트 자동 갱신 |
 | rsuri | main | ✅ 정상 | 18 | 2026-10-24 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| nutrifit | main | ✅ 정상 | 35 | 2026-10-24 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 42 | 2026-10-24 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 21 | 2026-10-24 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 29 | 2026-10-24 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | hotel | main | ✅ 정상 | 2 | 2026-10-21 Move site to public/, add Cloudflare Workers assets config w |
 | teogisa | main | ✅ 정상 | 1 | 2026-10-19 chore(seo): IndexNow 키 파일 추가 |
 | threads-media | main | ✅ 정상 | 1 | 2026-10-19 Add files via upload |

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-25 05:55 KST",
+  "scannedAt": "2026-10-25 13:50 KST",
   "today": "2026-10-25",
   "todo": {
     "done": 4,
@@ -163,7 +163,7 @@
     "doingList": []
   },
   "repos": {
-    "total": 33,
+    "total": 34,
     "ok": 21,
     "dirty": 12,
     "unpushed": 0,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T01:06:07Z",
+        "lastCommitAt": "2026-10-25T00:32:51Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -273,6 +273,22 @@
         ],
         "ok": false,
         "source": "snapshot"
+      },
+      {
+        "name": "bizhelp-make",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-10-24T23:54:17Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [
+          "커밋 조회 실패"
+        ],
+        "ok": false,
+        "source": "github"
       },
       {
         "name": "blog0001",
@@ -371,9 +387,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T01:49:57Z",
+        "lastCommitAt": "2026-10-25T01:26:52Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 42,
+        "commits7d": 43,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -399,7 +415,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T16:01:46Z",
+        "lastCommitAt": "2026-10-24T20:55:12Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -413,7 +429,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T20:10:33Z",
+        "lastCommitAt": "2026-10-24T23:00:00Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 36,
         "issues": [],
@@ -443,9 +459,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T17:11:26Z",
-        "lastCommitMsg": "Merge pull request #122 from playskang-svg/feat/chatbot-retry",
-        "commits7d": 16,
+        "lastCommitAt": "2026-10-25T01:16:08Z",
+        "lastCommitMsg": "Merge pull request #126 from playskang-svg/fix/smart-placement-and-diagnostics",
+        "commits7d": 24,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,7 +489,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T01:56:08Z",
+        "lastCommitAt": "2026-10-25T01:35:36Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 35,
         "issues": [],
@@ -651,7 +667,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T00:01:54Z",
+        "lastCommitAt": "2026-10-24T23:43:29Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
@@ -661,7 +677,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-25 05:55 KST",
+    "updatedAt": "2026-10-25 13:50 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -686,9 +702,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 21/33개 저장소 직접 확인",
+          "GitHub API로 22/34개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-25 05:55 KST"
+          "마지막 자동 현황 생성 2026-10-25 13:50 KST"
         ]
       },
       {
