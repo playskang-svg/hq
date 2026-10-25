@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-25 13:50 KST",
+  "scannedAt": "2026-10-25 20:40 KST",
   "today": "2026-10-25",
   "todo": {
     "done": 4,
@@ -415,7 +415,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T20:55:12Z",
+        "lastCommitAt": "2026-10-25T04:50:31Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -431,7 +431,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-24T23:00:00Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 36,
+        "commits7d": 35,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -491,7 +491,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-25T01:35:36Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 35,
+        "commits7d": 34,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -547,9 +547,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T05:09:09Z",
+        "lastCommitAt": "2026-10-25T05:25:52Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 18,
+        "commits7d": 17,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -669,7 +669,7 @@
         "behind": 0,
         "lastCommitAt": "2026-10-24T23:43:29Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -677,7 +677,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-25 13:50 KST",
+    "updatedAt": "2026-10-25 20:40 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -704,7 +704,7 @@
         "achievements": [
           "GitHub API로 22/34개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-25 13:50 KST"
+          "마지막 자동 현황 생성 2026-10-25 20:40 KST"
         ]
       },
       {
