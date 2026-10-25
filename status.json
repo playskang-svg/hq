@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-10-26 01:29 KST",
+  "scannedAt": "2026-10-26 05:55 KST",
   "today": "2026-10-26",
   "todo": {
     "done": 4,
@@ -415,7 +415,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T11:40:17Z",
+        "lastCommitAt": "2026-10-25T16:29:40Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 26,
         "issues": [],
@@ -429,7 +429,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T23:00:00Z",
+        "lastCommitAt": "2026-10-25T20:22:02Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 35,
         "issues": [],
@@ -677,7 +677,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-26 01:29 KST",
+    "updatedAt": "2026-10-26 05:55 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -704,7 +704,7 @@
         "achievements": [
           "GitHub API로 22/34개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-26 01:29 KST"
+          "마지막 자동 현황 생성 2026-10-26 05:55 KST"
         ]
       },
       {
