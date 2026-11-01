@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-10-26 05:55 KST",
-  "today": "2026-10-26",
+  "scannedAt": "2026-11-01 15:16 KST",
+  "today": "2026-11-01",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 48
+        "overdue": 54
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 48
+        "overdue": 54
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 48
+        "overdue": 54
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 47
+        "overdue": 53
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 45
+        "overdue": 51
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 45
+        "overdue": 51
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 43
+        "overdue": 49
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 42
+        "overdue": 48
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 42
+        "overdue": 48
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 41
+        "overdue": 47
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 40
+        "overdue": 46
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 39
+        "overdue": 45
       },
       {
         "line": 37,
@@ -156,15 +156,15 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 38
+        "overdue": 44
       }
     ],
     "upcoming": [],
     "doingList": []
   },
   "repos": {
-    "total": 34,
-    "ok": 21,
+    "total": 38,
+    "ok": 25,
     "dirty": 12,
     "unpushed": 0,
     "behind": 0,
@@ -251,7 +251,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T00:32:51Z",
+        "lastCommitAt": "2026-11-01T01:29:03Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -297,9 +297,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T07:02:19Z",
-        "lastCommitMsg": "chore: add IndexNow key file",
-        "commits7d": 1,
+        "lastCommitAt": "2026-10-19T07:02:22Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -365,6 +365,20 @@
         "source": "github"
       },
       {
+        "name": "coupon-pinda",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-10-27T08:04:20Z",
+        "lastCommitMsg": "세시간전 전용 쿠폰코드 추가(클룩 3·KKday 5), 원본 링크경유 전용코드 4개 제거",
+        "commits7d": 3,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "funnytest",
         "branch": "main",
         "upstream": "origin/main",
@@ -387,9 +401,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T01:26:52Z",
+        "lastCommitAt": "2026-11-01T02:26:40Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 43,
+        "commits7d": 27,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -401,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-21T01:11:48Z",
-        "lastCommitMsg": "Move site to public/, add Cloudflare Workers assets config with custom domain",
-        "commits7d": 2,
+        "lastCommitAt": "2026-10-21T01:11:49Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,9 +429,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T16:29:40Z",
+        "lastCommitAt": "2026-10-25T20:55:39Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 26,
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -429,9 +443,23 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T20:22:02Z",
+        "lastCommitAt": "2026-11-01T00:05:11Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 35,
+        "commits7d": 21,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "it-pinda",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-11-01T06:09:39Z",
+        "lastCommitMsg": "Rename the site to the unique search keyword 핀다구독 and add IndexNow",
+        "commits7d": 21,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,9 +487,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T01:16:08Z",
-        "lastCommitMsg": "Merge pull request #126 from playskang-svg/fix/smart-placement-and-diagnostics",
-        "commits7d": 24,
+        "lastCommitAt": "2026-10-28T13:02:16Z",
+        "lastCommitMsg": "feat(groupware): add newbiz02 public contract results dashboard",
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -489,9 +517,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T01:35:36Z",
+        "lastCommitAt": "2026-11-01T02:32:22Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 34,
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -547,9 +575,23 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T05:25:52Z",
+        "lastCommitAt": "2026-10-31T06:25:42Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 17,
+        "commits7d": 53,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "softdaiso",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-10-27T07:45:00Z",
+        "lastCommitMsg": ".wrangler 임시 폴더 추적 제외",
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -577,9 +619,23 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T18:01:56Z",
-        "lastCommitMsg": "chore(seo): IndexNow 키 파일 추가",
-        "commits7d": 1,
+        "lastCommitAt": "2026-10-19T18:01:59Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "theredincome1",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-10-27T08:27:59Z",
+        "lastCommitMsg": "PDF 판매 사이트에 추가할 전자책 PDF(dist/threads.pdf)와 상품 등록 지시서",
+        "commits7d": 5,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -607,9 +663,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-19T13:14:36Z",
-        "lastCommitMsg": "Add files via upload",
-        "commits7d": 1,
+        "lastCommitAt": "2026-10-19T13:14:39Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -667,7 +723,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-24T23:43:29Z",
+        "lastCommitAt": "2026-11-01T00:27:13Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -677,7 +733,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-10-26 05:55 KST",
+    "updatedAt": "2026-11-01 15:16 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -702,9 +758,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 22/34개 저장소 직접 확인",
+          "GitHub API로 26/38개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-10-26 05:55 KST"
+          "마지막 자동 현황 생성 2026-11-01 15:16 KST"
         ]
       },
       {

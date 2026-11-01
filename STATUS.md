@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-10-26 05:55 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-01 15:16 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -23,25 +23,25 @@ pie showData
 
 ### ↻ 이월 — 다음으로 넘길 일 (13)
 
-- 09/08 모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희) @본인 _(사이트 제작)_ — **48일 지남**
-- 09/08 모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인 @본인 _(사이트 제작)_ — **48일 지남**
-- 09/08 크몽 랜딩페이지 서비스(P01) v2.1 등록 @수익환 _(온라인 수익화)_ — **48일 지남**
-- 09/09 모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조 @본인 _(사이트 제작)_ — **47일 지남**
-- 09/11 토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터 _(온라인 수익화)_ — **45일 지남**
-- 09/11 수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행) _(사이트 제작)_ — **45일 지남**
-- 09/13 팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결 @본인 _(사이트 제작)_ — **43일 지남**
-- 09/14 모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고) @본인 _(사이트 제작)_ — **42일 지남**
-- 09/14 팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤) @본인 _(온라인 수익화)_ — **42일 지남**
-- 09/15 adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완 @경영본부 _(사이트 제작)_ — **41일 지남**
-- 09/16 adbles.com 애드센스 사이트 검토 재요청 @경영본부 _(사이트 제작)_ — **40일 지남**
-- 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_ — **39일 지남**
-- 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_ — **38일 지남**
+- 09/08 모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희) @본인 _(사이트 제작)_ — **54일 지남**
+- 09/08 모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인 @본인 _(사이트 제작)_ — **54일 지남**
+- 09/08 크몽 랜딩페이지 서비스(P01) v2.1 등록 @수익환 _(온라인 수익화)_ — **54일 지남**
+- 09/09 모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조 @본인 _(사이트 제작)_ — **53일 지남**
+- 09/11 토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터 _(온라인 수익화)_ — **51일 지남**
+- 09/11 수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행) _(사이트 제작)_ — **51일 지남**
+- 09/13 팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결 @본인 _(사이트 제작)_ — **49일 지남**
+- 09/14 모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고) @본인 _(사이트 제작)_ — **48일 지남**
+- 09/14 팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤) @본인 _(온라인 수익화)_ — **48일 지남**
+- 09/15 adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완 @경영본부 _(사이트 제작)_ — **47일 지남**
+- 09/16 adbles.com 애드센스 사이트 검토 재요청 @경영본부 _(사이트 제작)_ — **46일 지남**
+- 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_ — **45일 지남**
+- 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_ — **44일 지남**
 
 ### 다가오는 7일 (0)
 
 - 없음
 
-## 저장소 — 21/34 정상
+## 저장소 — 25/38 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
@@ -58,18 +58,22 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 35 | 2026-10-25 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 26 | 2026-10-25 chore(status): GitHub 에이전트 자동 갱신 |
-| rsuri | main | ✅ 정상 | 17 | 2026-10-25 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| nutrifit | main | ✅ 정상 | 34 | 2026-10-25 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 43 | 2026-10-25 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| jeakyung-assets | main | ✅ 정상 | 24 | 2026-10-25 Merge pull request #126 from playskang-svg/fix/smart-placeme |
-| baro-battery | main | ✅ 정상 | 21 | 2026-10-25 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 28 | 2026-10-24 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| hotel | main | ✅ 정상 | 2 | 2026-10-21 Move site to public/, add Cloudflare Workers assets config w |
-| teogisa | main | ✅ 정상 | 1 | 2026-10-19 chore(seo): IndexNow 키 파일 추가 |
-| threads-media | main | ✅ 정상 | 1 | 2026-10-19 Add files via upload |
-| blog0001 | main | ✅ 정상 | 1 | 2026-10-19 chore: add IndexNow key file |
+| it-pinda | main | ✅ 정상 | 21 | 2026-11-01 Rename the site to the unique search keyword 핀다구독 and add In |
+| nutrifit | main | ✅ 정상 | 29 | 2026-11-01 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 27 | 2026-11-01 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 21 | 2026-11-01 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 28 | 2026-11-01 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 21 | 2026-11-01 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| rsuri | main | ✅ 정상 | 53 | 2026-10-31 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| jeakyung-assets | main | ✅ 정상 | 9 | 2026-10-28 feat(groupware): add newbiz02 public contract results dashbo |
+| theredincome1 | main | ✅ 정상 | 5 | 2026-10-27 PDF 판매 사이트에 추가할 전자책 PDF(dist/threads.pdf)와 상품 등록 지시서 |
+| coupon-pinda | main | ✅ 정상 | 3 | 2026-10-27 세시간전 전용 쿠폰코드 추가(클룩 3·KKday 5), 원본 링크경유 전용코드 4개 제거 |
+| softdaiso | main | ✅ 정상 | 3 | 2026-10-27 .wrangler 임시 폴더 추적 제외 |
+| hq | main | ✅ 정상 | 3 | 2026-10-25 chore(status): GitHub 에이전트 자동 갱신 |
+| hotel | main | ✅ 정상 | 0 | 2026-10-21  |
+| teogisa | main | ✅ 정상 | 0 | 2026-10-19  |
+| threads-media | main | ✅ 정상 | 0 | 2026-10-19  |
+| blog0001 | main | ✅ 정상 | 0 | 2026-10-19  |
 | clock-adbles-site | main | ✅ 정상 | 0 | 2026-10-12  |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |
 | atttrip-assets | main | ✅ 정상 | 0 | 2026-09-26  |
