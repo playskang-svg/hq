@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-01 15:16 KST",
+  "scannedAt": "2026-11-01 22:37 KST",
   "today": "2026-11-01",
   "todo": {
     "done": 4,
@@ -163,8 +163,8 @@
     "doingList": []
   },
   "repos": {
-    "total": 38,
-    "ok": 25,
+    "total": 41,
+    "ok": 28,
     "dirty": 12,
     "unpushed": 0,
     "behind": 0,
@@ -319,6 +319,20 @@
         "source": "github"
       },
       {
+        "name": "book-pinda",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-11-01T08:10:39Z",
+        "lastCommitMsg": "Hide draft books from guides and balance long page titles",
+        "commits7d": 8,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "cheonan-noluga",
         "branch": "main",
         "upstream": "origin/main",
@@ -371,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-27T08:04:20Z",
-        "lastCommitMsg": "세시간전 전용 쿠폰코드 추가(클룩 3·KKday 5), 원본 링크경유 전용코드 4개 제거",
-        "commits7d": 3,
+        "lastCommitAt": "2026-11-01T07:51:47Z",
+        "lastCommitMsg": "핀다AI 링크를 saju.pinda.kr로 변경",
+        "commits7d": 4,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -429,7 +443,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-25T20:55:39Z",
+        "lastCommitAt": "2026-11-01T06:16:37Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 3,
         "issues": [],
@@ -457,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T06:09:39Z",
-        "lastCommitMsg": "Rename the site to the unique search keyword 핀다구독 and add IndexNow",
-        "commits7d": 21,
+        "lastCommitAt": "2026-11-01T11:34:10Z",
+        "lastCommitMsg": "Support Windows bsdtar in deploy-ci.mjs",
+        "commits7d": 23,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -487,9 +501,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-28T13:02:16Z",
-        "lastCommitMsg": "feat(groupware): add newbiz02 public contract results dashboard",
-        "commits7d": 9,
+        "lastCommitAt": "2026-11-01T11:38:29Z",
+        "lastCommitMsg": "feat(seo): 네이버 및 구글 소유권 확인 메타 태그 업데이트",
+        "commits7d": 14,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -541,6 +555,20 @@
         "source": "snapshot"
       },
       {
+        "name": "pinda-home",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-11-01T08:52:24Z",
+        "lastCommitMsg": "Note which worker answers robots.txt",
+        "commits7d": 9,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "proshot",
         "branch": "main",
         "upstream": "origin/main",
@@ -575,9 +603,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-31T06:25:42Z",
+        "lastCommitAt": "2026-11-01T06:58:56Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 53,
+        "commits7d": 54,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -633,9 +661,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-10-27T08:27:59Z",
-        "lastCommitMsg": "PDF 판매 사이트에 추가할 전자책 PDF(dist/threads.pdf)와 상품 등록 지시서",
-        "commits7d": 5,
+        "lastCommitAt": "2026-11-01T07:51:50Z",
+        "lastCommitMsg": "핀다AI 링크를 saju.pinda.kr로 변경",
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -717,6 +745,20 @@
         "source": "snapshot"
       },
       {
+        "name": "trip-pinda",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-11-01T09:08:10Z",
+        "lastCommitMsg": "Deploy the build of the checked-out commit",
+        "commits7d": 8,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "vpn",
         "branch": "main",
         "upstream": "origin/main",
@@ -733,7 +775,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-01 15:16 KST",
+    "updatedAt": "2026-11-01 22:37 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -758,9 +800,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 26/38개 저장소 직접 확인",
+          "GitHub API로 29/41개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-01 15:16 KST"
+          "마지막 자동 현황 생성 2026-11-01 22:37 KST"
         ]
       },
       {
