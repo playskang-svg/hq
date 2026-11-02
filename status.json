@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-02 07:07 KST",
+  "scannedAt": "2026-11-02 15:17 KST",
   "today": "2026-11-02",
   "todo": {
     "done": 4,
@@ -251,9 +251,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T01:29:03Z",
+        "lastCommitAt": "2026-11-02T01:50:27Z",
         "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 19,
+        "commits7d": 21,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -325,9 +325,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T19:11:26Z",
-        "lastCommitMsg": "Add scene drawings and newly issued store links to book pages",
-        "commits7d": 12,
+        "lastCommitAt": "2026-11-02T06:07:51Z",
+        "lastCommitMsg": "Make share cards read like a book page with a quote, and lead pasted titles with the book and a hook",
+        "commits7d": 13,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,7 +415,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T02:26:40Z",
+        "lastCommitAt": "2026-11-02T02:42:07Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 27,
         "issues": [],
@@ -443,9 +443,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T13:37:56Z",
+        "lastCommitAt": "2026-11-01T22:07:27Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 2,
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T21:40:23Z",
+        "lastCommitAt": "2026-11-02T00:20:16Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -503,7 +503,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-01T11:38:29Z",
         "lastCommitMsg": "feat(seo): 네이버 및 구글 소유권 확인 메타 태그 업데이트",
-        "commits7d": 14,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -531,7 +531,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T02:32:22Z",
+        "lastCommitAt": "2026-11-02T02:43:34Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
@@ -605,7 +605,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-01T06:58:56Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 54,
+        "commits7d": 53,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -765,9 +765,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T00:27:13Z",
+        "lastCommitAt": "2026-11-02T01:03:04Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 26,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -775,7 +775,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-02 07:07 KST",
+    "updatedAt": "2026-11-02 15:17 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -802,7 +802,7 @@
         "achievements": [
           "GitHub API로 29/41개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-02 07:07 KST"
+          "마지막 자동 현황 생성 2026-11-02 15:17 KST"
         ]
       },
       {
