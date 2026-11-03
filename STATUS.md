@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-11-03 06:44 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-03 15:55 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,19 +58,19 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| jeakyung-assets | main | ✅ 정상 | 20 | 2026-11-03 사내일정: 구글 캘린더 '재경 사내일정' 연동 |
+| gajun-onesearch | main | ✅ 정상 | 27 | 2026-11-03 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 28 | 2026-11-03 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 28 | 2026-11-03 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-03 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 20 | 2026-11-03 chore(agents): 배터리콜 함대 자동화 전체 정지 |
+| hq | main | ✅ 정상 | 5 | 2026-11-02 chore(status): GitHub 에이전트 자동 갱신 |
 | trip-pinda | main | ✅ 정상 | 14 | 2026-11-02 Shorten the review list on /korea and add IndexNow |
 | book-pinda | main | ✅ 정상 | 21 | 2026-11-02 Add scene drawings and newly issued store links to book page |
-| rsuri | main | ✅ 정상 | 54 | 2026-11-02 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 4 | 2026-11-02 chore(status): GitHub 에이전트 자동 갱신 |
-| nutrifit | main | ✅ 정상 | 29 | 2026-11-02 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 27 | 2026-11-02 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| baro-battery | main | ✅ 정상 | 21 | 2026-11-02 chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 28 | 2026-11-02 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-02 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| jeakyung-assets | main | ✅ 정상 | 7 | 2026-11-01 feat(seo): 네이버 및 구글 소유권 확인 메타 태그 업데이트 |
+| rsuri | main | ✅ 정상 | 53 | 2026-11-02 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | it-pinda | main | ✅ 정상 | 23 | 2026-11-01 Support Windows bsdtar in deploy-ci.mjs |
 | pinda-home | main | ✅ 정상 | 9 | 2026-11-01 Note which worker answers robots.txt |
-| theredincome1 | main | ✅ 정상 | 6 | 2026-11-01 핀다AI 링크를 saju.pinda.kr로 변경 |
+| theredincome1 | main | ✅ 정상 | 3 | 2026-11-01 핀다AI 링크를 saju.pinda.kr로 변경 |
 | coupon-pinda | main | ✅ 정상 | 4 | 2026-11-01 핀다AI 링크를 saju.pinda.kr로 변경 |
 | softdaiso | main | ✅ 정상 | 3 | 2026-10-27 .wrangler 임시 폴더 추적 제외 |
 | hotel | main | ✅ 정상 | 0 | 2026-10-21  |

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-03 06:44 KST",
+  "scannedAt": "2026-11-03 15:55 KST",
   "today": "2026-11-03",
   "todo": {
     "done": 4,
@@ -251,9 +251,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-02T01:50:27Z",
-        "lastCommitMsg": "chore(agents): 배터리콜 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 21,
+        "lastCommitAt": "2026-11-03T00:45:27Z",
+        "lastCommitMsg": "chore(agents): 배터리콜 함대 자동화 전체 정지",
+        "commits7d": 20,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,7 +415,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-02T02:42:07Z",
+        "lastCommitAt": "2026-11-03T04:05:36Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 27,
         "issues": [],
@@ -443,9 +443,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-02T06:17:38Z",
+        "lastCommitAt": "2026-11-02T21:44:37Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 4,
+        "commits7d": 5,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-02T00:20:16Z",
+        "lastCommitAt": "2026-11-03T02:55:34Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -501,9 +501,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T11:38:29Z",
-        "lastCommitMsg": "feat(seo): 네이버 및 구글 소유권 확인 메타 태그 업데이트",
-        "commits7d": 7,
+        "lastCommitAt": "2026-11-03T06:27:02Z",
+        "lastCommitMsg": "사내일정: 구글 캘린더 '재경 사내일정' 연동",
+        "commits7d": 20,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -531,9 +531,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-02T02:43:34Z",
+        "lastCommitAt": "2026-11-03T04:00:52Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -605,7 +605,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-02T06:57:39Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 54,
+        "commits7d": 53,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -663,7 +663,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-01T07:51:50Z",
         "lastCommitMsg": "핀다AI 링크를 saju.pinda.kr로 변경",
-        "commits7d": 6,
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -765,7 +765,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-02T01:03:04Z",
+        "lastCommitAt": "2026-11-03T03:05:54Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -775,7 +775,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-03 06:44 KST",
+    "updatedAt": "2026-11-03 15:55 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -802,7 +802,7 @@
         "achievements": [
           "GitHub API로 29/41개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-03 06:44 KST"
+          "마지막 자동 현황 생성 2026-11-03 15:55 KST"
         ]
       },
       {
