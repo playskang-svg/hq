@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-11-04 15:35 KST",
-  "today": "2026-11-04",
+  "scannedAt": "2026-11-05 04:50 KST",
+  "today": "2026-11-05",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 57
+        "overdue": 58
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 57
+        "overdue": 58
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 57
+        "overdue": 58
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 56
+        "overdue": 57
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 54
+        "overdue": 55
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 54
+        "overdue": 55
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 52
+        "overdue": 53
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 51
+        "overdue": 52
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 51
+        "overdue": 52
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 50
+        "overdue": 51
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 49
+        "overdue": 50
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 48
+        "overdue": 49
       },
       {
         "line": 37,
@@ -156,7 +156,7 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 47
+        "overdue": 48
       }
     ],
     "upcoming": [],
@@ -251,9 +251,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-04T06:05:14Z",
-        "lastCommitMsg": "style: 핵심 요약 박스의 쓰이지 않던 왼쪽 굵은 테두리 제거",
-        "commits7d": 54,
+        "lastCommitAt": "2026-11-04T07:11:59Z",
+        "lastCommitMsg": "style: 히어로 배터리를 작은 객체 하나로 줄이고 안에 움직이는 화면 하나만 남김",
+        "commits7d": 56,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -325,9 +325,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-02T15:36:19Z",
-        "lastCommitMsg": "Add scene drawings and newly issued store links to book pages",
-        "commits7d": 21,
+        "lastCommitAt": "2026-11-04T14:22:01Z",
+        "lastCommitMsg": "Date Pink Penguin's prices to the day they were checked",
+        "commits7d": 23,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -429,9 +429,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T10:54:30Z",
-        "lastCommitMsg": "모바일 첫 화면에 구매 버튼, 밝은 화면용 색 정리, 사이트 제목 문구",
-        "commits7d": 5,
+        "lastCommitAt": "2026-11-04T14:25:53Z",
+        "lastCommitMsg": "네이버 서치어드바이저·구글 서치콘솔 소유 확인 태그",
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T19:32:18Z",
+        "lastCommitAt": "2026-11-04T06:35:19Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 7,
+        "commits7d": 8,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,7 +517,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-03T07:25:55Z",
         "lastCommitMsg": "홈 본문 사진 레이아웃: 핵심 가치·고객별 안내·강조 영역·찾아오시는 길",
-        "commits7d": 21,
+        "commits7d": 20,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -547,7 +547,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-04T03:12:30Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -617,9 +617,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T07:22:50Z",
+        "lastCommitAt": "2026-11-04T07:06:56Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -789,7 +789,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-04 15:35 KST",
+    "updatedAt": "2026-11-05 04:50 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -816,7 +816,7 @@
         "achievements": [
           "GitHub API로 30/42개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-04 15:35 KST"
+          "마지막 자동 현황 생성 2026-11-05 04:50 KST"
         ]
       },
       {
