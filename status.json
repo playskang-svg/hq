@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-04 04:32 KST",
+  "scannedAt": "2026-11-04 15:35 KST",
   "today": "2026-11-04",
   "todo": {
     "done": 4,
@@ -251,9 +251,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T15:31:19Z",
-        "lastCommitMsg": "Fix hero battery ribbon overlap, enhance typography contrast and crisp image rendering",
-        "commits7d": 46,
+        "lastCommitAt": "2026-11-04T06:05:14Z",
+        "lastCommitMsg": "style: 핵심 요약 박스의 쓰이지 않던 왼쪽 굵은 테두리 제거",
+        "commits7d": 54,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T04:05:36Z",
+        "lastCommitAt": "2026-11-04T03:09:41Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 26,
+        "commits7d": 27,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T06:55:41Z",
+        "lastCommitAt": "2026-11-03T19:32:18Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 6,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -471,7 +471,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T02:55:34Z",
+        "lastCommitAt": "2026-11-04T01:12:44Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -545,7 +545,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T11:18:11Z",
+        "lastCommitAt": "2026-11-04T03:12:30Z",
         "lastCommitMsg": "chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
@@ -619,7 +619,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-03T07:22:50Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 36,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -779,7 +779,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T03:05:54Z",
+        "lastCommitAt": "2026-11-04T01:40:46Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -789,7 +789,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-04 04:32 KST",
+    "updatedAt": "2026-11-04 15:35 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -816,7 +816,7 @@
         "achievements": [
           "GitHub API로 30/42개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-04 04:32 KST"
+          "마지막 자동 현황 생성 2026-11-04 15:35 KST"
         ]
       },
       {

@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-11-04 04:32 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-04 15:35 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,15 +58,15 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| baro-battery | main | ✅ 정상 | 46 | 2026-11-03 Fix hero battery ribbon overlap, enhance typography contrast |
-| nutrifit | main | ✅ 정상 | 29 | 2026-11-03 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 54 | 2026-11-04 style: 핵심 요약 박스의 쓰이지 않던 왼쪽 굵은 테두리 제거 |
+| nutrifit | main | ✅ 정상 | 29 | 2026-11-04 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 27 | 2026-11-04 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 28 | 2026-11-04 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-04 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 7 | 2026-11-03 chore(status): GitHub 에이전트 자동 갱신 |
 | gajun-pinda | main | ✅ 정상 | 5 | 2026-11-03 모바일 첫 화면에 구매 버튼, 밝은 화면용 색 정리, 사이트 제목 문구 |
 | jeakyung-assets | main | ✅ 정상 | 21 | 2026-11-03 홈 본문 사진 레이아웃: 핵심 가치·고객별 안내·강조 영역·찾아오시는 길 |
-| rsuri | main | ✅ 정상 | 36 | 2026-11-03 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 6 | 2026-11-03 chore(status): GitHub 에이전트 자동 갱신 |
-| gajun-onesearch | main | ✅ 정상 | 26 | 2026-11-03 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 28 | 2026-11-03 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-03 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| rsuri | main | ✅ 정상 | 28 | 2026-11-03 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | trip-pinda | main | ✅ 정상 | 14 | 2026-11-02 Shorten the review list on /korea and add IndexNow |
 | book-pinda | main | ✅ 정상 | 21 | 2026-11-02 Add scene drawings and newly issued store links to book page |
 | it-pinda | main | ✅ 정상 | 23 | 2026-11-01 Support Windows bsdtar in deploy-ci.mjs |
