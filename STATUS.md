@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-11-05 04:50 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-05 15:56 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,17 +58,17 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| trip-pinda | main | ✅ 정상 | 18 | 2026-11-05 Add Daum webmaster verification line to robots.txt |
+| nutrifit | main | ✅ 정상 | 28 | 2026-11-05 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 27 | 2026-11-05 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| baro-battery | main | ✅ 정상 | 55 | 2026-11-05 Merge pull request #19 from playskang-svg/vehicles-spec-fix |
+| vpn | main | ✅ 정상 | 28 | 2026-11-05 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-05 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 9 | 2026-11-04 chore(status): GitHub 에이전트 자동 갱신 |
 | gajun-pinda | main | ✅ 정상 | 6 | 2026-11-04 네이버 서치어드바이저·구글 서치콘솔 소유 확인 태그 |
 | book-pinda | main | ✅ 정상 | 23 | 2026-11-04 Date Pink Penguin's prices to the day they were checked |
-| baro-battery | main | ✅ 정상 | 56 | 2026-11-04 style: 히어로 배터리를 작은 객체 하나로 줄이고 안에 움직이는 화면 하나만 남김 |
-| rsuri | main | ✅ 정상 | 29 | 2026-11-04 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 8 | 2026-11-04 chore(status): GitHub 에이전트 자동 갱신 |
-| nutrifit | main | ✅ 정상 | 28 | 2026-11-04 chore(agents): 뉴트리핏 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 27 | 2026-11-04 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 28 | 2026-11-04 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-04 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| rsuri | main | ✅ 정상 | 28 | 2026-11-04 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | jeakyung-assets | main | ✅ 정상 | 20 | 2026-11-03 홈 본문 사진 레이아웃: 핵심 가치·고객별 안내·강조 영역·찾아오시는 길 |
-| trip-pinda | main | ✅ 정상 | 14 | 2026-11-02 Shorten the review list on /korea and add IndexNow |
 | it-pinda | main | ✅ 정상 | 23 | 2026-11-01 Support Windows bsdtar in deploy-ci.mjs |
 | pinda-home | main | ✅ 정상 | 9 | 2026-11-01 Note which worker answers robots.txt |
 | theredincome1 | main | ✅ 정상 | 1 | 2026-11-01 핀다AI 링크를 saju.pinda.kr로 변경 |
