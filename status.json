@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-07 15:07 KST",
+  "scannedAt": "2026-11-07 22:12 KST",
   "today": "2026-11-07",
   "todo": {
     "done": 4,
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-06T19:28:27Z",
+        "lastCommitAt": "2026-11-07T06:07:20Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 13,
+        "commits7d": 14,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -515,9 +515,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-03T07:25:55Z",
-        "lastCommitMsg": "홈 본문 사진 레이아웃: 핵심 가치·고객별 안내·강조 영역·찾아오시는 길",
-        "commits7d": 20,
+        "lastCommitAt": "2026-11-07T10:52:43Z",
+        "lastCommitMsg": "Merge pull request #130 from playskang-svg/groupware/doc-create-build",
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -545,9 +545,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-07T05:14:38Z",
-        "lastCommitMsg": "fix: 소개·약관·개인정보에서 v2에 없는 도구 설명 빼기",
-        "commits7d": 64,
+        "lastCommitAt": "2026-11-07T09:10:51Z",
+        "lastCommitMsg": "content: 글 본문·성분 일러스트 3차",
+        "commits7d": 68,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -617,7 +617,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-06T07:32:29Z",
+        "lastCommitAt": "2026-11-07T06:44:06Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 7,
         "issues": [],
@@ -789,7 +789,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-07 15:07 KST",
+    "updatedAt": "2026-11-07 22:12 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -816,7 +816,7 @@
         "achievements": [
           "GitHub API로 30/42개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-07 15:07 KST"
+          "마지막 자동 현황 생성 2026-11-07 22:12 KST"
         ]
       },
       {
