@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-11-08 06:56 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-08 15:11 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -41,7 +41,7 @@ pie showData
 
 - 없음
 
-## 저장소 — 29/42 정상
+## 저장소 — 30/43 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
@@ -58,18 +58,19 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-07 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 28 | 2026-11-08 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| trip-pinda | main | ✅ 정상 | 19 | 2026-11-08 Show three ready-to-use codes in the home hero |
+| local-bizhelp | main | ✅ 정상 | 30 | 2026-11-08 build(cms): commit generated cloudflare-env.d.ts for CI type |
+| vpn | main | ✅ 정상 | 28 | 2026-11-08 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-08 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 16 | 2026-11-07 chore(status): GitHub 에이전트 자동 갱신 |
 | jeakyung-assets | main | ✅ 정상 | 28 | 2026-11-07 Merge pull request #131 from playskang-svg/groupware/doc-cre |
-| hq | main | ✅ 정상 | 15 | 2026-11-07 chore(status): GitHub 에이전트 자동 갱신 |
-| nutrifit | main | ✅ 정상 | 68 | 2026-11-07 content: 글 본문·성분 일러스트 3차 |
+| nutrifit | main | ✅ 정상 | 64 | 2026-11-07 content: 글 본문·성분 일러스트 3차 |
 | rsuri | main | ✅ 정상 | 7 | 2026-11-07 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 28 | 2026-11-07 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 26 | 2026-11-07 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | book-pinda | main | ✅ 정상 | 24 | 2026-11-05 Add Naver (stillsk) and Google (psaksg) site verification fi |
-| trip-pinda | main | ✅ 정상 | 18 | 2026-11-05 Add Daum webmaster verification line to robots.txt |
-| baro-battery | main | ✅ 정상 | 49 | 2026-11-05 Merge pull request #19 from playskang-svg/vehicles-spec-fix |
+| baro-battery | main | ✅ 정상 | 46 | 2026-11-05 Merge pull request #19 from playskang-svg/vehicles-spec-fix |
 | gajun-pinda | main | ✅ 정상 | 6 | 2026-11-04 네이버 서치어드바이저·구글 서치콘솔 소유 확인 태그 |
-| it-pinda | main | ✅ 정상 | 13 | 2026-11-01 Support Windows bsdtar in deploy-ci.mjs |
+| it-pinda | main | ✅ 정상 | 2 | 2026-11-01 Support Windows bsdtar in deploy-ci.mjs |
 | pinda-home | main | ✅ 정상 | 9 | 2026-11-01 Note which worker answers robots.txt |
 | theredincome1 | main | ✅ 정상 | 1 | 2026-11-01 핀다AI 링크를 saju.pinda.kr로 변경 |
 | coupon-pinda | main | ✅ 정상 | 1 | 2026-11-01 핀다AI 링크를 saju.pinda.kr로 변경 |
