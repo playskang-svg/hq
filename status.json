@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-08 15:11 KST",
+  "scannedAt": "2026-11-08 22:33 KST",
   "today": "2026-11-08",
   "todo": {
     "done": 4,
@@ -327,7 +327,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-05T13:27:52Z",
         "lastCommitMsg": "Add Naver (stillsk) and Google (psaksg) site verification files",
-        "commits7d": 24,
+        "commits7d": 16,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -385,9 +385,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T07:51:47Z",
-        "lastCommitMsg": "핀다AI 링크를 saju.pinda.kr로 변경",
-        "commits7d": 1,
+        "lastCommitAt": "2026-11-01T07:51:49Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-07T21:56:22Z",
+        "lastCommitAt": "2026-11-08T06:11:58Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 16,
         "issues": [],
@@ -485,9 +485,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T11:34:10Z",
-        "lastCommitMsg": "Support Windows bsdtar in deploy-ci.mjs",
-        "commits7d": 2,
+        "lastCommitAt": "2026-11-01T11:34:12Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,7 +517,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-07T14:34:12Z",
         "lastCommitMsg": "Merge pull request #131 from playskang-svg/groupware/doc-create-log",
-        "commits7d": 28,
+        "commits7d": 23,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -589,9 +589,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T08:52:24Z",
-        "lastCommitMsg": "Note which worker answers robots.txt",
-        "commits7d": 9,
+        "lastCommitAt": "2026-11-01T09:01:00Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -631,7 +631,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-07T06:44:06Z",
+        "lastCommitAt": "2026-11-08T06:49:13Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 7,
         "issues": [],
@@ -689,9 +689,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T07:51:50Z",
-        "lastCommitMsg": "핀다AI 링크를 saju.pinda.kr로 변경",
-        "commits7d": 1,
+        "lastCommitAt": "2026-11-01T07:51:52Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -781,7 +781,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-08T01:31:14Z",
         "lastCommitMsg": "Show three ready-to-use codes in the home hero",
-        "commits7d": 19,
+        "commits7d": 11,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-08 15:11 KST",
+    "updatedAt": "2026-11-08 22:33 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-08 15:11 KST"
+          "마지막 자동 현황 생성 2026-11-08 22:33 KST"
         ]
       },
       {
