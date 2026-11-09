@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-09 07:12 KST",
+  "scannedAt": "2026-11-09 15:45 KST",
   "today": "2026-11-09",
   "todo": {
     "done": 4,
@@ -251,8 +251,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-05T02:45:03Z",
-        "lastCommitMsg": "Merge pull request #19 from playskang-svg/vehicles-spec-fix",
+        "lastCommitAt": "2026-11-09T02:01:07Z",
+        "lastCommitMsg": "Merge pull request #18 from playskang-svg/publish-batch2",
         "commits7d": 46,
         "issues": [],
         "ok": true,
@@ -327,7 +327,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-05T13:27:52Z",
         "lastCommitMsg": "Add Naver (stillsk) and Google (psaksg) site verification files",
-        "commits7d": 12,
+        "commits7d": 11,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,7 +415,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-08T02:39:40Z",
+        "lastCommitAt": "2026-11-09T02:50:05Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-08T13:33:29Z",
+        "lastCommitAt": "2026-11-08T22:12:50Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 15,
         "issues": [],
@@ -471,7 +471,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-08T21:39:43Z",
+        "lastCommitAt": "2026-11-09T00:42:38Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -561,7 +561,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-07T09:10:51Z",
         "lastCommitMsg": "content: 글 본문·성분 일러스트 3차",
-        "commits7d": 64,
+        "commits7d": 60,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,7 +793,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-08T00:56:07Z",
+        "lastCommitAt": "2026-11-09T01:14:03Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-09 07:12 KST",
+    "updatedAt": "2026-11-09 15:45 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-09 07:12 KST"
+          "마지막 자동 현황 생성 2026-11-09 15:45 KST"
         ]
       },
       {
