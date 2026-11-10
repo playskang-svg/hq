@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-10 07:26 KST",
+  "scannedAt": "2026-11-10 16:26 KST",
   "today": "2026-11-10",
   "todo": {
     "done": 4,
@@ -253,7 +253,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-09T07:01:28Z",
         "lastCommitMsg": "Merge pull request #23 from playskang-svg/show-photo-captions",
-        "commits7d": 54,
+        "commits7d": 49,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,7 +415,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-09T02:50:05Z",
+        "lastCommitAt": "2026-11-10T04:45:39Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-09T06:45:36Z",
+        "lastCommitAt": "2026-11-09T22:27:02Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 15,
         "issues": [],
@@ -471,7 +471,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-09T00:42:38Z",
+        "lastCommitAt": "2026-11-10T03:20:30Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -517,7 +517,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-07T14:34:12Z",
         "lastCommitMsg": "Merge pull request #131 from playskang-svg/groupware/doc-create-log",
-        "commits7d": 23,
+        "commits7d": 8,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -561,7 +561,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-07T09:10:51Z",
         "lastCommitMsg": "content: 글 본문·성분 일러스트 3차",
-        "commits7d": 60,
+        "commits7d": 57,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -633,7 +633,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-09T07:19:40Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 7,
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,7 +793,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-09T01:14:03Z",
+        "lastCommitAt": "2026-11-10T03:50:00Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-10 07:26 KST",
+    "updatedAt": "2026-11-10 16:26 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-10 07:26 KST"
+          "마지막 자동 현황 생성 2026-11-10 16:26 KST"
         ]
       },
       {
