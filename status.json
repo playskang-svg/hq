@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-11 04:49 KST",
+  "scannedAt": "2026-11-11 15:36 KST",
   "today": "2026-11-11",
   "todo": {
     "done": 4,
@@ -253,7 +253,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-09T07:01:28Z",
         "lastCommitMsg": "Merge pull request #23 from playskang-svg/show-photo-captions",
-        "commits7d": 26,
+        "commits7d": 15,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,7 +415,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-10T04:45:39Z",
+        "lastCommitAt": "2026-11-11T03:02:18Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-10T07:26:15Z",
+        "lastCommitAt": "2026-11-10T19:49:04Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 15,
         "issues": [],
@@ -471,7 +471,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-10T03:20:30Z",
+        "lastCommitAt": "2026-11-11T01:13:30Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -561,7 +561,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-07T09:10:51Z",
         "lastCommitMsg": "content: 글 본문·성분 일러스트 3차",
-        "commits7d": 56,
+        "commits7d": 52,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,7 +793,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-10T03:50:00Z",
+        "lastCommitAt": "2026-11-11T01:31:02Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-11 04:49 KST",
+    "updatedAt": "2026-11-11 15:36 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-11 04:49 KST"
+          "마지막 자동 현황 생성 2026-11-11 15:36 KST"
         ]
       },
       {
