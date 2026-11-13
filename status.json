@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-13 05:00 KST",
+  "scannedAt": "2026-11-13 15:52 KST",
   "today": "2026-11-13",
   "todo": {
     "done": 4,
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-12T04:00:03Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "lastCommitAt": "2026-11-13T03:30:33Z",
+        "lastCommitMsg": "chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci]",
+        "commits7d": 27,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-12T07:19:39Z",
+        "lastCommitAt": "2026-11-12T20:01:03Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 16,
         "issues": [],
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-12T02:20:34Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 21,
+        "lastCommitAt": "2026-11-13T05:45:10Z",
+        "lastCommitMsg": "feat(seo): 홈 Organization 에 SNS sameAs(인스타 isatips.kr, 스레드 housetips.kr) 추가 - 네이버 연관채널",
+        "commits7d": 22,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -561,7 +561,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-07T09:10:51Z",
         "lastCommitMsg": "content: 글 본문·성분 일러스트 3차",
-        "commits7d": 24,
+        "commits7d": 16,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,7 +793,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-12T02:32:38Z",
+        "lastCommitAt": "2026-11-13T02:09:06Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-13 05:00 KST",
+    "updatedAt": "2026-11-13 15:52 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-13 05:00 KST"
+          "마지막 자동 현황 생성 2026-11-13 15:52 KST"
         ]
       },
       {

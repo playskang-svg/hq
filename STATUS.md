@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-11-13 05:00 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-13 15:52 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,16 +58,16 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| rsuri | main | ✅ 정상 | 7 | 2026-11-12 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 22 | 2026-11-13 feat(seo): 홈 Organization 에 SNS sameAs(인스타 isatips.kr, 스레드 h |
+| gajun-onesearch | main | ✅ 정상 | 27 | 2026-11-13 chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci] |
+| vpn | main | ✅ 정상 | 28 | 2026-11-13 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 16 | 2026-11-12 chore(status): GitHub 에이전트 자동 갱신 |
+| rsuri | main | ✅ 정상 | 7 | 2026-11-12 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | baro-battery | main | ✅ 정상 | 20 | 2026-11-12 chore: GA4 psaksg 속성(G-LET3QXT8S1) 추가 |
-| gajun-onesearch | main | ✅ 정상 | 28 | 2026-11-12 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 28 | 2026-11-12 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 21 | 2026-11-12 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
 | local-bizhelp | main | ✅ 정상 | 6 | 2026-11-11 feat(web): 링크프라이스 사이트 '로컬브릿지AI_천안'(A100709867) 숨고 딥링크 28개 연결 |
 | trip-pinda | main | ✅ 정상 | 1 | 2026-11-08 Show three ready-to-use codes in the home hero |
 | jeakyung-assets | main | ✅ 정상 | 8 | 2026-11-07 Merge pull request #131 from playskang-svg/groupware/doc-cre |
-| nutrifit | main | ✅ 정상 | 24 | 2026-11-07 content: 글 본문·성분 일러스트 3차 |
+| nutrifit | main | ✅ 정상 | 16 | 2026-11-07 content: 글 본문·성분 일러스트 3차 |
 | book-pinda | main | ✅ 정상 | 0 | 2026-11-05  |
 | gajun-pinda | main | ✅ 정상 | 0 | 2026-11-04  |
 | it-pinda | main | ✅ 정상 | 0 | 2026-11-01  |
