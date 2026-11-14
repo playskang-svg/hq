@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-11-14 15:35 KST",
-  "today": "2026-11-14",
+  "scannedAt": "2026-11-15 03:12 KST",
+  "today": "2026-11-15",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 67
+        "overdue": 68
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 67
+        "overdue": 68
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 67
+        "overdue": 68
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 66
+        "overdue": 67
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 64
+        "overdue": 65
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 64
+        "overdue": 65
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 62
+        "overdue": 63
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 61
+        "overdue": 62
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 61
+        "overdue": 62
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 60
+        "overdue": 61
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 59
+        "overdue": 60
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 58
+        "overdue": 59
       },
       {
         "line": 37,
@@ -156,7 +156,7 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 57
+        "overdue": 58
       }
     ],
     "upcoming": [],
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-13T19:48:26Z",
+        "lastCommitAt": "2026-11-14T06:35:28Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 15,
         "issues": [],
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T03:15:47Z",
-        "lastCommitMsg": "feat(content): 12월 손없는날 2026·1월 날짜, 친환경보일러 지원금 2026 (WO-261114-1135-09-isatips)",
-        "commits7d": 24,
+        "lastCommitAt": "2026-11-14T13:31:55Z",
+        "lastCommitMsg": "[제휴] 쿠팡 psa1226 링크 상품 카드 7개 글 적용 (AF8819972), sgk76 링크 제거",
+        "commits7d": 25,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -517,7 +517,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-14T05:29:05Z",
         "lastCommitMsg": "seo(news): 뉴스 목록·기사 본문을 Worker에서 미리 채워 스크립트 없이도 본문이 보이게(크롤러·애드센스 검토 대비)",
-        "commits7d": 9,
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -545,9 +545,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-13T10:44:10Z",
-        "lastCommitMsg": "chore(web): IndexNow 키 파일 추가",
-        "commits7d": 9,
+        "lastCommitAt": "2026-11-14T12:02:14Z",
+        "lastCommitMsg": "feat(web): 가입 후 m.bizhelp.kr/free 이동 + 메인 소개 영역 제거·무료 홍보페이지 문구 통일",
+        "commits7d": 12,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -561,7 +561,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-13T16:55:37Z",
         "lastCommitMsg": "content: 새 글 3편 (비타민D 5000IU, 식물성 알티지 오메가3, 갱년기 열감)",
-        "commits7d": 5,
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -631,9 +631,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-13T07:25:58Z",
-        "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 7,
+        "lastCommitAt": "2026-11-14T12:22:18Z",
+        "lastCommitMsg": "feat(web): 푸터 거미줄 — local.bizhelp.kr·batterycall.kr 링크 (WO-261114-1358)",
+        "commits7d": 8,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-14 15:35 KST",
+    "updatedAt": "2026-11-15 03:12 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-14 15:35 KST"
+          "마지막 자동 현황 생성 2026-11-15 03:12 KST"
         ]
       },
       {
