@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-11-15 03:12 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-15 07:30 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,13 +58,13 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-14 [제휴] 쿠팡 psa1226 링크 상품 카드 7개 글 적용 (AF8819972), sgk76 링크 제거 |
+| isatipsadbles | main | ✅ 정상 | 25 | 2026-11-14 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 15 | 2026-11-14 chore(status): GitHub 에이전트 자동 갱신 |
 | rsuri | main | ✅ 정상 | 8 | 2026-11-14 feat(web): 푸터 거미줄 — local.bizhelp.kr·batterycall.kr 링크 (WO-2 |
 | local-bizhelp | main | ✅ 정상 | 12 | 2026-11-14 feat(web): 가입 후 m.bizhelp.kr/free 이동 + 메인 소개 영역 제거·무료 홍보페이지  |
-| hq | main | ✅ 정상 | 15 | 2026-11-14 chore(status): GitHub 에이전트 자동 갱신 |
 | jeakyung-assets | main | ✅ 정상 | 1 | 2026-11-14 seo(news): 뉴스 목록·기사 본문을 Worker에서 미리 채워 스크립트 없이도 본문이 보이게(크롤러· |
 | gajun-onesearch | main | ✅ 정상 | 29 | 2026-11-14 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 31 | 2026-11-14 chore(seo): sitemap-info 에 새 글 2편 추가 |
+| vpn | main | ✅ 정상 | 29 | 2026-11-14 chore(seo): sitemap-info 에 새 글 2편 추가 |
 | trip-pinda | main | ✅ 정상 | 2 | 2026-11-14 seo: 일본 ATM 글 검색 제목·요약 개선(GSC 순위 6~8 클릭 0), 시드 metaTitles 오버 |
 | nutrifit | main | ✅ 정상 | 1 | 2026-11-13 content: 새 글 3편 (비타민D 5000IU, 식물성 알티지 오메가3, 갱년기 열감) |
 | clock-adbles-site | main | ✅ 정상 | 1 | 2026-11-13 seo: 네이버 서치어드바이저·빙 소유확인 메타 추가 |
