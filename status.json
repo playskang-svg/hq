@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-14 04:48 KST",
+  "scannedAt": "2026-11-14 15:35 KST",
   "today": "2026-11-14",
   "todo": {
     "done": 4,
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-13T10:50:33Z",
-        "lastCommitMsg": "content: LG 식기세척기·초음파세척기·업소용 식기세척기 3편 + 노트북피디아 맥락 링크 (WO-261113-1858-34)",
-        "commits7d": 28,
+        "lastCommitAt": "2026-11-14T03:49:36Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-13T06:52:59Z",
+        "lastCommitAt": "2026-11-13T19:48:26Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 15,
         "issues": [],
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-13T11:19:41Z",
-        "lastCommitMsg": "feat(content): 이사 생활서비스 3편(인터넷 이전설치·도시가스 전출입·수도요금 정산) - 관리비 정산 허브 하위 글",
-        "commits7d": 23,
+        "lastCommitAt": "2026-11-14T03:15:47Z",
+        "lastCommitMsg": "feat(content): 12월 손없는날 2026·1월 날짜, 친환경보일러 지원금 2026 (WO-261114-1135-09-isatips)",
+        "commits7d": 24,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -515,9 +515,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-07T14:34:12Z",
-        "lastCommitMsg": "Merge pull request #131 from playskang-svg/groupware/doc-create-log",
-        "commits7d": 8,
+        "lastCommitAt": "2026-11-14T05:29:05Z",
+        "lastCommitMsg": "seo(news): 뉴스 목록·기사 본문을 Worker에서 미리 채워 스크립트 없이도 본문이 보이게(크롤러·애드센스 검토 대비)",
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -561,7 +561,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-13T16:55:37Z",
         "lastCommitMsg": "content: 새 글 3편 (비타민D 5000IU, 식물성 알티지 오메가3, 갱년기 열감)",
-        "commits7d": 12,
+        "commits7d": 5,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -779,9 +779,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-08T01:31:14Z",
-        "lastCommitMsg": "Show three ready-to-use codes in the home hero",
-        "commits7d": 1,
+        "lastCommitAt": "2026-11-14T02:44:37Z",
+        "lastCommitMsg": "seo: 일본 ATM 글 검색 제목·요약 개선(GSC 순위 6~8 클릭 0), 시드 metaTitles 오버라이드 추가 - 라이브는 /admin API 로 반영됨",
+        "commits7d": 2,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-13T11:06:54Z",
-        "lastCommitMsg": "feat(content): VPN 새 글 3편(무료VPN 한도표, VPN 추천 용도별 기준, 쿠팡플레이 TV 연결) + sitemap-info 누락 60건 보충",
-        "commits7d": 29,
+        "lastCommitAt": "2026-11-14T03:23:33Z",
+        "lastCommitMsg": "chore(seo): sitemap-info 에 새 글 2편 추가",
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-14 04:48 KST",
+    "updatedAt": "2026-11-14 15:35 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-14 04:48 KST"
+          "마지막 자동 현황 생성 2026-11-14 15:35 KST"
         ]
       },
       {
