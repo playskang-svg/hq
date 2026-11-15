@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-15 07:30 KST",
+  "scannedAt": "2026-11-15 15:42 KST",
   "today": "2026-11-15",
   "todo": {
     "done": 4,
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T03:49:36Z",
+        "lastCommitAt": "2026-11-15T02:55:45Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "commits7d": 30,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T18:12:26Z",
+        "lastCommitAt": "2026-11-14T22:30:49Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 15,
         "issues": [],
@@ -471,7 +471,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T21:58:04Z",
+        "lastCommitAt": "2026-11-15T00:52:24Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 25,
         "issues": [],
@@ -547,7 +547,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-14T12:02:14Z",
         "lastCommitMsg": "feat(web): 가입 후 m.bizhelp.kr/free 이동 + 메인 소개 영역 제거·무료 홍보페이지 문구 통일",
-        "commits7d": 12,
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -559,9 +559,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-13T16:55:37Z",
-        "lastCommitMsg": "content: 새 글 3편 (비타민D 5000IU, 식물성 알티지 오메가3, 갱년기 열감)",
-        "commits7d": 1,
+        "lastCommitAt": "2026-11-15T02:58:20Z",
+        "lastCommitMsg": "content: 거미줄 링크 2개 (present.tipspedia.kr, today.nutrifit.kr)",
+        "commits7d": 4,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -589,9 +589,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T09:01:00Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-11-15T03:01:54Z",
+        "lastCommitMsg": "Add water saving guide item and tools next-step text",
+        "commits7d": 2,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -781,7 +781,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-14T02:44:37Z",
         "lastCommitMsg": "seo: 일본 ATM 글 검색 제목·요약 개선(GSC 순위 6~8 클릭 0), 시드 metaTitles 오버라이드 추가 - 라이브는 /admin API 로 반영됨",
-        "commits7d": 2,
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T03:23:33Z",
-        "lastCommitMsg": "chore(seo): sitemap-info 에 새 글 2편 추가",
-        "commits7d": 29,
+        "lastCommitAt": "2026-11-15T02:41:07Z",
+        "lastCommitMsg": "feat(info): 쿠팡플레이 오류 원인별 해결, 넷플릭스 VPN 써도 되나요 (WO-261115-1123-vpn-auto)",
+        "commits7d": 32,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-15 07:30 KST",
+    "updatedAt": "2026-11-15 15:42 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-15 07:30 KST"
+          "마지막 자동 현황 생성 2026-11-15 15:42 KST"
         ]
       },
       {
