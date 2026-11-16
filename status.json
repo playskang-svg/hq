@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-16 03:55 KST",
+  "scannedAt": "2026-11-16 15:40 KST",
   "today": "2026-11-16",
   "todo": {
     "done": 4,
@@ -251,9 +251,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-12T06:56:06Z",
-        "lastCommitMsg": "chore: GA4 psaksg 속성(G-LET3QXT8S1) 추가",
-        "commits7d": 20,
+        "lastCommitAt": "2026-11-16T01:12:09Z",
+        "lastCommitMsg": "infra: 정적 파일 html_handling을 none으로 바꿔 네이버 인증 파일이 307 없이 바로 열리게 함",
+        "commits7d": 17,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-15T02:55:45Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 30,
+        "lastCommitAt": "2026-11-16T02:55:53Z",
+        "lastCommitMsg": "chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci]",
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-15T06:42:25Z",
+        "lastCommitAt": "2026-11-15T18:55:34Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 15,
         "issues": [],
@@ -471,8 +471,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-15T09:08:59Z",
-        "lastCommitMsg": "feat(localbridge): 천안 34쪽에 로컬브릿지 /area 집수리 상담 맥락 링크(UTM) 추가",
+        "lastCommitAt": "2026-11-16T01:07:22Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 26,
         "issues": [],
         "ok": true,
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-15T02:41:07Z",
-        "lastCommitMsg": "feat(info): 쿠팡플레이 오류 원인별 해결, 넷플릭스 VPN 써도 되나요 (WO-261115-1123-vpn-auto)",
-        "commits7d": 32,
+        "lastCommitAt": "2026-11-16T04:38:58Z",
+        "lastCommitMsg": "feat(seo): 구매의도 쿼리 페이지 강화 - 신규 가격·기준 글 2편, 기존 9편 제목·메타·FAQ·질문형 CTA, 홈 메타·가이드 링크, FAQPage 스키마 (WO-261116-1340-vpn-seo)",
+        "commits7d": 35,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-16 03:55 KST",
+    "updatedAt": "2026-11-16 15:40 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-16 03:55 KST"
+          "마지막 자동 현황 생성 2026-11-16 15:40 KST"
         ]
       },
       {

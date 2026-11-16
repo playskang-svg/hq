@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-11-16 03:55 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-16 15:40 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,20 +58,20 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| vpn | main | ✅ 정상 | 35 | 2026-11-16 feat(seo): 구매의도 쿼리 페이지 강화 - 신규 가격·기준 글 2편, 기존 9편 제목·메타·FAQ·질 |
+| gajun-onesearch | main | ✅ 정상 | 29 | 2026-11-16 chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci] |
+| baro-battery | main | ✅ 정상 | 17 | 2026-11-16 infra: 정적 파일 html_handling을 none으로 바꿔 네이버 인증 파일이 307 없이 바로 열 |
+| isatipsadbles | main | ✅ 정상 | 26 | 2026-11-16 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 15 | 2026-11-15 chore(status): GitHub 에이전트 자동 갱신 |
 | teogisa | main | ✅ 정상 | 0 | 2026-11-15  |
-| isatipsadbles | main | ✅ 정상 | 26 | 2026-11-15 feat(localbridge): 천안 34쪽에 로컬브릿지 /area 집수리 상담 맥락 링크(UTM) 추가 |
 | coupon-pinda | main | ✅ 정상 | 1 | 2026-11-15 coupon.pinda.kr 전 경로를 trip.pinda.kr 로 301 리디렉트 워커로 전환(통합 결정  |
 | nutrifit | main | ✅ 정상 | 6 | 2026-11-15 content: 갱년기 열감 글 seoTitle·FAQ 식약처 기능성 범위·개인차·상담 표현으로 정리 |
 | rsuri | main | ✅ 정상 | 8 | 2026-11-15 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 15 | 2026-11-15 chore(status): GitHub 에이전트 자동 갱신 |
 | pinda-home | main | ✅ 정상 | 2 | 2026-11-15 Add water saving guide item and tools next-step text |
-| gajun-onesearch | main | ✅ 정상 | 30 | 2026-11-15 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 32 | 2026-11-15 feat(info): 쿠팡플레이 오류 원인별 해결, 넷플릭스 VPN 써도 되나요 (WO-261115-1123 |
 | local-bizhelp | main | ✅ 정상 | 9 | 2026-11-14 feat(web): 가입 후 m.bizhelp.kr/free 이동 + 메인 소개 영역 제거·무료 홍보페이지  |
 | jeakyung-assets | main | ✅ 정상 | 1 | 2026-11-14 seo(news): 뉴스 목록·기사 본문을 Worker에서 미리 채워 스크립트 없이도 본문이 보이게(크롤러· |
 | trip-pinda | main | ✅ 정상 | 1 | 2026-11-14 seo: 일본 ATM 글 검색 제목·요약 개선(GSC 순위 6~8 클릭 0), 시드 metaTitles 오버 |
 | clock-adbles-site | main | ✅ 정상 | 1 | 2026-11-13 seo: 네이버 서치어드바이저·빙 소유확인 메타 추가 |
-| baro-battery | main | ✅ 정상 | 20 | 2026-11-12 chore: GA4 psaksg 속성(G-LET3QXT8S1) 추가 |
 | book-pinda | main | ✅ 정상 | 0 | 2026-11-05  |
 | gajun-pinda | main | ✅ 정상 | 0 | 2026-11-04  |
 | it-pinda | main | ✅ 정상 | 0 | 2026-11-01  |
