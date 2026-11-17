@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-17 07:13 KST",
+  "scannedAt": "2026-11-17 17:01 KST",
   "today": "2026-11-17",
   "todo": {
     "done": 4,
@@ -415,8 +415,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-16T02:55:53Z",
-        "lastCommitMsg": "chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci]",
+        "lastCommitAt": "2026-11-17T05:15:00Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 29,
         "issues": [],
         "ok": true,
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-16T06:40:41Z",
+        "lastCommitAt": "2026-11-16T22:13:28Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 15,
+        "commits7d": 14,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -471,8 +471,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-16T07:07:18Z",
-        "lastCommitMsg": "feat(이사 수익경로): 노출 있는 이사 일정 글 3편(하남 덕풍2동·손없는날 11·12월)에 이사 2곳 견적 CTA 연결 (WO-261116-1530-isatips-rev)",
+        "lastCommitAt": "2026-11-17T03:51:29Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
         "ok": true,
@@ -633,7 +633,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-16T07:24:04Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 8,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,8 +793,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-16T04:38:58Z",
-        "lastCommitMsg": "feat(seo): 구매의도 쿼리 페이지 강화 - 신규 가격·기준 글 2편, 기존 9편 제목·메타·FAQ·질문형 CTA, 홈 메타·가이드 링크, FAQPage 스키마 (WO-261116-1340-vpn-seo)",
+        "lastCommitAt": "2026-11-17T04:47:31Z",
+        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 35,
         "issues": [],
         "ok": true,
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-17 07:13 KST",
+    "updatedAt": "2026-11-17 17:01 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-17 07:13 KST"
+          "마지막 자동 현황 생성 2026-11-17 17:01 KST"
         ]
       },
       {
