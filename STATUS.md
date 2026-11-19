@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-11-19 05:38 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-11-19 16:33 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,13 +58,13 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| rsuri | main | ✅ 정상 | 8 | 2026-11-18 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 27 | 2026-11-19 chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci] |
+| vpn | main | ✅ 정상 | 33 | 2026-11-19 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 26 | 2026-11-18 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 14 | 2026-11-18 chore(status): GitHub 에이전트 자동 갱신 |
-| gajun-onesearch | main | ✅ 정상 | 28 | 2026-11-18 chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci] |
-| vpn | main | ✅ 정상 | 34 | 2026-11-18 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 27 | 2026-11-18 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| rsuri | main | ✅ 정상 | 8 | 2026-11-18 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | local-bizhelp | main | ✅ 정상 | 8 | 2026-11-16 feat(web): A안 따뜻한 로컬 에디토리얼 디자인 적용 (공통 레이아웃·홈·/cheonan·키워드 페이 |
-| baro-battery | main | ✅ 정상 | 4 | 2026-11-16 infra: 정적 파일 html_handling을 none으로 바꿔 네이버 인증 파일이 307 없이 바로 열 |
+| baro-battery | main | ✅ 정상 | 2 | 2026-11-16 infra: 정적 파일 html_handling을 none으로 바꿔 네이버 인증 파일이 307 없이 바로 열 |
 | teogisa | main | ✅ 정상 | 0 | 2026-11-15  |
 | coupon-pinda | main | ✅ 정상 | 1 | 2026-11-15 coupon.pinda.kr 전 경로를 trip.pinda.kr 로 301 리디렉트 워커로 전환(통합 결정  |
 | nutrifit | main | ✅ 정상 | 6 | 2026-11-15 content: 갱년기 열감 글 seoTitle·FAQ 식약처 기능성 범위·개인차·상담 표현으로 정리 |

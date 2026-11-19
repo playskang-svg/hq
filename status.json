@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-19 05:38 KST",
+  "scannedAt": "2026-11-19 16:33 KST",
   "today": "2026-11-19",
   "todo": {
     "done": 4,
@@ -253,7 +253,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-16T01:12:09Z",
         "lastCommitMsg": "infra: 정적 파일 html_handling을 none으로 바꿔 네이버 인증 파일이 307 없이 바로 열리게 함",
-        "commits7d": 4,
+        "commits7d": 2,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-18T04:36:13Z",
+        "lastCommitAt": "2026-11-19T04:21:53Z",
         "lastCommitMsg": "chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci]",
-        "commits7d": 28,
+        "commits7d": 27,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-18T07:38:01Z",
+        "lastCommitAt": "2026-11-18T20:38:07Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 14,
         "issues": [],
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-18T00:29:24Z",
+        "lastCommitAt": "2026-11-18T23:53:40Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 27,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-18T03:46:11Z",
+        "lastCommitAt": "2026-11-19T03:28:26Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 34,
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-19 05:38 KST",
+    "updatedAt": "2026-11-19 16:33 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-19 05:38 KST"
+          "마지막 자동 현황 생성 2026-11-19 16:33 KST"
         ]
       },
       {
