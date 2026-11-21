@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-21 05:27 KST",
+  "scannedAt": "2026-11-21 16:18 KST",
   "today": "2026-11-21",
   "todo": {
     "done": 4,
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-20T04:09:14Z",
-        "lastCommitMsg": "chore(queue): 가전비교연구소 링크 수정 대기열 [skip ci]",
-        "commits7d": 26,
+        "lastCommitAt": "2026-11-21T04:09:35Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 25,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-20T07:25:15Z",
+        "lastCommitAt": "2026-11-20T20:27:56Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 14,
         "issues": [],
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-20T00:16:21Z",
+        "lastCommitAt": "2026-11-21T02:28:53Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 23,
+        "commits7d": 22,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -515,9 +515,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T05:29:05Z",
-        "lastCommitMsg": "seo(news): 뉴스 목록·기사 본문을 Worker에서 미리 채워 스크립트 없이도 본문이 보이게(크롤러·애드센스 검토 대비)",
-        "commits7d": 1,
+        "lastCommitAt": "2026-11-14T05:29:07Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -633,7 +633,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-20T07:53:52Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 8,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -779,9 +779,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T02:44:37Z",
-        "lastCommitMsg": "seo: 일본 ATM 글 검색 제목·요약 개선(GSC 순위 6~8 클릭 0), 시드 metaTitles 오버라이드 추가 - 라이브는 /admin API 로 반영됨",
-        "commits7d": 1,
+        "lastCommitAt": "2026-11-14T02:44:41Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-20T03:14:00Z",
+        "lastCommitAt": "2026-11-21T03:24:15Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 31,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-21 05:27 KST",
+    "updatedAt": "2026-11-21 16:18 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-21 05:27 KST"
+          "마지막 자동 현황 생성 2026-11-21 16:18 KST"
         ]
       },
       {
