@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-22 04:23 KST",
+  "scannedAt": "2026-11-22 15:59 KST",
   "today": "2026-11-22",
   "todo": {
     "done": 4,
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-21T04:09:35Z",
+        "lastCommitAt": "2026-11-22T03:27:26Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 25,
+        "commits7d": 24,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-21T07:18:24Z",
+        "lastCommitAt": "2026-11-21T19:23:14Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 14,
+        "commits7d": 13,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -471,7 +471,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-21T02:28:53Z",
+        "lastCommitAt": "2026-11-22T01:27:19Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 21,
         "issues": [],
@@ -561,7 +561,7 @@
         "behind": 0,
         "lastCommitAt": "2026-11-15T08:55:13Z",
         "lastCommitMsg": "content: 갱년기 열감 글 seoTitle·FAQ 식약처 기능성 범위·개인차·상담 표현으로 정리",
-        "commits7d": 5,
+        "commits7d": 2,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -589,9 +589,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-15T03:01:54Z",
-        "lastCommitMsg": "Add water saving guide item and tools next-step text",
-        "commits7d": 2,
+        "lastCommitAt": "2026-11-15T03:01:55Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-21T03:24:15Z",
+        "lastCommitAt": "2026-11-22T02:07:30Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-11-22 04:23 KST",
+    "updatedAt": "2026-11-22 15:59 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-11-22 04:23 KST"
+          "마지막 자동 현황 생성 2026-11-22 15:59 KST"
         ]
       },
       {
