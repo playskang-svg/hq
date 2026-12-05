@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-05 05:56 KST",
+  "scannedAt": "2026-12-05 16:57 KST",
   "today": "2026-12-05",
   "todo": {
     "done": 4,
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-04T11:43:37Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "lastCommitAt": "2026-12-05T07:15:23Z",
+        "lastCommitMsg": "content: 오방난로 전기세·욕실 온풍기 전기세 2편 (한전 12월 요금·신일·힘펠 사양·KEC 234.5, 확인일 2026-12-05)",
+        "commits7d": 30,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-04T07:59:35Z",
+        "lastCommitAt": "2026-12-04T20:56:26Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 4,
+        "commits7d": 5,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -471,7 +471,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-04T11:13:18Z",
+        "lastCommitAt": "2026-12-05T03:12:32Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 18,
         "issues": [],
@@ -589,9 +589,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-28T08:24:40Z",
-        "lastCommitMsg": "Add form.pinda.kr intro post and \"무료 서식\" header/footer menu links",
-        "commits7d": 1,
+        "lastCommitAt": "2026-12-05T07:34:54Z",
+        "lastCommitMsg": "Show the operator's business registration number on the about page",
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,7 +793,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-04T11:27:15Z",
+        "lastCommitAt": "2026-12-05T03:38:28Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 19,
         "issues": [],
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-05 05:56 KST",
+    "updatedAt": "2026-12-05 16:57 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-05 05:56 KST"
+          "마지막 자동 현황 생성 2026-12-05 16:57 KST"
         ]
       },
       {
