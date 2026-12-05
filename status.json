@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-05 16:57 KST",
-  "today": "2026-12-05",
+  "scannedAt": "2026-12-06 05:37 KST",
+  "today": "2026-12-06",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 88
+        "overdue": 89
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 88
+        "overdue": 89
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 88
+        "overdue": 89
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 87
+        "overdue": 88
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 85
+        "overdue": 86
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 85
+        "overdue": 86
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 83
+        "overdue": 84
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 82
+        "overdue": 83
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 82
+        "overdue": 83
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 81
+        "overdue": 82
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 80
+        "overdue": 81
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 79
+        "overdue": 80
       },
       {
         "line": 37,
@@ -156,7 +156,7 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 78
+        "overdue": 79
       }
     ],
     "upcoming": [],
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T07:15:23Z",
-        "lastCommitMsg": "content: 오방난로 전기세·욕실 온풍기 전기세 2편 (한전 12월 요금·신일·힘펠 사양·KEC 234.5, 확인일 2026-12-05)",
-        "commits7d": 30,
+        "lastCommitAt": "2026-12-05T09:50:26Z",
+        "lastCommitMsg": "블로그 유입 시험: 전기히터·무선청소기·세탁기 동파 글에 네이버 블로그 링크 1개씩 추가",
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-04T20:56:26Z",
+        "lastCommitAt": "2026-12-05T07:57:33Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 5,
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T03:12:32Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 18,
+        "lastCommitAt": "2026-12-05T09:51:55Z",
+        "lastCommitMsg": "블로그 유입 시험: 이사 관리비 정산 글에 네이버 블로그 이사 체크리스트 링크 추가",
+        "commits7d": 19,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -559,9 +559,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-15T10:26:52Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-12-05T09:46:16Z",
+        "lastCommitMsg": "content: 블로그 유입 시험 - 유산균·오메가3·비타민D 글에 네이버 블로그 링크 1개씩",
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -589,8 +589,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T07:34:54Z",
-        "lastCommitMsg": "Show the operator's business registration number on the about page",
+        "lastCommitAt": "2026-12-05T08:01:20Z",
+        "lastCommitMsg": "Give readers contact@pinda.kr on the about and contact pages",
         "commits7d": 3,
         "issues": [],
         "ok": true,
@@ -631,7 +631,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-04T01:38:09Z",
+        "lastCommitAt": "2026-12-05T08:36:17Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 6,
         "issues": [],
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T03:38:28Z",
-        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 19,
+        "lastCommitAt": "2026-12-05T09:57:22Z",
+        "lastCommitMsg": "블로그 유입 시험: 일본 넷플릭스 VPN 글 비교 섹션에 네이버 블로그 링크 추가",
+        "commits7d": 20,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-05 16:57 KST",
+    "updatedAt": "2026-12-06 05:37 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-05 16:57 KST"
+          "마지막 자동 현황 생성 2026-12-06 05:37 KST"
         ]
       },
       {
