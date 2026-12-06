@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-06 05:37 KST",
+  "scannedAt": "2026-12-06 16:43 KST",
   "today": "2026-12-06",
   "todo": {
     "done": 4,
@@ -415,8 +415,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T09:50:26Z",
-        "lastCommitMsg": "블로그 유입 시험: 전기히터·무선청소기·세탁기 동파 글에 네이버 블로그 링크 1개씩 추가",
+        "lastCommitAt": "2026-12-06T04:18:15Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
         "commits7d": 31,
         "issues": [],
         "ok": true,
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T07:57:33Z",
+        "lastCommitAt": "2026-12-05T20:37:22Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 6,
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -471,8 +471,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T09:51:55Z",
-        "lastCommitMsg": "블로그 유입 시험: 이사 관리비 정산 글에 네이버 블로그 이사 체크리스트 링크 추가",
+        "lastCommitAt": "2026-12-06T02:25:05Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
         "commits7d": 19,
         "issues": [],
         "ok": true,
@@ -793,8 +793,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T09:57:22Z",
-        "lastCommitMsg": "블로그 유입 시험: 일본 넷플릭스 VPN 글 비교 섹션에 네이버 블로그 링크 추가",
+        "lastCommitAt": "2026-12-06T03:21:56Z",
+        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 20,
         "issues": [],
         "ok": true,
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-06 05:37 KST",
+    "updatedAt": "2026-12-06 16:43 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-06 05:37 KST"
+          "마지막 자동 현황 생성 2026-12-06 16:43 KST"
         ]
       },
       {

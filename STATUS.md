@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-12-06 05:37 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-12-06 16:43 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,13 +58,13 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| vpn | main | ✅ 정상 | 20 | 2026-12-05 블로그 유입 시험: 일본 넷플릭스 VPN 글 비교 섹션에 네이버 블로그 링크 추가 |
-| isatipsadbles | main | ✅ 정상 | 19 | 2026-12-05 블로그 유입 시험: 이사 관리비 정산 글에 네이버 블로그 이사 체크리스트 링크 추가 |
-| gajun-onesearch | main | ✅ 정상 | 31 | 2026-12-05 블로그 유입 시험: 전기히터·무선청소기·세탁기 동파 글에 네이버 블로그 링크 1개씩 추가 |
+| gajun-onesearch | main | ✅ 정상 | 31 | 2026-12-06 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 20 | 2026-12-06 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 19 | 2026-12-06 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 7 | 2026-12-05 chore(status): GitHub 에이전트 자동 갱신 |
 | nutrifit | main | ✅ 정상 | 1 | 2026-12-05 content: 블로그 유입 시험 - 유산균·오메가3·비타민D 글에 네이버 블로그 링크 1개씩 |
 | rsuri | main | ✅ 정상 | 6 | 2026-12-05 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | pinda-home | main | ✅ 정상 | 3 | 2026-12-05 Give readers contact@pinda.kr on the about and contact pages |
-| hq | main | ✅ 정상 | 6 | 2026-12-05 chore(status): GitHub 에이전트 자동 갱신 |
 | baro-battery | main | ✅ 정상 | 4 | 2026-12-02 Merge pull request #32 from playskang-svg/spec-table-korando |
 | softdaiso | main | ✅ 정상 | 0 | 2026-11-24  |
 | local-bizhelp | main | ✅ 정상 | 0 | 2026-11-16  |
