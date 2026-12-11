@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-11 07:57 KST",
-  "today": "2026-12-11",
+  "scannedAt": "2026-12-12 00:16 KST",
+  "today": "2026-12-12",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 94
+        "overdue": 95
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 94
+        "overdue": 95
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 94
+        "overdue": 95
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 93
+        "overdue": 94
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 91
+        "overdue": 92
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 91
+        "overdue": 92
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 89
+        "overdue": 90
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 88
+        "overdue": 89
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 88
+        "overdue": 89
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 87
+        "overdue": 88
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 86
+        "overdue": 87
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 85
+        "overdue": 86
       },
       {
         "line": 37,
@@ -156,7 +156,7 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 84
+        "overdue": 85
       }
     ],
     "upcoming": [],
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-10T11:29:16Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "lastCommitAt": "2026-12-11T13:52:10Z",
+        "lastCommitMsg": "design: 로고를 '가비랩' 워드마크로 변경",
+        "commits7d": 36,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,7 +457,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-10T03:14:17Z",
+        "lastCommitAt": "2026-12-10T22:57:33Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 11,
         "issues": [],
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-10T09:36:05Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 20,
+        "lastCommitAt": "2026-12-11T13:24:35Z",
+        "lastCommitMsg": "isatips: 신규 가이드 501편(공개 일정 12/11~12/20), 핵심답변·가격박스·HowTo/speakable 스키마, 쿠팡 추천 89편, 제휴·광고 문의(구글폼 연동), llms.txt",
+        "commits7d": 25,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -485,9 +485,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-01T11:34:12Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-12-11T15:15:10Z",
+        "lastCommitMsg": "content: 신규 글 701편 원본(JSON) + 발행 스크립트 재시도·신규만·관련 글 모드",
+        "commits7d": 5,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -515,9 +515,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T05:29:07Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-12-11T06:36:16Z",
+        "lastCommitMsg": "chore(deploy): jeakyung.com·www.jeakyung.com 커스텀 도메인 선언 제거",
+        "commits7d": 2,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -559,9 +559,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-05T09:46:16Z",
-        "lastCommitMsg": "content: 블로그 유입 시험 - 유산균·오메가3·비타민D 글에 네이버 블로그 링크 1개씩",
-        "commits7d": 1,
+        "lastCommitAt": "2026-12-11T07:41:47Z",
+        "lastCommitMsg": "content: 증상·효능 키워드 새 글 40편(12/11~12/22 예약), 일러스트 200장, 쿠팡 카드 14개(psa1226)",
+        "commits7d": 3,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -589,9 +589,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-10T13:33:44Z",
-        "lastCommitMsg": "Serve the RSS feed at /rss for Naver Search Advisor",
-        "commits7d": 4,
+        "lastCommitAt": "2026-12-11T03:25:10Z",
+        "lastCommitMsg": "전기요금 납기일 글의 자동이체 할인 안내를 폐지 기준으로 정정",
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -633,7 +633,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-10T15:00:01Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 7,
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -779,9 +779,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-11-14T02:44:41Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-12-11T14:24:40Z",
+        "lastCommitMsg": "korea-a: match the Gangneung half-day course sentence to the noluga page (start point + 1 sight + 1 meal)",
+        "commits7d": 4,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-10T10:37:53Z",
-        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 20,
+        "lastCommitAt": "2026-12-11T13:01:15Z",
+        "lastCommitMsg": "feat(info): 신규 글 112편(보안 개념·용도별·비교·나라별 추가), 예약 발행",
+        "commits7d": 27,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-11 07:57 KST",
+    "updatedAt": "2026-12-12 00:16 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-11 07:57 KST"
+          "마지막 자동 현황 생성 2026-12-12 00:16 KST"
         ]
       },
       {
