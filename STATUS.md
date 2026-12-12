@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-12-12 00:16 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-12-12 18:42 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -58,16 +58,16 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
+| isatipsadbles | main | ✅ 정상 | 24 | 2026-12-12 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 28 | 2026-12-12 feat(home): 상품 카드 전면 개편 - 홈 첫 화면 인기/건강고민별/성분별 제품 카드, /produc |
+| rsuri | main | ✅ 정상 | 6 | 2026-12-11 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 10 | 2026-12-11 chore(status): GitHub 에이전트 자동 갱신 |
 | it-pinda | main | ✅ 정상 | 5 | 2026-12-11 content: 신규 글 701편 원본(JSON) + 발행 스크립트 재시도·신규만·관련 글 모드 |
 | trip-pinda | main | ✅ 정상 | 4 | 2026-12-11 korea-a: match the Gangneung half-day course sentence to the |
-| gajun-onesearch | main | ✅ 정상 | 36 | 2026-12-11 design: 로고를 '가비랩' 워드마크로 변경 |
-| isatipsadbles | main | ✅ 정상 | 25 | 2026-12-11 isatips: 신규 가이드 501편(공개 일정 12/11~12/20), 핵심답변·가격박스·HowTo/spe |
-| vpn | main | ✅ 정상 | 27 | 2026-12-11 feat(info): 신규 글 112편(보안 개념·용도별·비교·나라별 추가), 예약 발행 |
-| nutrifit | main | ✅ 정상 | 3 | 2026-12-11 content: 증상·효능 키워드 새 글 40편(12/11~12/22 예약), 일러스트 200장, 쿠팡 카드 |
+| gajun-onesearch | main | ✅ 정상 | 31 | 2026-12-11 design: 로고를 '가비랩' 워드마크로 변경 |
+| vpn | main | ✅ 정상 | 24 | 2026-12-11 feat(info): 신규 글 112편(보안 개념·용도별·비교·나라별 추가), 예약 발행 |
 | jeakyung-assets | main | ✅ 정상 | 2 | 2026-12-11 chore(deploy): jeakyung.com·www.jeakyung.com 커스텀 도메인 선언 제거 |
-| pinda-home | main | ✅ 정상 | 7 | 2026-12-11 전기요금 납기일 글의 자동이체 할인 안내를 폐지 기준으로 정정 |
-| hq | main | ✅ 정상 | 11 | 2026-12-10 chore(status): GitHub 에이전트 자동 갱신 |
-| rsuri | main | ✅ 정상 | 6 | 2026-12-10 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| pinda-home | main | ✅ 정상 | 4 | 2026-12-11 전기요금 납기일 글의 자동이체 할인 안내를 폐지 기준으로 정정 |
 | baro-battery | main | ✅ 정상 | 0 | 2026-12-02  |
 | softdaiso | main | ✅ 정상 | 0 | 2026-11-24  |
 | local-bizhelp | main | ✅ 정상 | 0 | 2026-11-16  |

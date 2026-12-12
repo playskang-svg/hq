@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-12 00:16 KST",
+  "scannedAt": "2026-12-12 18:42 KST",
   "today": "2026-12-12",
   "todo": {
     "done": 4,
@@ -417,7 +417,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-11T13:52:10Z",
         "lastCommitMsg": "design: 로고를 '가비랩' 워드마크로 변경",
-        "commits7d": 36,
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-10T22:57:33Z",
+        "lastCommitAt": "2026-12-11T15:17:00Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 11,
+        "commits7d": 10,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-11T13:24:35Z",
-        "lastCommitMsg": "isatips: 신규 가이드 501편(공개 일정 12/11~12/20), 핵심답변·가격박스·HowTo/speakable 스키마, 쿠팡 추천 89편, 제휴·광고 문의(구글폼 연동), llms.txt",
-        "commits7d": 25,
+        "lastCommitAt": "2026-12-12T09:09:26Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 24,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -559,9 +559,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-11T07:41:47Z",
-        "lastCommitMsg": "content: 증상·효능 키워드 새 글 40편(12/11~12/22 예약), 일러스트 200장, 쿠팡 카드 14개(psa1226)",
-        "commits7d": 3,
+        "lastCommitAt": "2026-12-12T08:24:07Z",
+        "lastCommitMsg": "feat(home): 상품 카드 전면 개편 - 홈 첫 화면 인기/건강고민별/성분별 제품 카드, /products 인기 제품 그리드 상단 배치 (CACHE_VERSION 6)",
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -591,7 +591,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-11T03:25:10Z",
         "lastCommitMsg": "전기요금 납기일 글의 자동이체 할인 안내를 폐지 기준으로 정정",
-        "commits7d": 7,
+        "commits7d": 4,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -631,7 +631,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-10T15:00:01Z",
+        "lastCommitAt": "2026-12-11T15:56:49Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 6,
         "issues": [],
@@ -795,7 +795,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-11T13:01:15Z",
         "lastCommitMsg": "feat(info): 신규 글 112편(보안 개념·용도별·비교·나라별 추가), 예약 발행",
-        "commits7d": 27,
+        "commits7d": 24,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-12 00:16 KST",
+    "updatedAt": "2026-12-12 18:42 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-12 00:16 KST"
+          "마지막 자동 현황 생성 2026-12-12 18:42 KST"
         ]
       },
       {
