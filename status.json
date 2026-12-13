@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-13 13:35 KST",
-  "today": "2026-12-13",
+  "scannedAt": "2026-12-14 06:49 KST",
+  "today": "2026-12-14",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 96
+        "overdue": 97
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 96
+        "overdue": 97
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 96
+        "overdue": 97
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 95
+        "overdue": 96
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 93
+        "overdue": 94
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 93
+        "overdue": 94
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 91
+        "overdue": 92
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 90
+        "overdue": 91
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 90
+        "overdue": 91
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 89
+        "overdue": 90
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 88
+        "overdue": 89
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 87
+        "overdue": 88
       },
       {
         "line": 37,
@@ -156,7 +156,7 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 86
+        "overdue": 87
       }
     ],
     "upcoming": [],
@@ -415,9 +415,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-12T15:23:54Z",
-        "lastCommitMsg": "feat(seo): SEO·AEO·GEO 템플릿 적용 — 공통 요약·작성자·날짜·alt·FAQ 스키마, 유입 상위 10편 질문형 H2·직답 (#26)",
-        "commits7d": 29,
+        "lastCommitAt": "2026-12-13T15:53:20Z",
+        "lastCommitMsg": "fix(affiliate): replace all AF5563346 Coupang links with AF8819972 (585 links) (#33)",
+        "commits7d": 42,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -457,9 +457,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-12T09:42:10Z",
+        "lastCommitAt": "2026-12-13T04:35:38Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 10,
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -471,9 +471,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-12T14:30:55Z",
-        "lastCommitMsg": "fix(indexnow): ESM loader에서 디렉터리 import(/index.ts) 해석 지원",
-        "commits7d": 22,
+        "lastCommitAt": "2026-12-13T09:21:56Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -559,9 +559,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-12T13:35:54Z",
-        "lastCommitMsg": "feat(seo): 건강고민 페이지 SEO·AEO·GEO 적용 - 핵심 요약, 질문형 H2, FAQ+FAQPage 스키마 (CACHE_VERSION 8)",
-        "commits7d": 29,
+        "lastCommitAt": "2026-12-13T14:32:04Z",
+        "lastCommitMsg": "ci: deploy to Cloudflare Workers on push to main",
+        "commits7d": 30,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -631,7 +631,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-12T15:13:26Z",
+        "lastCommitAt": "2026-12-13T14:01:44Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 7,
         "issues": [],
@@ -793,9 +793,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-12T11:35:25Z",
+        "lastCommitAt": "2026-12-13T09:21:58Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 23,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -803,7 +803,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-13 13:35 KST",
+    "updatedAt": "2026-12-14 06:49 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -830,7 +830,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-13 13:35 KST"
+          "마지막 자동 현황 생성 2026-12-14 06:49 KST"
         ]
       },
       {
