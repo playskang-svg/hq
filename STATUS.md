@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-12-14 06:49 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-12-14 23:21 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -41,11 +41,12 @@ pie showData
 
 - 없음
 
-## 저장소 — 30/43 정상
+## 저장소 — 29/43 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
 | bizhelp-make | main | ⚠️ 커밋 조회 실패 | 0 | 2026-10-24  |
+| blog0001 | main | ⚠️ 보관됨 | 0 | 2026-10-19  |
 | adbles-agents | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 65 | 2026-09-15 fix(ci): seo-auto-publish 권한 키를 statuses 로 정정 |
 | japantravelsite | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 35 | 2026-09-15 ci: fix statuses permission in seo-auto-publish workflow |
 | bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 13 | 2026-09-14 feat: 사업소개페이지 제작 링크 추가 |
@@ -58,28 +59,27 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| gajun-onesearch | main | ✅ 정상 | 42 | 2026-12-13 fix(affiliate): replace all AF5563346 Coupang links with AF8 |
-| nutrifit | main | ✅ 정상 | 30 | 2026-12-13 ci: deploy to Cloudflare Workers on push to main |
-| rsuri | main | ✅ 정상 | 7 | 2026-12-13 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 26 | 2026-12-13 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 26 | 2026-12-13 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| nutrifit | main | ✅ 정상 | 45 | 2026-12-14 release: CACHE_VERSION 17 (대표 성분 가중치 반영) |
+| gajun-onesearch | main | ✅ 정상 | 47 | 2026-12-14 fix(price): 일반가 표기 정리 + 미확인 정가 제거 (#38) |
+| baro-battery | main | ✅ 정상 | 8 | 2026-12-14 Merge pull request #36 from playskang-svg/scheduled-content- |
+| hotel | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
+| local-bizhelp | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
+| trip-pinda | main | ✅ 정상 | 6 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
+| pinda-home | main | ✅ 정상 | 5 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
+| it-pinda | main | ✅ 정상 | 6 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
+| gajun-pinda | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
+| book-pinda | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
+| vpn | main | ✅ 정상 | 27 | 2026-12-14 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 27 | 2026-12-14 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| teogisa | main | ✅ 정상 | 0 | 2026-12-14  |
 | hq | main | ✅ 정상 | 9 | 2026-12-13 chore(status): GitHub 에이전트 자동 갱신 |
-| it-pinda | main | ✅ 정상 | 5 | 2026-12-11 content: 신규 글 701편 원본(JSON) + 발행 스크립트 재시도·신규만·관련 글 모드 |
-| trip-pinda | main | ✅ 정상 | 4 | 2026-12-11 korea-a: match the Gangneung half-day course sentence to the |
+| rsuri | main | ✅ 정상 | 6 | 2026-12-13 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | jeakyung-assets | main | ✅ 정상 | 2 | 2026-12-11 chore(deploy): jeakyung.com·www.jeakyung.com 커스텀 도메인 선언 제거 |
-| pinda-home | main | ✅ 정상 | 4 | 2026-12-11 전기요금 납기일 글의 자동이체 할인 안내를 폐지 기준으로 정정 |
-| baro-battery | main | ✅ 정상 | 0 | 2026-12-02  |
 | softdaiso | main | ✅ 정상 | 0 | 2026-11-24  |
-| local-bizhelp | main | ✅ 정상 | 0 | 2026-11-16  |
-| teogisa | main | ✅ 정상 | 0 | 2026-11-15  |
 | coupon-pinda | main | ✅ 정상 | 0 | 2026-11-15  |
 | clock-adbles-site | main | ✅ 정상 | 0 | 2026-11-13  |
-| book-pinda | main | ✅ 정상 | 0 | 2026-11-05  |
-| gajun-pinda | main | ✅ 정상 | 0 | 2026-11-04  |
 | theredincome1 | main | ✅ 정상 | 0 | 2026-11-01  |
-| hotel | main | ✅ 정상 | 0 | 2026-10-21  |
 | threads-media | main | ✅ 정상 | 0 | 2026-10-19  |
-| blog0001 | main | ✅ 정상 | 0 | 2026-10-19  |
 | admin-autoposting | main | ✅ 정상 | 0 | 2026-09-28  |
 | atttrip-assets | main | ✅ 정상 | 0 | 2026-09-26  |
 | affiliatelink | main | ✅ 정상 | 0 | 2026-09-25  |
