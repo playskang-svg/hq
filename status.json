@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-14 23:21 KST",
-  "today": "2026-12-14",
+  "scannedAt": "2026-12-15 23:02 KST",
+  "today": "2026-12-15",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 97
+        "overdue": 98
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 97
+        "overdue": 98
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 97
+        "overdue": 98
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 96
+        "overdue": 97
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 94
+        "overdue": 95
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 94
+        "overdue": 95
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 92
+        "overdue": 93
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 91
+        "overdue": 92
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 91
+        "overdue": 92
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 90
+        "overdue": 91
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 89
+        "overdue": 90
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 88
+        "overdue": 89
       },
       {
         "line": 37,
@@ -156,7 +156,7 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 87
+        "overdue": 88
       }
     ],
     "upcoming": [],
@@ -417,9 +417,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T12:30:24Z",
-        "lastCommitMsg": "fix(price): 일반가 표기 정리 + 미확인 정가 제거 (#38)",
-        "commits7d": 47,
+        "lastCommitAt": "2026-12-15T13:54:07Z",
+        "lastCommitMsg": "content: PV 복리 포스팅 5편과 양방향 내부링크 (#45)",
+        "commits7d": 52,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,7 +459,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-13T21:49:49Z",
+        "lastCommitAt": "2026-12-14T14:21:42Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 9,
         "issues": [],
@@ -473,9 +473,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T09:39:17Z",
+        "lastCommitAt": "2026-12-15T13:42:30Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 27,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -561,9 +561,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T12:40:52Z",
-        "lastCommitMsg": "release: CACHE_VERSION 17 (대표 성분 가중치 반영)",
-        "commits7d": 45,
+        "lastCommitAt": "2026-12-15T10:32:52Z",
+        "lastCommitMsg": "seo: 사이트맵 canonical·중복 정리, RSS alternate, 허브 내부링크 강화 (#41)",
+        "commits7d": 70,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -633,7 +633,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-13T14:01:44Z",
+        "lastCommitAt": "2026-12-14T15:03:20Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 6,
         "issues": [],
@@ -781,9 +781,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T10:23:21Z",
-        "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 6,
+        "lastCommitAt": "2026-12-14T15:33:26Z",
+        "lastCommitMsg": "trip: noluga 개편 방향 동기화 (고지·CTA·햄버거·이미지카드·모바일) (#1)",
+        "commits7d": 7,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -795,9 +795,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T09:48:43Z",
-        "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 27,
+        "lastCommitAt": "2026-12-15T05:57:53Z",
+        "lastCommitMsg": "content: VPN 제휴 키워드 포스팅 30편 추가 (NordVPN·ExpressVPN·Surfshark) (#83)",
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -805,7 +805,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-14 23:21 KST",
+    "updatedAt": "2026-12-15 23:02 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -832,7 +832,7 @@
         "achievements": [
           "GitHub API로 31/43개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-14 23:21 KST"
+          "마지막 자동 현황 생성 2026-12-15 23:02 KST"
         ]
       },
       {
