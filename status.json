@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-17 15:00 KST",
+  "scannedAt": "2026-12-17 22:19 KST",
   "today": "2026-12-17",
   "todo": {
     "done": 4,
@@ -179,7 +179,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T02:31:09Z",
+        "lastCommitAt": "2026-12-17T06:15:07Z",
         "lastCommitMsg": null,
         "commits7d": 0,
         "issues": [],
@@ -433,7 +433,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-17T05:19:04Z",
         "lastCommitMsg": "새 정보성 글 30편 전용 이미지 60장(hero·mid) 추가",
-        "commits7d": 69,
+        "commits7d": 65,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,9 +473,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-16T21:10:05Z",
+        "lastCommitAt": "2026-12-17T06:00:17Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 9,
+        "commits7d": 10,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -489,7 +489,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-17T02:21:06Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 34,
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,9 +647,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-16T12:04:10Z",
+        "lastCommitAt": "2026-12-17T06:45:23Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 7,
+        "commits7d": 8,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -813,7 +813,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-17T02:05:25Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 35,
+        "commits7d": 32,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -821,7 +821,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-17 15:00 KST",
+    "updatedAt": "2026-12-17 22:19 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -848,7 +848,7 @@
         "achievements": [
           "GitHub API로 31/44개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-17 15:00 KST"
+          "마지막 자동 현황 생성 2026-12-17 22:19 KST"
         ]
       },
       {
