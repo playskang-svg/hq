@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-12-17 06:10 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-12-17 15:00 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -41,10 +41,11 @@ pie showData
 
 - 없음
 
-## 저장소 — 29/43 정상
+## 저장소 — 29/44 정상
 
 | 저장소 | 브랜치 | 상태 | 7일 커밋 | 마지막 커밋 |
 |---|---|---|---|---|
+| teogisa | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 0 | 2026-12-14  |
 | bizhelp-make | main | ⚠️ 커밋 조회 실패 | 0 | 2026-10-24  |
 | blog0001 | main | ⚠️ 보관됨 | 0 | 2026-10-19  |
 | adbles-agents | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 65 | 2026-09-15 fix(ci): seo-auto-publish 권한 키를 statuses 로 정정 |
@@ -59,11 +60,11 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| gajun-onesearch | main | ✅ 정상 | 61 | 2026-12-16 chore(seo): 다음 웹마스터도구 인증키 robots.txt 추가 |
-| isatipsadbles | main | ✅ 정상 | 30 | 2026-12-16 feat(ad): 텐핑 집닥·클린데이즈·청소매니아 배너 배치(글 맥락별, 페이지당 최대 2개, 고지문·GA  |
-| rsuri | main | ✅ 정상 | 7 | 2026-12-16 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 31 | 2026-12-16 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| gajun-onesearch | main | ✅ 정상 | 69 | 2026-12-17 새 정보성 글 30편 전용 이미지 60장(hero·mid) 추가 |
+| isatipsadbles | main | ✅ 정상 | 34 | 2026-12-17 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 35 | 2026-12-17 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 9 | 2026-12-16 chore(status): GitHub 에이전트 자동 갱신 |
+| rsuri | main | ✅ 정상 | 7 | 2026-12-16 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | nutrifit | main | ✅ 정상 | 76 | 2026-12-16 content: Q웨이브 질문형 글 109편(2026-12-17~12-30 하루 8편 예약), 이미지 614 |
 | trip-pinda | main | ✅ 정상 | 7 | 2026-12-14 trip: noluga 개편 방향 동기화 (고지·CTA·햄버거·이미지카드·모바일) (#1) |
 | baro-battery | main | ✅ 정상 | 8 | 2026-12-14 Merge pull request #36 from playskang-svg/scheduled-content- |
@@ -73,7 +74,7 @@ pie showData
 | it-pinda | main | ✅ 정상 | 6 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
 | gajun-pinda | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
 | book-pinda | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
-| teogisa | main | ✅ 정상 | 0 | 2026-12-14  |
+| adbles | main | ✅ 정상 | 0 | 2026-12-14  |
 | jeakyung-assets | main | ✅ 정상 | 2 | 2026-12-11 chore(deploy): jeakyung.com·www.jeakyung.com 커스텀 도메인 선언 제거 |
 | softdaiso | main | ✅ 정상 | 0 | 2026-11-24  |
 | coupon-pinda | main | ✅ 정상 | 0 | 2026-11-15  |
