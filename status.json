@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-18 07:11 KST",
+  "scannedAt": "2026-12-18 14:31 KST",
   "today": "2026-12-18",
   "todo": {
     "done": 4,
@@ -179,9 +179,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-17T15:14:45Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-12-18T04:47:40Z",
+        "lastCommitMsg": "Add scheduled publish workflow",
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -431,9 +431,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-17T05:19:04Z",
-        "lastCommitMsg": "새 정보성 글 30편 전용 이미지 60장(hero·mid) 추가",
-        "commits7d": 64,
+        "lastCommitAt": "2026-12-18T02:42:55Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 67,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,7 +473,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-17T13:19:06Z",
+        "lastCommitAt": "2026-12-17T22:11:55Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 11,
         "issues": [],
@@ -489,7 +489,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-17T21:47:13Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 32,
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -503,7 +503,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-14T10:23:16Z",
         "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 6,
+        "commits7d": 4,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -533,7 +533,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-11T06:36:16Z",
         "lastCommitMsg": "chore(deploy): jeakyung.com·www.jeakyung.com 커스텀 도메인 선언 제거",
-        "commits7d": 2,
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -607,7 +607,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-14T10:23:18Z",
         "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 4,
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -799,7 +799,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-14T15:33:26Z",
         "lastCommitMsg": "trip: noluga 개편 방향 동기화 (고지·CTA·햄버거·이미지카드·모바일) (#1)",
-        "commits7d": 6,
+        "commits7d": 5,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -811,9 +811,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-17T02:05:25Z",
+        "lastCommitAt": "2026-12-18T01:07:50Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 31,
+        "commits7d": 35,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -821,7 +821,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-18 07:11 KST",
+    "updatedAt": "2026-12-18 14:31 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -848,7 +848,7 @@
         "achievements": [
           "GitHub API로 31/44개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-18 07:11 KST"
+          "마지막 자동 현황 생성 2026-12-18 14:31 KST"
         ]
       },
       {
