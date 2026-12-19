@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-19 07:06 KST",
+  "scannedAt": "2026-12-19 14:22 KST",
   "today": "2026-12-19",
   "todo": {
     "done": 4,
@@ -431,9 +431,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-18T02:42:55Z",
+        "lastCommitAt": "2026-12-19T02:32:59Z",
         "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 58,
+        "commits7d": 61,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,9 +473,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-18T12:55:37Z",
+        "lastCommitAt": "2026-12-18T22:06:54Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 12,
+        "commits7d": 13,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -577,7 +577,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-16T08:35:41Z",
         "lastCommitMsg": "content: Q웨이브 질문형 글 109편(2026-12-17~12-30 하루 8편 예약), 이미지 614장·OG 109장, 쿠팡 카드 21개(psa1226), CACHE_VERSION 23",
-        "commits7d": 54,
+        "commits7d": 50,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -811,9 +811,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-18T01:07:50Z",
+        "lastCommitAt": "2026-12-19T01:03:30Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "commits7d": 32,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -821,7 +821,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-19 07:06 KST",
+    "updatedAt": "2026-12-19 14:22 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -848,7 +848,7 @@
         "achievements": [
           "GitHub API로 31/44개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-19 07:06 KST"
+          "마지막 자동 현황 생성 2026-12-19 14:22 KST"
         ]
       },
       {
