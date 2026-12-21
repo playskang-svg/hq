@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-21 06:43 KST",
+  "scannedAt": "2026-12-21 14:49 KST",
   "today": "2026-12-21",
   "todo": {
     "done": 4,
@@ -431,9 +431,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-20T13:27:58Z",
-        "lastCommitMsg": "gajun.kr 404 주소 7개 301 연결",
-        "commits7d": 49,
+        "lastCommitAt": "2026-12-21T02:33:25Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 52,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,7 +473,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-20T12:30:15Z",
+        "lastCommitAt": "2026-12-20T21:43:03Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 16,
         "issues": [],
@@ -575,9 +575,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-16T08:35:41Z",
-        "lastCommitMsg": "content: Q웨이브 질문형 글 109편(2026-12-17~12-30 하루 8편 예약), 이미지 614장·OG 109장, 쿠팡 카드 21개(psa1226), CACHE_VERSION 23",
-        "commits7d": 46,
+        "lastCommitAt": "2026-12-21T05:06:05Z",
+        "lastCommitMsg": "chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24",
+        "commits7d": 48,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -811,9 +811,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-20T00:09:33Z",
+        "lastCommitAt": "2026-12-21T00:52:06Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 30,
+        "commits7d": 34,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -821,7 +821,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-21 06:43 KST",
+    "updatedAt": "2026-12-21 14:49 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -848,7 +848,7 @@
         "achievements": [
           "GitHub API로 31/44개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-21 06:43 KST"
+          "마지막 자동 현황 생성 2026-12-21 14:49 KST"
         ]
       },
       {

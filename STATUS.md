@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-12-21 06:43 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-12-21 14:49 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -60,14 +60,14 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 27 | 2026-12-20 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| gajun-onesearch | main | ✅ 정상 | 49 | 2026-12-20 gajun.kr 404 주소 7개 301 연결 |
+| nutrifit | main | ✅ 정상 | 48 | 2026-12-21 chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24 |
+| gajun-onesearch | main | ✅ 정상 | 52 | 2026-12-21 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 34 | 2026-12-21 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | hq | main | ✅ 정상 | 16 | 2026-12-20 chore(status): GitHub 에이전트 자동 갱신 |
+| isatipsadbles | main | ✅ 정상 | 27 | 2026-12-20 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
 | rsuri | main | ✅ 정상 | 7 | 2026-12-20 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 30 | 2026-12-20 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | adbles | main | ✅ 정상 | 1 | 2026-12-18 Add scheduled publish workflow |
 | proshot | main | ✅ 정상 | 1 | 2026-12-17 chore: Vercel 제거, Cloudflare Workers 로 이전 (정적 export + worke |
-| nutrifit | main | ✅ 정상 | 46 | 2026-12-16 content: Q웨이브 질문형 글 109편(2026-12-17~12-30 하루 8편 예약), 이미지 614 |
 | trip-pinda | main | ✅ 정상 | 3 | 2026-12-14 trip: noluga 개편 방향 동기화 (고지·CTA·햄버거·이미지카드·모바일) (#1) |
 | baro-battery | main | ✅ 정상 | 8 | 2026-12-14 Merge pull request #36 from playskang-svg/scheduled-content- |
 | hotel | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
