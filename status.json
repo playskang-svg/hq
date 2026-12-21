@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-21 14:49 KST",
-  "today": "2026-12-21",
+  "scannedAt": "2026-12-22 00:39 KST",
+  "today": "2026-12-22",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 104
+        "overdue": 105
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 104
+        "overdue": 105
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 104
+        "overdue": 105
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 103
+        "overdue": 104
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 101
+        "overdue": 102
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 101
+        "overdue": 102
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 99
+        "overdue": 100
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 98
+        "overdue": 99
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 98
+        "overdue": 99
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 97
+        "overdue": 98
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 96
+        "overdue": 97
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 95
+        "overdue": 96
       },
       {
         "line": 37,
@@ -156,7 +156,7 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 94
+        "overdue": 95
       }
     ],
     "upcoming": [],
@@ -265,9 +265,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T11:48:19Z",
-        "lastCommitMsg": "Merge pull request #36 from playskang-svg/scheduled-content-fix",
-        "commits7d": 8,
+        "lastCommitAt": "2026-12-14T11:48:20Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -341,9 +341,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T10:23:11Z",
-        "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 1,
+        "lastCommitAt": "2026-12-14T10:23:12Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -431,9 +431,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-21T02:33:25Z",
-        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 52,
+        "lastCommitAt": "2026-12-21T08:04:34Z",
+        "lastCommitMsg": "content: 12-16·12-17 글 20편 병합본 발행 (#48)",
+        "commits7d": 45,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -446,8 +446,8 @@
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-12-14T10:23:14Z",
-        "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 1,
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -459,9 +459,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T10:24:01Z",
-        "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 1,
+        "lastCommitAt": "2026-12-14T10:24:02Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,7 +473,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-20T21:43:03Z",
+        "lastCommitAt": "2026-12-21T05:49:28Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 16,
         "issues": [],
@@ -487,9 +487,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-20T21:04:11Z",
-        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 27,
+        "lastCommitAt": "2026-12-21T12:40:49Z",
+        "lastCommitMsg": "Merge pull request #29 from playskang-svg/fix/responsive-1221",
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -502,8 +502,8 @@
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-12-14T10:23:16Z",
-        "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 1,
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -562,8 +562,8 @@
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-12-14T10:23:24Z",
-        "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 1,
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -577,7 +577,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-21T05:06:05Z",
         "lastCommitMsg": "chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24",
-        "commits7d": 48,
+        "commits7d": 32,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -605,9 +605,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T10:23:18Z",
-        "lastCommitMsg": "ci: auto-deploy to Cloudflare on main push",
-        "commits7d": 1,
+        "lastCommitAt": "2026-12-14T10:23:19Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +647,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-20T05:47:46Z",
+        "lastCommitAt": "2026-12-21T06:28:42Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 7,
         "issues": [],
@@ -798,8 +798,8 @@
         "ahead": 0,
         "behind": 0,
         "lastCommitAt": "2026-12-14T15:33:26Z",
-        "lastCommitMsg": "trip: noluga 개편 방향 동기화 (고지·CTA·햄버거·이미지카드·모바일) (#1)",
-        "commits7d": 3,
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -813,7 +813,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-21T00:52:06Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 34,
+        "commits7d": 30,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -821,7 +821,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-21 14:49 KST",
+    "updatedAt": "2026-12-22 00:39 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -848,7 +848,7 @@
         "achievements": [
           "GitHub API로 31/44개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-21 14:49 KST"
+          "마지막 자동 현황 생성 2026-12-22 00:39 KST"
         ]
       },
       {

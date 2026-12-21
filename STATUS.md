@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-12-21 14:49 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-12-22 00:39 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -23,19 +23,19 @@ pie showData
 
 ### ↻ 이월 — 다음으로 넘길 일 (13)
 
-- 09/08 모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희) @본인 _(사이트 제작)_ — **104일 지남**
-- 09/08 모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인 @본인 _(사이트 제작)_ — **104일 지남**
-- 09/08 크몽 랜딩페이지 서비스(P01) v2.1 등록 @수익환 _(온라인 수익화)_ — **104일 지남**
-- 09/09 모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조 @본인 _(사이트 제작)_ — **103일 지남**
-- 09/11 토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터 _(온라인 수익화)_ — **101일 지남**
-- 09/11 수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행) _(사이트 제작)_ — **101일 지남**
-- 09/13 팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결 @본인 _(사이트 제작)_ — **99일 지남**
-- 09/14 모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고) @본인 _(사이트 제작)_ — **98일 지남**
-- 09/14 팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤) @본인 _(온라인 수익화)_ — **98일 지남**
-- 09/15 adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완 @경영본부 _(사이트 제작)_ — **97일 지남**
-- 09/16 adbles.com 애드센스 사이트 검토 재요청 @경영본부 _(사이트 제작)_ — **96일 지남**
-- 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_ — **95일 지남**
-- 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_ — **94일 지남**
+- 09/08 모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희) @본인 _(사이트 제작)_ — **105일 지남**
+- 09/08 모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인 @본인 _(사이트 제작)_ — **105일 지남**
+- 09/08 크몽 랜딩페이지 서비스(P01) v2.1 등록 @수익환 _(온라인 수익화)_ — **105일 지남**
+- 09/09 모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조 @본인 _(사이트 제작)_ — **104일 지남**
+- 09/11 토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터 _(온라인 수익화)_ — **102일 지남**
+- 09/11 수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행) _(사이트 제작)_ — **102일 지남**
+- 09/13 팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결 @본인 _(사이트 제작)_ — **100일 지남**
+- 09/14 모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고) @본인 _(사이트 제작)_ — **99일 지남**
+- 09/14 팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤) @본인 _(온라인 수익화)_ — **99일 지남**
+- 09/15 adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완 @경영본부 _(사이트 제작)_ — **98일 지남**
+- 09/16 adbles.com 애드센스 사이트 검토 재요청 @경영본부 _(사이트 제작)_ — **97일 지남**
+- 09/17 [마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인 @본인 _(사이트 제작)_ — **96일 지남**
+- 09/18 팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절) @Claude _(사이트 제작)_ — **95일 지남**
 
 ### 다가오는 7일 (0)
 
@@ -60,22 +60,22 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| nutrifit | main | ✅ 정상 | 48 | 2026-12-21 chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24 |
-| gajun-onesearch | main | ✅ 정상 | 52 | 2026-12-21 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
-| vpn | main | ✅ 정상 | 34 | 2026-12-21 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 16 | 2026-12-20 chore(status): GitHub 에이전트 자동 갱신 |
-| isatipsadbles | main | ✅ 정상 | 27 | 2026-12-20 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| rsuri | main | ✅ 정상 | 7 | 2026-12-20 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 33 | 2026-12-21 Merge pull request #29 from playskang-svg/fix/responsive-122 |
+| gajun-onesearch | main | ✅ 정상 | 45 | 2026-12-21 content: 12-16·12-17 글 20편 병합본 발행 (#48) |
+| rsuri | main | ✅ 정상 | 7 | 2026-12-21 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 16 | 2026-12-21 chore(status): GitHub 에이전트 자동 갱신 |
+| nutrifit | main | ✅ 정상 | 32 | 2026-12-21 chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24 |
+| vpn | main | ✅ 정상 | 30 | 2026-12-21 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
 | adbles | main | ✅ 정상 | 1 | 2026-12-18 Add scheduled publish workflow |
 | proshot | main | ✅ 정상 | 1 | 2026-12-17 chore: Vercel 제거, Cloudflare Workers 로 이전 (정적 export + worke |
-| trip-pinda | main | ✅ 정상 | 3 | 2026-12-14 trip: noluga 개편 방향 동기화 (고지·CTA·햄버거·이미지카드·모바일) (#1) |
-| baro-battery | main | ✅ 정상 | 8 | 2026-12-14 Merge pull request #36 from playskang-svg/scheduled-content- |
-| hotel | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
-| local-bizhelp | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
-| pinda-home | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
-| it-pinda | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
-| gajun-pinda | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
-| book-pinda | main | ✅ 정상 | 1 | 2026-12-14 ci: auto-deploy to Cloudflare on main push |
+| trip-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
+| baro-battery | main | ✅ 정상 | 0 | 2026-12-14  |
+| hotel | main | ✅ 정상 | 0 | 2026-12-14  |
+| local-bizhelp | main | ✅ 정상 | 0 | 2026-12-14  |
+| pinda-home | main | ✅ 정상 | 0 | 2026-12-14  |
+| it-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
+| gajun-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
+| book-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
 | jeakyung-assets | main | ✅ 정상 | 0 | 2026-12-11  |
 | softdaiso | main | ✅ 정상 | 0 | 2026-11-24  |
 | coupon-pinda | main | ✅ 정상 | 0 | 2026-11-15  |
