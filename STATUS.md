@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-12-22 09:44 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-12-22 23:13 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -60,19 +60,19 @@ pie showData
 | travelpromotion | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 24 | 2026-09-13 Merge pull request #16 from playskang-svg/feat/travelcoupon- |
 | threads-agent | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 4 | 2026-09-11 fix: remove dashboard login screen (#3) |
 | landing.bizhelp | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 3 | 2026-09-11 feat: migrate Bizhelp hosting to Firebase with scoped GitHub |
-| isatipsadbles | main | ✅ 정상 | 35 | 2026-12-22 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 17 | 2026-12-21 chore(status): GitHub 에이전트 자동 갱신 |
-| gajun-onesearch | main | ✅ 정상 | 44 | 2026-12-21 content: 12-16·12-17 글 20편 병합본 발행 (#48) |
-| rsuri | main | ✅ 정상 | 7 | 2026-12-21 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| nutrifit | main | ✅ 정상 | 28 | 2026-12-21 chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24 |
-| vpn | main | ✅ 정상 | 30 | 2026-12-21 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| pinda-home | main | ✅ 정상 | 3 | 2026-12-22 [워프] 시드 비밀키 폴백 |
+| gajun-onesearch | main | ✅ 정상 | 40 | 2026-12-22 fix(seo): 가격 확인 상품에만 Product offers JSON-LD 출력, 미확인 상품 제외 |
+| rsuri | main | ✅ 정상 | 8 | 2026-12-22 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 34 | 2026-12-22 fix(header): 영어 상단 메뉴 줄바꿈 보정 (nowrap·간격·폭) |
+| vpn | main | ✅ 정상 | 32 | 2026-12-22 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| hq | main | ✅ 정상 | 17 | 2026-12-22 chore(status): GitHub 에이전트 자동 갱신 |
+| nutrifit | main | ✅ 정상 | 8 | 2026-12-21 chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24 |
 | adbles | main | ✅ 정상 | 1 | 2026-12-18 Add scheduled publish workflow |
 | proshot | main | ✅ 정상 | 1 | 2026-12-17 chore: Vercel 제거, Cloudflare Workers 로 이전 (정적 export + worke |
 | trip-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
 | baro-battery | main | ✅ 정상 | 0 | 2026-12-14  |
 | hotel | main | ✅ 정상 | 0 | 2026-12-14  |
 | local-bizhelp | main | ✅ 정상 | 0 | 2026-12-14  |
-| pinda-home | main | ✅ 정상 | 0 | 2026-12-14  |
 | it-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
 | gajun-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
 | book-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
