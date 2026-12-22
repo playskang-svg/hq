@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-22 00:39 KST",
+  "scannedAt": "2026-12-22 09:44 KST",
   "today": "2026-12-22",
   "todo": {
     "done": 4,
@@ -433,7 +433,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-21T08:04:34Z",
         "lastCommitMsg": "content: 12-16·12-17 글 20편 병합본 발행 (#48)",
-        "commits7d": 45,
+        "commits7d": 44,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,9 +473,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-21T05:49:28Z",
+        "lastCommitAt": "2026-12-21T15:39:04Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 16,
+        "commits7d": 17,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -487,9 +487,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-21T12:40:49Z",
-        "lastCommitMsg": "Merge pull request #29 from playskang-svg/fix/responsive-1221",
-        "commits7d": 33,
+        "lastCommitAt": "2026-12-22T00:07:14Z",
+        "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 35,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -577,7 +577,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-21T05:06:05Z",
         "lastCommitMsg": "chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24",
-        "commits7d": 32,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -821,7 +821,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-22 00:39 KST",
+    "updatedAt": "2026-12-22 09:44 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -848,7 +848,7 @@
         "achievements": [
           "GitHub API로 31/44개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-22 00:39 KST"
+          "마지막 자동 현황 생성 2026-12-22 09:44 KST"
         ]
       },
       {
