@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-23 08:14 KST",
-  "today": "2026-12-23",
+  "scannedAt": "2026-12-25 08:01 KST",
+  "today": "2026-12-25",
   "todo": {
     "done": 4,
     "doing": 0,
@@ -48,7 +48,7 @@
         "div": "site",
         "text": "모두의창업 — 신청 명의 확정 (예비창업자 SGK vs 애드블스 박서희)",
         "owner": "본인",
-        "overdue": 106
+        "overdue": 108
       },
       {
         "line": 24,
@@ -57,7 +57,7 @@
         "div": "site",
         "text": "모두의창업 — 홈택스 사업자등록사실여부증명원 발급해 예비창업자 요건 확인",
         "owner": "본인",
-        "overdue": 106
+        "overdue": 108
       },
       {
         "line": 30,
@@ -66,7 +66,7 @@
         "div": "rev",
         "text": "크몽 랜딩페이지 서비스(P01) v2.1 등록",
         "owner": "수익환",
-        "overdue": 106
+        "overdue": 108
       },
       {
         "line": 25,
@@ -75,7 +75,7 @@
         "div": "site",
         "text": "모두의창업 — 공고문 PDF 확보 후 업종 제한·중복지원 조항 원문 대조",
         "owner": "본인",
-        "overdue": 105
+        "overdue": 107
       },
       {
         "line": 33,
@@ -84,7 +84,7 @@
         "div": "rev",
         "text": "토스페이먼츠 결제페이지 구축 — 우선 랜딩페이지(bizhelp.kr)부터",
         "owner": null,
-        "overdue": 103
+        "overdue": 105
       },
       {
         "line": 34,
@@ -93,7 +93,7 @@
         "div": "site",
         "text": "수리위키 리뉴얼 (9/10 2~3단계 머지까지 진행)",
         "owner": null,
-        "overdue": 103
+        "overdue": 105
       },
       {
         "line": 38,
@@ -102,7 +102,7 @@
         "div": "site",
         "text": "팁스피디아 서치콘솔·네이버 서치어드바이저 등록, contact@tipspedia.kr 메일 연결",
         "owner": "본인",
-        "overdue": 101
+        "overdue": 103
       },
       {
         "line": 26,
@@ -111,7 +111,7 @@
         "div": "site",
         "text": "모두의 창업 2차 로컬트랙 — 천안 실증지역 사업계획서 제출 (마감 2~3일 전 권고)",
         "owner": "본인",
-        "overdue": 100
+        "overdue": 102
       },
       {
         "line": 39,
@@ -120,7 +120,7 @@
         "div": "rev",
         "text": "팁스피디아 애드센스 신청 (psaksg 계정 · 서치콘솔 등록·메일 연결 뒤)",
         "owner": "본인",
-        "overdue": 100
+        "overdue": 102
       },
       {
         "line": 27,
@@ -129,7 +129,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 반려 대응 — 콘텐츠 점검 및 보완",
         "owner": "경영본부",
-        "overdue": 99
+        "overdue": 101
       },
       {
         "line": 28,
@@ -138,7 +138,7 @@
         "div": "site",
         "text": "adbles.com 애드센스 사이트 검토 재요청",
         "owner": "경영본부",
-        "overdue": 98
+        "overdue": 100
       },
       {
         "line": 29,
@@ -147,7 +147,7 @@
         "div": "site",
         "text": "[마감] 모두의 창업 2차 로컬트랙 접수 16:00 종료 — 천안 실증지역 사업계획서 제출·알림톡 수신 확인",
         "owner": "본인",
-        "overdue": 97
+        "overdue": 99
       },
       {
         "line": 37,
@@ -156,16 +156,16 @@
         "div": "site",
         "text": "팁스피디아 20편 색인 확인 — 확인 전 추가 집필 금지 (공통규칙 4절)",
         "owner": "Claude",
-        "overdue": 96
+        "overdue": 98
       }
     ],
     "upcoming": [],
     "doingList": []
   },
   "repos": {
-    "total": 44,
-    "ok": 29,
-    "dirty": 12,
+    "total": 59,
+    "ok": 56,
+    "dirty": 0,
     "unpushed": 0,
     "behind": 0,
     "noRemote": 0,
@@ -190,17 +190,29 @@
         "name": "adbles-agents",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T08:58:38Z",
-        "lastCommitMsg": "fix(ci): seo-auto-publish 권한 키를 statuses 로 정정",
-        "commits7d": 65,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-12-13T14:02:42Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "adbles-groupware",
+        "branch": "master",
+        "upstream": "origin/master",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-24T04:12:35Z",
+        "lastCommitMsg": "Merge pull request #57 from playskang-svg/feat-org-table-1224",
+        "commits7d": 100,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "admin-autoposting",
@@ -276,17 +288,15 @@
         "name": "bizhelp",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T09:11:18Z",
-        "lastCommitMsg": "feat: 사업소개페이지 제작 링크 추가",
-        "commits7d": 13,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-12-24T05:45:14Z",
+        "lastCommitMsg": "메일 글 16~20번 5편 발행 (2026-12-24) (#27)",
+        "commits7d": 23,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "bizhelp-make",
@@ -335,6 +345,20 @@
         "source": "github"
       },
       {
+        "name": "blogger-rest-api-publisher",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-18T05:24:55Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "book-pinda",
         "branch": "main",
         "upstream": "origin/main",
@@ -352,33 +376,29 @@
         "name": "cheonan-noluga",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T04:19:03Z",
-        "lastCommitMsg": "ci(agents): 함대 워크플로·Codespace 운영관 배치",
-        "commits7d": 24,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-12-22T23:54:47Z",
+        "lastCommitMsg": "chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 20,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "chonan-dongnamgu",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T04:18:58Z",
+        "lastCommitAt": "2026-12-23T01:50:15Z",
         "lastCommitMsg": "chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 25,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "commits7d": 16,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "clock-adbles-site",
@@ -409,20 +429,46 @@
         "source": "github"
       },
       {
+        "name": "fix-pinda",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-24T16:35:34Z",
+        "lastCommitMsg": "살림핀다 요석·샤워부스 상품 이미지와 샤워부스 쿠팡 링크 연결",
+        "commits7d": 28,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "fortunepinda",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-16T01:06:15Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "funnytest",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T05:07:33Z",
-        "lastCommitMsg": "chore(agents): 퍼니테스트 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 8,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-11-15T08:58:28Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "gajun-onesearch",
@@ -431,9 +477,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T11:17:17Z",
-        "lastCommitMsg": "fix(seo): 가격 확인 상품에만 Product offers JSON-LD 출력, 미확인 상품 제외",
-        "commits7d": 35,
+        "lastCommitAt": "2026-12-24T13:21:15Z",
+        "lastCommitMsg": "content: 12-24 저녁 글 6편 발행 (#51)",
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -473,9 +519,23 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T14:13:46Z",
+        "lastCommitAt": "2026-12-22T23:14:03Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 18,
+        "commits7d": 14,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "insangpinda",
+        "branch": "master",
+        "upstream": "origin/master",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-16T01:06:29Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -487,9 +547,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T22:52:20Z",
+        "lastCommitAt": "2026-12-24T22:36:25Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 34,
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -512,17 +572,15 @@
         "name": "japantravelsite",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 11,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-15T05:39:49Z",
-        "lastCommitMsg": "ci: fix statuses permission in seo-auto-publish workflow",
-        "commits7d": 35,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-12-24T23:00:32Z",
+        "lastCommitMsg": "chore(agents): 일본여행 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 24,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "jeakyung-assets",
@@ -539,20 +597,32 @@
         "source": "github"
       },
       {
+        "name": "jeakyung2",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-24T04:27:19Z",
+        "lastCommitMsg": "feat(groupware): 증명서 메뉴에 임명장 발급 추가 (안전보건관리책임자 김수호·관리감독자 이혜원)",
+        "commits7d": 3,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "landing.bizhelp",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T10:53:26+09:00",
-        "lastCommitMsg": "feat: migrate Bizhelp hosting to Firebase with scoped GitHub OIDC (#1)",
-        "commits7d": 3,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-12-23T00:51:41Z",
+        "lastCommitMsg": "Merge pull request #24 from playskang-svg/fix/price-label-subpages-20261223",
+        "commits7d": 5,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "local-bizhelp",
@@ -561,7 +631,77 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-14T10:23:24Z",
+        "lastCommitAt": "2026-12-23T02:21:07Z",
+        "lastCommitMsg": "Merge pull request #3 from playskang-svg/ci/fix-deploy-web-test-glob-1223",
+        "commits7d": 7,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "m.bizhelp",
+        "branch": "master",
+        "upstream": "origin/master",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-24T04:16:14Z",
+        "lastCommitMsg": "[안티코] p-moving(P31) 코드 등록·홈 카드·썸네일/OG 캡처 생성 반영",
+        "commits7d": 15,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "make-bizhelp",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-23T00:16:13Z",
+        "lastCommitMsg": "Merge pull request #5 from playskang-svg/fix/price-unify-20261223",
+        "commits7d": 3,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "mdr",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-10T03:16:51Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "noluga",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-22T05:28:46Z",
+        "lastCommitMsg": "쿠팡 캐리어·목베개 준비물 링크 추가",
+        "commits7d": 5,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "notebook-tipspedia",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-10T13:40:05Z",
         "lastCommitMsg": null,
         "commits7d": 0,
         "issues": [],
@@ -577,7 +717,21 @@
         "behind": 0,
         "lastCommitAt": "2026-12-21T05:06:05Z",
         "lastCommitMsg": "chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24",
-        "commits7d": 6,
+        "commits7d": 2,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "paljapinda",
+        "branch": "master",
+        "upstream": "origin/master",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-16T01:06:09Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -586,17 +740,15 @@
         "name": "pet-tipspedia",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T04:18:37Z",
-        "lastCommitMsg": "chore(agents): 펫피디아 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 33,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-12-11T05:32:47Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "pinda-home",
@@ -605,9 +757,23 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T14:38:35Z",
-        "lastCommitMsg": "[워프] 살림핀다 기존 글 5개 품질 보완",
-        "commits7d": 4,
+        "lastCommitAt": "2026-12-24T12:13:34Z",
+        "lastCommitMsg": "[워프] 저녁 회차 글 3개 추가: 보일러 실온·수온, 난방비 밸브, 겨울 결로 예방",
+        "commits7d": 8,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "pindaai",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-14T11:18:29Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -619,9 +785,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-17T14:32:15Z",
-        "lastCommitMsg": "chore: Vercel 제거, Cloudflare Workers 로 이전 (정적 export + worker/generate.ts)",
-        "commits7d": 1,
+        "lastCommitAt": "2026-12-17T14:35:34Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -647,7 +813,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T07:10:32Z",
+        "lastCommitAt": "2026-12-24T06:51:48Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
         "commits7d": 7,
         "issues": [],
@@ -669,20 +835,46 @@
         "source": "github"
       },
       {
+        "name": "source",
+        "branch": "main",
+        "upstream": "origin/main",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-09-24T23:46:07Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
         "name": "sunmool",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 4,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-14T08:49:31Z",
-        "lastCommitMsg": "feat(nav): add Category Recommendations view mixing gajun and nutrifit content",
-        "commits7d": 16,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-12-15T03:07:00Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
+      },
+      {
+        "name": "taropinda",
+        "branch": "feat/intake-narrow",
+        "upstream": "origin/feat/intake-narrow",
+        "dirty": 0,
+        "ahead": 0,
+        "behind": 0,
+        "lastCommitAt": "2026-12-16T01:06:23Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "teogisa",
@@ -718,17 +910,15 @@
         "name": "threads-agent",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-11T11:09:08+09:00",
-        "lastCommitMsg": "fix: remove dashboard login screen (#3)",
-        "commits7d": 4,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-09-11T02:09:08Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "threads-media",
@@ -748,17 +938,15 @@
         "name": "tipspedia",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 1,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-13T08:41:39+09:00",
-        "lastCommitMsg": "feat: 생활정보 데스크에 펫피디아 연계 2편 추가 (#6)",
-        "commits7d": 11,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-12-21T07:17:54Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "tipspedia-hub-theme",
@@ -778,17 +966,15 @@
         "name": "travelpromotion",
         "branch": "main",
         "upstream": "origin/main",
-        "dirty": 2,
+        "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-09-13T07:43:19+09:00",
-        "lastCommitMsg": "Merge pull request #16 from playskang-svg/feat/travelcoupon-tips-links",
-        "commits7d": 24,
-        "issues": [
-          "GitHub API 접근 없음 · 이전 스냅샷"
-        ],
-        "ok": false,
-        "source": "snapshot"
+        "lastCommitAt": "2026-11-15T09:20:21Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
+        "issues": [],
+        "ok": true,
+        "source": "github"
       },
       {
         "name": "trip-pinda",
@@ -811,9 +997,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T03:02:00Z",
+        "lastCommitAt": "2026-12-24T02:04:00Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 28,
+        "commits7d": 26,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -821,7 +1007,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-23 08:14 KST",
+    "updatedAt": "2026-12-25 08:01 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -846,9 +1032,9 @@
           "Cloudflare 배포 시크릿이 있을 때만 라이브 Worker를 배포"
         ],
         "achievements": [
-          "GitHub API로 31/44개 저장소 직접 확인",
+          "GitHub API로 58/59개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-23 08:14 KST"
+          "마지막 자동 현황 생성 2026-12-25 08:01 KST"
         ]
       },
       {
