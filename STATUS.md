@@ -1,6 +1,6 @@
 # 경영본부 현황
 
-> 스캔 2026-12-25 08:01 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
+> 스캔 2026-12-25 15:17 KST · `npm run scan`이 자동 생성 — 직접 고치지 말 것. 할일은 [TODO.md](TODO.md)에서 고친다.
 
 ## 할일 진척 — 완료율 24%
 
@@ -48,33 +48,33 @@ pie showData
 | teogisa | main | ⚠️ GitHub API 접근 없음 · 이전 스냅샷 | 0 | 2026-12-14  |
 | bizhelp-make | main | ⚠️ 커밋 조회 실패 | 0 | 2026-10-24  |
 | blog0001 | main | ⚠️ 보관됨 | 0 | 2026-10-19  |
-| japantravelsite | main | ✅ 정상 | 24 | 2026-12-24 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
-| isatipsadbles | main | ✅ 정상 | 29 | 2026-12-24 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| cheonan-noluga | main | ✅ 정상 | 23 | 2026-12-25 feat: 쿠팡 배너 상단·중단·하단 전역 적용 (반응형, cheonan-top/mid/bottom) |
+| noluga | main | ✅ 정상 | 6 | 2026-12-25 feat: 쿠팡 배너 상단·중단·하단 전역 적용 (반응형, noluga-top/mid/bottom) |
+| sunmool | main | ✅ 정상 | 1 | 2026-12-25 feat: 쿠팡 배너 상단·중단·하단 전역 적용 (반응형, present-top/mid/bottom) |
+| nutrifit | main | ✅ 정상 | 4 | 2026-12-25 nutrifit 상단 이벤트·하단 쿠팡 배너 전역 추가 |
+| gajun-onesearch | main | ✅ 정상 | 29 | 2026-12-25 chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci] |
+| vpn | main | ✅ 정상 | 28 | 2026-12-25 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| chonan-dongnamgu | main | ✅ 정상 | 18 | 2026-12-25 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
+| japantravelsite | main | ✅ 정상 | 24 | 2026-12-25 chore(agents): 일본여행 에이전트 상태 갱신 [skip ci] |
+| isatipsadbles | main | ✅ 정상 | 31 | 2026-12-25 chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci] |
+| bizhelp | main | ✅ 정상 | 24 | 2026-12-25 메일 글 21~25번 5편 발행 (2026-12-25) (#28) |
+| pinda-home | main | ✅ 정상 | 9 | 2026-12-25 Add 2026-12-25 morning posts |
+| hq | main | ✅ 정상 | 14 | 2026-12-24 chore(status): GitHub 에이전트 자동 갱신 |
 | fix-pinda | main | ✅ 정상 | 28 | 2026-12-24 살림핀다 요석·샤워부스 상품 이미지와 샤워부스 쿠팡 링크 연결 |
-| gajun-onesearch | main | ✅ 정상 | 28 | 2026-12-24 content: 12-24 저녁 글 6편 발행 (#51) |
-| pinda-home | main | ✅ 정상 | 8 | 2026-12-24 [워프] 저녁 회차 글 3개 추가: 보일러 실온·수온, 난방비 밸브, 겨울 결로 예방 |
-| rsuri | main | ✅ 정상 | 7 | 2026-12-24 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
-| bizhelp | main | ✅ 정상 | 23 | 2026-12-24 메일 글 16~20번 5편 발행 (2026-12-24) (#27) |
+| rsuri | main | ✅ 정상 | 6 | 2026-12-24 chore(agents): 수리위키 에이전트 상태 갱신 [skip ci] |
 | jeakyung2 | main | ✅ 정상 | 3 | 2026-12-24 feat(groupware): 증명서 메뉴에 임명장 발급 추가 (안전보건관리책임자 김수호·관리감독자 이혜원) |
 | m.bizhelp | master | ✅ 정상 | 15 | 2026-12-24 [안티코] p-moving(P31) 코드 등록·홈 카드·썸네일/OG 캡처 생성 반영 |
 | adbles-groupware | master | ✅ 정상 | 100 | 2026-12-24 Merge pull request #57 from playskang-svg/feat-org-table-122 |
-| vpn | main | ✅ 정상 | 26 | 2026-12-24 chore(agents): VPN 에이전트 상태 갱신 [skip ci] |
+| adbles | main | ✅ 정상 | 0 | 2026-12-23  |
 | local-bizhelp | main | ✅ 정상 | 7 | 2026-12-23 Merge pull request #3 from playskang-svg/ci/fix-deploy-web-t |
-| chonan-dongnamgu | main | ✅ 정상 | 16 | 2026-12-23 chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci] |
 | landing.bizhelp | main | ✅ 정상 | 5 | 2026-12-23 Merge pull request #24 from playskang-svg/fix/price-label-su |
 | make-bizhelp | main | ✅ 정상 | 3 | 2026-12-23 Merge pull request #5 from playskang-svg/fix/price-unify-202 |
-| cheonan-noluga | main | ✅ 정상 | 20 | 2026-12-22 chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci] |
-| hq | main | ✅ 정상 | 14 | 2026-12-22 chore(status): GitHub 에이전트 자동 갱신 |
-| noluga | main | ✅ 정상 | 5 | 2026-12-22 쿠팡 캐리어·목베개 준비물 링크 추가 |
 | tipspedia | main | ✅ 정상 | 0 | 2026-12-21  |
-| nutrifit | main | ✅ 정상 | 2 | 2026-12-21 chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24 |
-| adbles | main | ✅ 정상 | 1 | 2026-12-18 Add scheduled publish workflow |
 | proshot | main | ✅ 정상 | 0 | 2026-12-17  |
 | insangpinda | master | ✅ 정상 | 0 | 2026-12-16  |
 | taropinda | feat/intake-narrow | ✅ 정상 | 0 | 2026-12-16  |
 | fortunepinda | main | ✅ 정상 | 0 | 2026-12-16  |
 | paljapinda | master | ✅ 정상 | 0 | 2026-12-16  |
-| sunmool | main | ✅ 정상 | 0 | 2026-12-15  |
 | trip-pinda | main | ✅ 정상 | 0 | 2026-12-14  |
 | baro-battery | main | ✅ 정상 | 0 | 2026-12-14  |
 | pindaai | main | ✅ 정상 | 0 | 2026-12-14  |

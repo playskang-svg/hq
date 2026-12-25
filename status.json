@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-25 08:01 KST",
+  "scannedAt": "2026-12-25 15:17 KST",
   "today": "2026-12-25",
   "todo": {
     "done": 4,
@@ -179,9 +179,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-18T04:47:40Z",
-        "lastCommitMsg": "Add scheduled publish workflow",
-        "commits7d": 1,
+        "lastCommitAt": "2026-12-23T15:19:10Z",
+        "lastCommitMsg": null,
+        "commits7d": 0,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -291,9 +291,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-24T05:45:14Z",
-        "lastCommitMsg": "메일 글 16~20번 5편 발행 (2026-12-24) (#27)",
-        "commits7d": 23,
+        "lastCommitAt": "2026-12-25T01:16:56Z",
+        "lastCommitMsg": "메일 글 21~25번 5편 발행 (2026-12-25) (#28)",
+        "commits7d": 24,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -379,9 +379,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T23:54:47Z",
-        "lastCommitMsg": "chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 20,
+        "lastCommitAt": "2026-12-25T06:11:15Z",
+        "lastCommitMsg": "feat: 쿠팡 배너 상단·중단·하단 전역 적용 (반응형, cheonan-top/mid/bottom)",
+        "commits7d": 23,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -393,9 +393,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-23T01:50:15Z",
+        "lastCommitAt": "2026-12-25T01:57:09Z",
         "lastCommitMsg": "chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 16,
+        "commits7d": 18,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -477,9 +477,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-24T13:21:15Z",
-        "lastCommitMsg": "content: 12-24 저녁 글 6편 발행 (#51)",
-        "commits7d": 28,
+        "lastCommitAt": "2026-12-25T03:25:07Z",
+        "lastCommitMsg": "chore(agents): 가전비교연구소 에이전트 상태 갱신 [skip ci]",
+        "commits7d": 29,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -519,7 +519,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T23:14:03Z",
+        "lastCommitAt": "2026-12-24T23:01:24Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
         "commits7d": 14,
         "issues": [],
@@ -547,9 +547,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-24T22:36:25Z",
+        "lastCommitAt": "2026-12-25T01:25:02Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 29,
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -575,7 +575,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-24T23:00:32Z",
+        "lastCommitAt": "2026-12-25T01:54:03Z",
         "lastCommitMsg": "chore(agents): 일본여행 에이전트 상태 갱신 [skip ci]",
         "commits7d": 24,
         "issues": [],
@@ -687,9 +687,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-22T05:28:46Z",
-        "lastCommitMsg": "쿠팡 캐리어·목베개 준비물 링크 추가",
-        "commits7d": 5,
+        "lastCommitAt": "2026-12-25T06:06:32Z",
+        "lastCommitMsg": "feat: 쿠팡 배너 상단·중단·하단 전역 적용 (반응형, noluga-top/mid/bottom)",
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -715,9 +715,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-21T05:06:05Z",
-        "lastCommitMsg": "chore(cache): 함량 정정 반영을 위해 CACHE_VERSION 24",
-        "commits7d": 2,
+        "lastCommitAt": "2026-12-25T04:46:18Z",
+        "lastCommitMsg": "nutrifit 상단 이벤트·하단 쿠팡 배너 전역 추가",
+        "commits7d": 4,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -757,9 +757,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-24T12:13:34Z",
-        "lastCommitMsg": "[워프] 저녁 회차 글 3개 추가: 보일러 실온·수온, 난방비 밸브, 겨울 결로 예방",
-        "commits7d": 8,
+        "lastCommitAt": "2026-12-25T00:43:15Z",
+        "lastCommitMsg": "Add 2026-12-25 morning posts",
+        "commits7d": 9,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -815,7 +815,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-24T06:51:48Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 7,
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -855,9 +855,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-15T03:07:00Z",
-        "lastCommitMsg": null,
-        "commits7d": 0,
+        "lastCommitAt": "2026-12-25T05:34:21Z",
+        "lastCommitMsg": "feat: 쿠팡 배너 상단·중단·하단 전역 적용 (반응형, present-top/mid/bottom)",
+        "commits7d": 1,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -997,9 +997,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-24T02:04:00Z",
+        "lastCommitAt": "2026-12-25T02:09:37Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 26,
+        "commits7d": 28,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -1007,7 +1007,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-25 08:01 KST",
+    "updatedAt": "2026-12-25 15:17 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -1034,7 +1034,7 @@
         "achievements": [
           "GitHub API로 58/59개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-25 08:01 KST"
+          "마지막 자동 현황 생성 2026-12-25 15:17 KST"
         ]
       },
       {
