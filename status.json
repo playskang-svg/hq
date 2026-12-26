@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-26 03:46 KST",
+  "scannedAt": "2026-12-26 15:05 KST",
   "today": "2026-12-26",
   "todo": {
     "done": 4,
@@ -209,7 +209,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-24T04:12:35Z",
         "lastCommitMsg": "Merge pull request #57 from playskang-svg/feat-org-table-1224",
-        "commits7d": 100,
+        "commits7d": 96,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -293,7 +293,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-25T01:16:56Z",
         "lastCommitMsg": "메일 글 21~25번 5편 발행 (2026-12-25) (#28)",
-        "commits7d": 23,
+        "commits7d": 20,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -379,8 +379,8 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-25T06:11:15Z",
-        "lastCommitMsg": "feat: 쿠팡 배너 상단·중단·하단 전역 적용 (반응형, cheonan-top/mid/bottom)",
+        "lastCommitAt": "2026-12-26T02:30:15Z",
+        "lastCommitMsg": "chore(agents): 천안놀러가 에이전트 상태 갱신 [skip ci]",
         "commits7d": 23,
         "issues": [],
         "ok": true,
@@ -393,7 +393,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-25T01:57:09Z",
+        "lastCommitAt": "2026-12-26T01:53:01Z",
         "lastCommitMsg": "chore(agents): 천안 동남구 에이전트 상태 갱신 [skip ci]",
         "commits7d": 18,
         "issues": [],
@@ -477,9 +477,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-25T11:09:43Z",
-        "lastCommitMsg": "content: 12-25 낮 글 7편 추가 (#53)",
-        "commits7d": 30,
+        "lastCommitAt": "2026-12-26T06:01:22Z",
+        "lastCommitMsg": "content: 12-25 저녁 글 6편 추가 (#54)",
+        "commits7d": 31,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -519,9 +519,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-25T06:17:44Z",
+        "lastCommitAt": "2026-12-25T18:46:18Z",
         "lastCommitMsg": "chore(status): GitHub 에이전트 자동 갱신",
-        "commits7d": 14,
+        "commits7d": 13,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -547,9 +547,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-25T01:25:02Z",
+        "lastCommitAt": "2026-12-26T01:04:56Z",
         "lastCommitMsg": "chore(agents): 이사팁스 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 31,
+        "commits7d": 33,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -575,7 +575,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-25T01:54:03Z",
+        "lastCommitAt": "2026-12-26T01:49:26Z",
         "lastCommitMsg": "chore(agents): 일본여행 에이전트 상태 갱신 [skip ci]",
         "commits7d": 24,
         "issues": [],
@@ -647,7 +647,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-24T04:16:14Z",
         "lastCommitMsg": "[안티코] p-moving(P31) 코드 등록·홈 카드·썸네일/OG 캡처 생성 반영",
-        "commits7d": 15,
+        "commits7d": 11,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -687,9 +687,9 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-25T06:06:32Z",
-        "lastCommitMsg": "feat: 쿠팡 배너 상단·중단·하단 전역 적용 (반응형, noluga-top/mid/bottom)",
-        "commits7d": 6,
+        "lastCommitAt": "2026-12-26T01:55:05Z",
+        "lastCommitMsg": "제주 숙소 예약 링크 12곳 반영",
+        "commits7d": 8,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -815,7 +815,7 @@
         "behind": 0,
         "lastCommitAt": "2026-12-25T07:06:24Z",
         "lastCommitMsg": "chore(agents): 수리위키 에이전트 상태 갱신 [skip ci]",
-        "commits7d": 7,
+        "commits7d": 6,
         "issues": [],
         "ok": true,
         "source": "github"
@@ -997,7 +997,7 @@
         "dirty": 0,
         "ahead": 0,
         "behind": 0,
-        "lastCommitAt": "2026-12-25T02:09:37Z",
+        "lastCommitAt": "2026-12-26T02:05:43Z",
         "lastCommitMsg": "chore(agents): VPN 에이전트 상태 갱신 [skip ci]",
         "commits7d": 28,
         "issues": [],
@@ -1007,7 +1007,7 @@
     ]
   },
   "agents": {
-    "updatedAt": "2026-12-26 03:46 KST",
+    "updatedAt": "2026-12-26 15:05 KST",
     "active": 1,
     "callable": 1,
     "connected": 3,
@@ -1034,7 +1034,7 @@
         "achievements": [
           "GitHub API로 58/59개 저장소 직접 확인",
           "할일 17건과 이월 13건을 요약판에 반영",
-          "마지막 자동 현황 생성 2026-12-26 03:46 KST"
+          "마지막 자동 현황 생성 2026-12-26 15:05 KST"
         ]
       },
       {
